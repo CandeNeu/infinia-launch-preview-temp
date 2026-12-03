@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1400, initial-scale=1.0" />
+  <title>Infinia Longevity · Vertical Launch Funnel &amp; Outputs Visualizer (Dec 17, 2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #081d30;
+      --navy-2: #0f2c46;
+      --green: #24352f;
+      --cream: #f5f0ea;
+      --paper: #eee9df;
+      --white: #fbf9f5;
+      --ink: #16110d;
+      --ink-soft: #4e4740;
+      --gold: #c8b080;
+      --gold-stroke: #a88850;
+      --gold-text: #6e5228;
+      --sage: #7e9a84;
+      --muted: #b9ad9c;
+      --line: rgba(22, 17, 13, 0.12);
+      --line-dark: rgba(200, 176, 128, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { width: 1400px; background: var(--cream); color: var(--ink); font-family: "Montserrat", -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+    .board { width: 1400px; padding: 34px 40px 42px; background: var(--cream); }
+
+    /* HEADER */
+    .header { background: var(--navy); color: var(--cream); border-radius: 16px; padding: 30px 36px; border: 1px solid var(--line-dark); margin-bottom: 24px; position: relative; overflow: hidden; }
+    .header::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 86% 14%, rgba(200,176,128,.16), transparent 48%); pointer-events: none; }
+    .wm { font-size: 12.5px; letter-spacing: .28em; color: var(--gold); margin-bottom: 10px; }
+    .wm b { color: var(--cream); font-weight: 700; }
+    .wm span { opacity: .68; font-weight: 300; }
+    .header h1 { font-family: "Cormorant Garamond", serif; font-size: 52px; font-weight: 600; line-height: 1.02; margin-bottom: 10px; }
+    .header h1 em { font-style: italic; color: var(--gold); font-weight: 500; }
+    .header-sub { font-size: 14.5px; color: #dcd4c8; line-height: 1.5; max-width: 98ch; margin-bottom: 22px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; position: relative; z-index: 1; }
+    .kpi { background: rgba(255,255,255,.04); border: 1px solid var(--line-dark); border-top: 2px solid var(--gold); border-radius: 8px; padding: 12px 14px; }
+    .kpi .kl { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+    .kpi .kv { font-family: "Cormorant Garamond", serif; font-size: 26px; font-weight: 600; line-height: 1.05; color: var(--cream); margin-bottom: 2px; }
+    .kpi .ks { font-size: 10.5px; color: var(--muted); line-height: 1.3; }
+
+    /* SECTION BAR */
+    .sec-bar { display: flex; justify-content: space-between; align-items: baseline; margin: 22px 0 10px; padding: 0 4px; }
+    .sec-eyebrow { font-family: "IBM Plex Mono", monospace; font-size: 11.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-text); }
+    .legend { display: flex; gap: 14px; font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--ink-soft); }
+    .leg { display: inline-flex; align-items: center; gap: 5px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .d-r { background: var(--green); } .d-b { background: var(--navy); } .d-g { background: var(--gold-stroke); }
+
+    /* VERTICAL FUNNEL CARDS */
+    .stage-card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: 0 8px 24px rgba(22,17,13,.05); }
+    .stage-head { background: var(--navy); color: var(--cream); padding: 15px 22px; border-bottom: 2px solid var(--gold); display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .stage-card--green .stage-head { background: var(--green); }
+    .stage-card--slate .stage-head { background: #142b3c; }
+    .sh-left { display: flex; align-items: baseline; gap: 14px; }
+    .sh-num { font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: .16em; color: var(--gold); font-weight: 600; }
+    .sh-title { font-family: "Cormorant Garamond", serif; font-size: 28px; font-weight: 600; color: var(--cream); line-height: 1; }
+    .sh-kpi { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--gold); background: rgba(255,255,255,.06); border: 1px solid var(--line-dark); padding: 5px 10px; border-radius: 4px; }
+
+    .stage-body { padding: 18px 22px 20px; display: grid; gap: 14px; }
+    .cols-4 { grid-template-columns: repeat(4, 1fr); }
+    .cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .cols-2 { grid-template-columns: 1.15fr 0.85fr; }
+    .cols-2-eq { grid-template-columns: 1fr 1fr; }
+
+    .box { background: var(--cream); border: 1px solid var(--line); border-left: 3px solid var(--navy); border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+    .box--green { border-left-color: var(--green); }
+    .box--gold { border-left-color: var(--gold-stroke); background: #f8f4ec; }
+    .box--sage { border-left-color: var(--sage); }
+
+    .box-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .box-title { font-size: 12.5px; font-weight: 700; color: var(--navy); line-height: 1.25; }
+    .pill { font-family: "IBM Plex Mono", monospace; font-size: 9px; font-weight: 600; letter-spacing: .07em; padding: 2px 6px; border-radius: 3px; text-transform: uppercase; white-space: nowrap; }
+    .p-r { background: var(--green); color: var(--cream); }
+    .p-b { background: var(--navy); color: var(--cream); }
+    .p-g { background: rgba(168,136,80,.22); color: var(--gold-text); border: 1px solid rgba(168,136,80,.5); }
+
+    .box ul { list-style: none; display: grid; gap: 4px; }
+    .box li { font-size: 11.4px; line-height: 1.4; color: var(--ink-soft); padding-left: 11px; position: relative; }
+    .box li::before { content: "•"; position: absolute; left: 0; color: var(--gold-stroke); font-weight: 700; }
+    .box li strong { color: var(--ink); font-weight: 600; }
+
+    /* DOWN CONNECTOR ARROW */
+    .down-arrow { display: flex; justify-content: center; align-items: center; height: 28px; position: relative; }
+    .down-arrow::before { content: ""; position: absolute; width: 2px; height: 28px; background: rgba(168,136,80,.55); }
+    .down-badge { position: relative; z-index: 1; width: 24px; height: 24px; border-radius: 50%; background: var(--gold-stroke); color: var(--white); font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+
+    /* THUMBNAIL PREVIEWS */
+    .photo-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 4px; }
+    .p-thumb { border-radius: 4px; overflow: hidden; border: 1px solid rgba(22,17,13,.15); background: var(--ink); }
+    .p-thumb img { width: 100%; height: 48px; object-fit: cover; object-position: center 22%; display: block; }
+    .p-thumb span { display: block; font-family: "IBM Plex Mono", monospace; font-size: 8px; color: var(--cream); background: var(--green); text-align: center; padding: 2px; }
+
+    .lp-preview-card { background: var(--cream); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+    .lp-shot { position: relative; border-bottom: 1px solid var(--line); background: var(--navy); }
+    .lp-shot img { width: 100%; height: 218px; object-fit: cover; object-position: top center; display: block; }
+    .lp-shot-badge { position: absolute; top: 8px; left: 8px; background: rgba(8,29,48,.9); color: var(--gold); border: 1px solid rgba(200,176,128,.55); font-family: "IBM Plex Mono", monospace; font-size: 9.5px; padding: 3px 8px; border-radius: 4px; }
+    .lp-meta { padding: 12px 14px; display: grid; gap: 5px; }
+    .lp-meta h4 { font-size: 13px; font-weight: 700; color: var(--navy); }
+    .lp-meta p { font-size: 11.2px; color: var(--ink-soft); line-height: 1.4; }
+
+    .email-shot { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; }
+    .email-shot img { width: 100%; height: 270px; object-fit: cover; object-position: top left; display: block; }
+    .email-shot-cap { padding: 9px 12px; background: var(--paper); font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--gold-text); border-top: 1px solid var(--line); }
+
+    /* TRACKING PANEL */
+    .track-panel { background: var(--navy); color: var(--cream); border-radius: 14px; padding: 20px 24px; border: 1px solid var(--line-dark); }
+    .track-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+    .track-head h3 { font-family: "Cormorant Garamond", serif; font-size: 27px; font-weight: 600; color: var(--cream); }
+    .track-head span { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--gold); }
+    .track-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .t-item { background: rgba(255,255,255,.04); border: 1px solid var(--line-dark); border-top: 2px solid var(--gold); border-radius: 7px; padding: 10px 12px; }
+    .t-item > code { display: block; font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 600; color: var(--gold); margin-bottom: 4px; }
+    .t-item p code { display: inline; font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--gold); }
+    .t-item p { font-size: 11px; color: #dcd4c8; line-height: 1.38; }
+
+    /* 15-DAY ROADMAP (3 WEEK ROWS) */
+    .cal-card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; }
+    .week-block { margin-bottom: 12px; }
+    .week-block:last-child { margin-bottom: 0; }
+    .week-title { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; font-weight: 600; letter-spacing: .12em; color: var(--gold-text); text-transform: uppercase; margin-bottom: 6px; }
+    .week-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+    .day-col { background: var(--cream); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; display: flex; flex-direction: column; gap: 5px; }
+    .day-col--hol { background: #f3eadb; border-color: rgba(168,136,80,.45); }
+    .day-col--launch { background: var(--navy); color: var(--cream); border-color: var(--gold); }
+    .dc-head { display: flex; justify-content: space-between; font-family: "IBM Plex Mono", monospace; font-size: 10.5px; font-weight: 600; color: var(--navy); border-bottom: 1px solid rgba(22,17,13,.1); padding-bottom: 4px; }
+    .day-col--launch .dc-head { color: var(--gold); border-bottom-color: var(--line-dark); }
+    .chip { font-size: 10px; font-weight: 600; padding: 3px 6px; border-radius: 4px; line-height: 1.25; }
+    .c-n { background: var(--navy); color: var(--cream); }
+    .c-g { background: var(--green); color: var(--cream); }
+    .c-s { background: #3b5749; color: var(--cream); }
+    .c-gold { background: var(--gold-text); color: var(--cream); }
+    .c-soft { background: #e8e1d3; color: var(--ink); border: 1px solid rgba(168,136,80,.4); }
+    .day-col--launch .c-gold { background: var(--gold); color: var(--navy); }
+    .day-col--launch .c-n { background: rgba(255,255,255,.12); color: var(--cream); border: 1px solid var(--line-dark); }
+
+    /* BLIND SPOTS + GATES */
+    .bottom-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 16px; }
+    .panel { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+    .panel--dark { background: var(--navy); color: var(--cream); border-color: var(--line-dark); }
+    .panel h3 { font-family: "Cormorant Garamond", serif; font-size: 24px; font-weight: 600; color: var(--navy); margin-bottom: 10px; }
+    .panel--dark h3 { color: var(--cream); }
+    .gaps { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .gap { background: var(--cream); border: 1px solid var(--line); border-top: 2px solid var(--gold-stroke); border-radius: 7px; padding: 9px 11px; }
+    .gap h4 { font-size: 11.5px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+    .gap p { font-size: 10.7px; color: var(--ink-soft); line-height: 1.36; }
+    .gates { list-style: none; display: grid; gap: 8px; }
+    .gates li { display: grid; grid-template-columns: 74px 1fr; gap: 8px; padding: 8px 10px; border-radius: 6px; background: rgba(255,255,255,.05); border: 1px solid rgba(200,176,128,.22); font-size: 11px; color: #dcd4c8; line-height: 1.35; }
+    .gates span { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; font-weight: 600; color: var(--gold); text-transform: uppercase; }
+    .gates strong { color: var(--cream); }
+
+    .footer { margin-top: 16px; display: flex; justify-content: space-between; font-family: "IBM Plex Mono", monospace; font-size: 9.8px; color: var(--ink-soft); padding: 0 4px; }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="wm"><b>INFINIA</b> <span>LONGEVITY</span> &middot; VERTICAL LAUNCH FUNNEL &amp; OUTPUTS PREVIEW (0-COST)</div>
+      <h1>Pre-Launch Funnel, Prototypes &amp; Tracking <em>&middot; Dec 17, 2026</em></h1>
+      <p class="header-sub">
+        Single-goal launch system with B2C vs. B2B segmentation: drive cold &amp; warm audiences into the <strong>Dec 17 Summit de Prelanzamiento</strong> and tag each registrant as <strong>Consumer Subscription Waitlist</strong> or <strong>Health Professional / Partner</strong>.
+        <strong>Hosts &amp; speakers for Dec 17 are strictly [PLACEHOLDERS · TBD]</strong> (Season 1 transparent cutouts + real voice audio used as archival proof only). Education first (zero product pitch upfront), 100% photo-led feed, 3 interactive LP prototypes, 7 hook-first emails, and zero-PII behavioral tracking.
+      </p>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kl">Launch Date</div><div class="kv">17 DIC · TBD</div><div class="ks">Online &amp; free (19h ART pending ok)</div></div>
+        <div class="kpi"><div class="kl">Dec 17 Hosts</div><div class="kv">Placeholders</div><div class="ks">Not defined yet · zero assumed names</div></div>
+        <div class="kpi"><div class="kl">Visual Rule</div><div class="kv">0 Plain Tiles</div><div class="ks">Stop flat color statics → real photography</div></div>
+        <div class="kpi"><div class="kl">IG Stories</div><div class="kv">3–4× / Week</div><div class="ks">Every sequence ends with Link Sticker</div></div>
+        <div class="kpi"><div class="kl">Meta Budget</div><div class="kv">US$ 250</div><div class="ks">3 Stages: Test · Scale · Retargeting</div></div>
+      </div>
+    </header>
+
+    <div class="sec-bar">
+      <div class="sec-eyebrow">PART 01 &middot; VERTICAL END-TO-END FUNNEL &amp; LIVE PROTOTYPE PREVIEWS</div>
+      <div class="legend">
+        <span class="leg"><i class="dot d-r"></i>BUILT / READY</span>
+        <span class="leg"><i class="dot d-b"></i>TO PRODUCE</span>
+        <span class="leg"><i class="dot d-g"></i>PLACEHOLDER / APPROVAL GATE</span>
+      </div>
+    </div>
+
+    <!-- STAGE 1: TOFU -->
+    <section class="stage-card">
+      <div class="stage-head">
+        <div class="sh-left"><span class="sh-num">STAGE 01 · TOFU</span><h2 class="sh-title">Attract, Educate &amp; Grow Followers</h2></div>
+        <div class="sh-kpi">KPI: Reach · Follower Growth · Link Clicks</div>
+      </div>
+      <div class="stage-body cols-4">
+        <div class="box box--green">
+          <div class="box-top"><span class="box-title">A · Educational Reels &amp; Shorts</span><span class="pill p-r">5 Queued + E01–14</span></div>
+          <ul>
+            <li><strong>Queued IG (03–11/12):</strong> Flor, r22, c03 (photo), r24, r13.</li>
+            <li><strong>Curiosity Series:</strong> HbA1c (E01), Visceral Fat (E06), VO₂ max (E07), ApoB (E08), Cortisol 2× (E12), Normal ≠ Optimal (E14).</li>
+            <li>Aimed strictly at driving live Dec 17 subscribers.</li>
+          </ul>
+        </div>
+        <div class="box box--gold">
+          <div class="box-top"><span class="box-title">B · Speaker Personal-Brand Growth</span><span class="pill p-g">Hosts/Panel TBD</span></div>
+          <ul>
+            <li><strong>Dec 17 Host &amp; Speakers:</strong> <code>[PLACEHOLDER · TBD]</code>.</li>
+            <li><strong>Tagging rule:</strong> <code>usuarios_etiquetados</code> (never collab) + 1:1 Story seeding kits w/ personal UTM links.</li>
+          </ul>
+          <div class="photo-strip">
+            <div class="p-thumb"><img src="../landing/assets/summit/summit-marcelo.jpg" alt="" /><span>S1 · Campos</span></div>
+            <div class="p-thumb"><img src="../landing/assets/summit/summit-flor.jpg" alt="" /><span>S1 · Leinado</span></div>
+            <div class="p-thumb"><img src="../landing/assets/summit/summit-sol.jpg" alt="" /><span>S1 · Attie</span></div>
+            <div class="p-thumb"><img src="../landing/assets/summit/summit-pablo.jpg" alt="" /><span>S1 · De Caso</span></div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-top"><span class="box-title">C · Photo-Led Carousels (No Flat Colors)</span><span class="pill p-b">5 Photo Sets</span></div>
+          <ul>
+            <li><strong>Full-bleed warm photography</strong> (30 approved stock + Season 1 studio stills + real kit shots when available).</li>
+            <li><strong>Drops:</strong> Announce (04/12), Panel TBD (10/12), Agenda (14/12), Q&amp;A (15/12), Tomorrow/Today (16–17/12).</li>
+          </ul>
+        </div>
+        <div class="box">
+          <div class="box-top"><span class="box-title">D · Cold Meta Ads (Stages 1–2)</span><span class="pill p-g">US$ 190</span></div>
+          <ul>
+            <li>AR 35–65 · 2 video hooks (15 s) + 1 high-contrast photo static.</li>
+            <li>50/50 LP split: <strong>LP-A Squeeze vs. LP-B Editorial</strong>. Zero clinical claims or targeting.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="down-arrow"><div class="down-badge">&darr;</div></div>
+
+    <!-- STAGE 2: MOFU -->
+    <section class="stage-card stage-card--green">
+      <div class="stage-head">
+        <div class="sh-left"><span class="sh-num">STAGE 02 · MOFU</span><h2 class="sh-title">IG Stories (3–4×/wk), Auto-DM &amp; Warm Retargeting</h2></div>
+        <div class="sh-kpi">KPI: Story Link CTR · DM Clicks · Landing Page Views</div>
+      </div>
+      <div class="stage-body cols-4">
+        <div class="box box--green">
+          <div class="box-top"><span class="box-title">IG Stories · Min. 3–4× / Week</span><span class="pill p-b">12+ Sequences</span></div>
+          <ul>
+            <li><strong>Mon/Tue:</strong> Problem Poll (“¿normal = bien?”) → <strong>Link Sticker</strong>.</li>
+            <li><strong>Wed/Thu:</strong> Season 1 proof (+1.160) → <strong>Link Sticker</strong>.</li>
+            <li><strong>Fri:</strong> Question Box (feeds 15/12 post) → <strong>Link Sticker</strong>.</li>
+            <li><strong>Sun + Dec 17:</strong> Countdown Sticker + 3× launch-day burst.</li>
+          </ul>
+        </div>
+        <div class="box box--sage">
+          <div class="box-top"><span class="box-title">IG Comment-to-DM Trigger</span><span class="pill p-b">High-ROI Add</span></div>
+          <ul>
+            <li>Comment keyword <strong>“SUMMIT”</strong> on Reels → instant DM with UTM link to LP-A (captures non-bio clickers).</li>
+          </ul>
+        </div>
+        <div class="box">
+          <div class="box-top"><span class="box-title">Meta Warm Retargeting (Stage 3)</span><span class="pill p-g">US$ 60</span></div>
+          <ul>
+            <li>IG engagers (30d), 50%+ video viewers, non-converted LP visitors → routed to <strong>LP-C VSL</strong> + countdown creatives.</li>
+          </ul>
+        </div>
+        <div class="box box--gold">
+          <div class="box-top"><span class="box-title">Press &amp; Partner UTMs</span><span class="pill p-r">Drafted</span></div>
+          <ul>
+            <li>TN &amp; Infobae editorial pitches (09/12) + tracked speaker referral links.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="down-arrow"><div class="down-badge">&darr;</div></div>
+
+    <!-- STAGE 3: LANDING PAGES WITH REAL RENDERED SCREENSHOTS -->
+    <section class="stage-card stage-card--slate">
+      <div class="stage-head">
+        <div class="sh-left"><span class="sh-num">STAGE 03 · CAPTURE</span><h2 class="sh-title">3 Working Landing Page Examples (From Your 14-Type Study)</h2></div>
+        <div class="sh-kpi">KPI: LP Conversion % · Scroll Depth · Form Completion · CPL</div>
+      </div>
+      <div class="stage-body cols-3">
+        <div class="lp-preview-card">
+          <div class="lp-shot">
+            <img src="thumbs/lp-a.png" alt="LP-A Squeeze Page preview" />
+            <span class="lp-shot-badge">LP-A · SQUEEZE (#6) · BUILT</span>
+          </div>
+          <div class="lp-meta">
+            <h4>Summit Waitlist Squeeze Page</h4>
+            <p><strong>Traffic:</strong> IG Bio, IG Stories, Reels, Email. 2-step form with B2C/B2B segmentation, live 60fps waveform, transparent cutout authority cards + real voice clips, <code>.ics</code> + WhatsApp share, full legal footer.</p>
+          </div>
+        </div>
+        <div class="lp-preview-card">
+          <div class="lp-shot">
+            <img src="thumbs/lp-b.png" alt="LP-B Editorial LP preview" />
+            <span class="lp-shot-badge">LP-B · EDITORIAL (#1) · BUILT</span>
+          </div>
+          <div class="lp-meta">
+            <h4>“Normal” Ranges Advertorial LP (Levels-Style)</h4>
+            <p><strong>Traffic:</strong> Cold Meta Ads 50/50 A/B test vs. LP-A. Long-form clinical journal (0 early pitch), interactive biomarker simulator, live CGM waveform, cutout specialist cards + audio, B2C/B2B invite.</p>
+          </div>
+        </div>
+        <div class="lp-preview-card">
+          <div class="lp-shot">
+            <img src="thumbs/lp-c.png" alt="LP-C VSL LP preview" />
+            <span class="lp-shot-badge">LP-C · ANTI-HYPE VSL (#2) · BUILT</span>
+          </div>
+          <div class="lp-meta">
+            <h4>90s Clinical Walkthrough VSL (Early Medical-Style)</h4>
+            <p><strong>Traffic:</strong> Warm retargeting &amp; video viewers. VSL w/ chapters + 3-tab Infinia Report preview + B2C Subscription Waitlist vs. B2B Partner list routing + cutout cards &amp; FAQ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="down-arrow"><div class="down-badge">&darr;</div></div>
+
+    <!-- STAGE 4: BOFU EMAIL FLOW WITH REAL PREVIEW SCREENSHOT -->
+    <section class="stage-card">
+      <div class="stage-head">
+        <div class="sh-left"><span class="sh-num">STAGE 04 · BOFU</span><h2 class="sh-title">7-Email Flow (Education First → Countdown) &amp; Warm DBs</h2></div>
+        <div class="sh-kpi">KPI: Open % · Click % · Live Show-Up Rate %</div>
+      </div>
+      <div class="stage-body cols-2">
+        <div class="email-shot">
+          <img src="thumbs/emails.png" alt="Interactive 7-Email Flow Previewer" />
+          <div class="email-shot-cap">LIVE INTERACTIVE EMAIL FLOW PREVIEWER · Desktop/Mobile toggle · email-flows/index.html</div>
+        </div>
+        <div style="display:grid;gap:10px;">
+          <div class="box box--green">
+            <div class="box-top"><span class="box-title">Block 1 · Education (0 Product / Price Pitch)</span><span class="pill p-r">E0–E3 Built</span></div>
+            <ul>
+              <li><strong>E0 (Instant):</strong> High-level Infinia intro (“Con datos, no con promesas”) + Dec 17 confirmation.</li>
+              <li><strong>E1 (Day +1):</strong> The Problem: why “normal” lab ranges (95% avg) arrive late.</li>
+              <li><strong>E2 (Day +3):</strong> Why others fail: 15m visits, generic supplements, unguided wearables.</li>
+              <li><strong>E3 (Day +5):</strong> Personalized protocol benefits + Season 1 quotes.</li>
+            </ul>
+          </div>
+          <div class="box box--gold">
+            <div class="box-top"><span class="box-title">Block 2 · Countdown + Warm DBs + WhatsApp</span><span class="pill p-g">E4–E6B Built</span></div>
+            <ul>
+              <li><strong>E4 (1 Week · 10/12):</strong> Countdown + <code>[Host &amp; Panel TBD]</code> + calendar lock-in.</li>
+              <li><strong>E5 (1 Day · 16/12) + E6A/6B (17/12):</strong> Direct access link at T−24h, T−3h, T−30m.</li>
+              <li><strong>Warm DBs (0 CAC):</strong> 1,086 waitlist + 1,160 Summit I* + optional <strong>WhatsApp T−2h / T−15m</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="down-arrow"><div class="down-badge">&darr;</div></div>
+
+    <!-- STAGE 5: LAUNCH & CONVERT -->
+    <section class="stage-card stage-card--green">
+      <div class="stage-head">
+        <div class="sh-left"><span class="sh-num">STAGE 05 · LAUNCH</span><h2 class="sh-title">Dec 17 Premiere &amp; Post-Launch Conversion (Dec 18–20)</h2></div>
+        <div class="sh-kpi">KPI: Live Attendees · Qualified Leads · Test Sales</div>
+      </div>
+      <div class="stage-body cols-3">
+        <div class="box box--gold">
+          <div class="box-top"><span class="box-title">Dec 17 · Summit de Prelanzamiento</span><span class="pill p-g">Hosts/Panel TBD</span></div>
+          <ul>
+            <li>Online &amp; free · <code>[19:00 ART pending ok]</code> · <code>[Host &amp; Speakers TBD]</code>.</li>
+            <li>Kit giveaway + welcome benefit revealed <strong>on Dec 17 only</strong> (per Candela 25/11).</li>
+          </ul>
+        </div>
+        <div class="box">
+          <div class="box-top"><span class="box-title">Segmented Follow-Up (Dec 18–20)</span><span class="pill p-b">2 Tracks</span></div>
+          <ul>
+            <li><strong>Attendees:</strong> Recap + priority checkout / “Quiero conocer el programa”.</li>
+            <li><strong>No-Shows:</strong> 48–72h replay window (if approved) + next-step CTA.</li>
+          </ul>
+        </div>
+        <div class="box box--green">
+          <div class="box-top"><span class="box-title">Phase 2 Pages (Post-Dec 17)</span><span class="pill p-g">Next Phase</span></div>
+          <ul>
+            <li><strong>LP #5 &amp; #4:</strong> Transparent Offer (<strong>Test USD 590 + Club 50/120/260</strong>) + Sample Report sandbox.</li>
+            <li><strong>LP #9:</strong> B2B2C Embajador / Clinics (Ley 17.132 art. 20) + Instantly after Dec 17.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 02: BEHAVIORAL ACTIVITY TRACKING -->
+    <div class="sec-bar">
+      <div class="sec-eyebrow">PART 02 &middot; USER BEHAVIOR TRACKING ARCHITECTURE (LIVE IN LP-A, LP-B, LP-C · ZERO PII)</div>
+    </div>
+    <section class="track-panel">
+      <div class="track-head">
+        <h3>Unified Event Tracker (<code>shared/analytics.js</code>)</h3>
+        <span>Wired for POST /api/summit/events + GA4 dataLayer + Meta Pixel (0 Clinical Data) + Live Debug Drawer</span>
+      </div>
+      <div class="track-grid">
+        <div class="t-item"><code>page_view</code><p>Captures LP variant (<code>lp_a/b/c</code>), persistent UTMs, referrer, device &amp; IG in-app browser detection.</p></div>
+        <div class="t-item"><code>scroll_depth (25/50/75/90%)</code><p>Measures true reading depth, critical to evaluate LP-B Editorial cold traffic engagement.</p></div>
+        <div class="t-item"><code>section_view &amp; engaged_time</code><p>IntersectionObserver per section + active-tab dwell milestones (<code>15s / 45s / 90s</code>).</p></div>
+        <div class="t-item"><code>vsl_play / chapter / audio</code><p>Tracks VSL chapters, <code>25/50/75/100%</code> retention, and <code>expert_audio_play</code> clips.</p></div>
+        <div class="t-item"><code>audience_segment_selected</code><p>Splits <code>b2c_consumer</code> (subscription waitlist) vs. <code>b2b_partner</code> (clinics/doctors) at signup.</p></div>
+        <div class="t-item"><code>form_start &amp; field_completed</code><p>Tracks first field focus and anonymized completion to pinpoint the exact drop-off step.</p></div>
+        <div class="t-item"><code>registration_completed</code><p>Idempotent conversion with <code>event_id</code> dedupe for Meta CAPI + variant/UTM attribution.</p></div>
+        <div class="t-item"><code>calendar_add &amp; whatsapp_share</code><p>Tracks post-signup <code>.ics</code>/Google Cal locks and 1-tap WhatsApp friend invites.</p></div>
+      </div>
+    </section>
+
+    <!-- PART 03: 15-DAY EXECUTION ROADMAP -->
+    <div class="sec-bar">
+      <div class="sec-eyebrow">PART 03 &middot; 15-DAY EXECUTION ROADMAP (DEC 3 &rarr; DEC 17)</div>
+    </div>
+    <section class="cal-card">
+      <div class="week-block">
+        <div class="week-title">WEEK 1 · DEC 03 → DEC 07 (SETUP, PHOTO SHIFT &amp; LOCK APPROVALS BEFORE AR HOLIDAY)</div>
+        <div class="week-grid">
+          <div class="day-col"><div class="dc-head"><span>THU 03</span><span>D−14</span></div><div class="chip c-g">Reel Flor (Q) + E01</div><div class="chip c-s">Story #1 Poll + Link</div><div class="chip c-n">LP-A QA + Tracking QA</div></div>
+          <div class="day-col"><div class="dc-head"><span>FRI 04</span><span>D−13</span></div><div class="chip c-gold">Photo Car: Summit II</div><div class="chip c-s">Story #2 + Speaker Kits</div><div class="chip c-n">Finalize LP-B Editorial</div></div>
+          <div class="day-col"><div class="dc-head"><span>SAT 05</span><span>D−12</span></div><div class="chip c-soft">E03 TT/Shorts</div><div class="chip c-soft">Email E0–E3 Auto Ready</div></div>
+          <div class="day-col"><div class="dc-head"><span>SUN 06</span><span>D−11</span></div><div class="chip c-soft">E04 TT/Shorts</div><div class="chip c-s">Story #3 S1 Proof + CD</div></div>
+          <div class="day-col day-col--hol"><div class="dc-head"><span>MON 07*</span><span>HOLIDAY</span></div><div class="chip c-g">Reel r22 (Q) + E05</div><div class="chip c-soft">Holiday Form Guard</div></div>
+        </div>
+      </div>
+      <div class="week-block">
+        <div class="week-title">WEEK 2 · DEC 08 → DEC 12 (COLD META A/B TEST: LP-A VS LP-B + 1-WEEK COUNTDOWN)</div>
+        <div class="week-grid">
+          <div class="day-col day-col--hol"><div class="dc-head"><span>TUE 08*</span><span>HOLIDAY</span></div><div class="chip c-g">Car c03 Photo (Q) + E06</div><div class="chip c-s">Story #4 Myth + Link</div></div>
+          <div class="day-col"><div class="dc-head"><span>WED 09</span><span>D−8</span></div><div class="chip c-g">Reel r24 (Q) + E07 VO₂</div><div class="chip c-s">Story #5 +1.160 Link</div><div class="chip c-n">Meta Stage 1 (US$90 A/B)</div></div>
+          <div class="day-col"><div class="dc-head"><span>THU 10</span><span>T−1 WK</span></div><div class="chip c-gold">Photo Car: Panel (TBD)</div><div class="chip c-s">Story #6 + E08 ApoB</div><div class="chip c-gold">Email 4: 1 Week Left</div></div>
+          <div class="day-col"><div class="dc-head"><span>FRI 11</span><span>D−6</span></div><div class="chip c-g">Reel r13 (Q) + E09 HRV</div><div class="chip c-s">Story #7 Q-Box + Link</div><div class="chip c-n">Read LP-A vs LP-B Data</div></div>
+          <div class="day-col"><div class="dc-head"><span>SAT 12</span><span>D−5</span></div><div class="chip c-soft">E10 TT/Shorts</div><div class="chip c-g">Meta Stage 2 Scale ($100)</div></div>
+        </div>
+      </div>
+      <div class="week-block">
+        <div class="week-title">LAUNCH WEEK · DEC 13 → DEC 17 (RETARGETING LP-C VSL, TEASERS &amp; MAXIMUM SHOW-UP)</div>
+        <div class="week-grid">
+          <div class="day-col"><div class="dc-head"><span>SUN 13</span><span>D−4</span></div><div class="chip c-soft">E11 TT/Shorts</div><div class="chip c-s">Story #8 4d CD + Link</div><div class="chip c-n">Meta Stage 3 Retarget ($60)</div></div>
+          <div class="day-col"><div class="dc-head"><span>MON 14</span><span>D−3</span></div><div class="chip c-n">Adelanto 1 + Car Agenda</div><div class="chip c-s">Story #9 Teaser + Link</div><div class="chip c-soft">Full Tech Rehearsal</div></div>
+          <div class="day-col"><div class="dc-head"><span>TUE 15</span><span>D−2</span></div><div class="chip c-n">Adelanto 2 + Car Q&amp;A</div><div class="chip c-s">Story #10 Q&amp;A + Link</div><div class="chip c-soft">Email Deliverability Check</div></div>
+          <div class="day-col"><div class="dc-head"><span>WED 16</span><span>T−1 DAY</span></div><div class="chip c-n">Adelanto 3 + E14 + Mañana</div><div class="chip c-s">Story #11 Mañana CD</div><div class="chip c-gold">Email 5: 1 Day Left</div></div>
+          <div class="day-col day-col--launch"><div class="dc-head"><span>THU 17</span><span>LAUNCH</span></div><div class="chip c-gold">Hoy Photo + Apertura</div><div class="chip c-gold">Story ×3 (9h/13h/18:30)</div><div class="chip c-n">E6A T−3h · E6B T−30m + WA</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 04: BLIND SPOTS + GATES -->
+    <div class="sec-bar">
+      <div class="sec-eyebrow">PART 04 &middot; BLIND SPOTS TO PLUG &amp; SIGN-OFF GATES</div>
+    </div>
+    <section class="bottom-grid">
+      <div class="panel">
+        <h3>6 High-Leverage Gaps to Close Before Dec 17</h3>
+        <div class="gaps">
+          <div class="gap"><h4>1. Live #cta Misses Dec 17</h4><p><code>infinia-longevity.com/#cta</code> &amp; <code>/summit</code> are outdated. Zero ad spend until live LP displays Dec 17 + passes mobile QA.</p></div>
+          <div class="gap"><h4>2. Email Throughput (Instantly vs Resend)</h4><p>Instantly Growth caps at 1,000 (~240/day). Use Resend/Brevo for synchronized T−24h / T−3h / T−30m blasts.</p></div>
+          <div class="gap"><h4>3. Show-Up Boost (Cal + WhatsApp)</h4><p>Add 1-click Google Cal / <code>.ics</code> + optional WhatsApp T−2h/15m reminder to lift attendance +15–20 pts.</p></div>
+          <div class="gap"><h4>4. Zero-CAC Viral Loops</h4><p>Thank-You WhatsApp friend invite + IG Comment “SUMMIT” → auto-DM link on Reels.</p></div>
+          <div class="gap"><h4>5. Ad Rights &amp; Health Policy</h4><p>Written speaker rights before paid spend + zero biomarkers/conditions in Meta targeting or events.</p></div>
+          <div class="gap"><h4>6. Post-Summit Checkout &amp; Kit Stock</h4><p>Verify Stripe (T-050/T-943), box/sensor stock (T-932), and real kit photos before Dec 17 demand hits.</p></div>
+        </div>
+      </div>
+      <div class="panel panel--dark">
+        <h3>Approval Gates Before Execution</h3>
+        <ul class="gates">
+          <li><span>Candela</span><div>Define <strong>Dec 17 Host &amp; Speakers (all TBD)</strong>, exact ART time, and replay decision.</div></li>
+          <li><span>Candela</span><div>Approve live LP destination, broadcast email sender, <strong>US$ 250 Meta budget</strong>, and 7 emails.</div></li>
+          <li><span>Candela</span><div>Confirm inclusion of Summit I list (1,160) &amp; Dec 4–17 photo-led pieces.</div></li>
+          <li><span>Anahí</span><div>Clinical sign-off on educational scripts (E01–E14) &amp; Editorial LP-B (Slide 17).</div></li>
+          <li><span>Ryan/Alex</span><div>Updated waitlist export, Stripe readiness, and checkout handoff for Dec 17.</div></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>DESKTOP PREVIEW HUB: Trabajo/salidas/2026-12-02-lanzamiento/index.html &middot; SSOT BRIEF: infinia-gestion/marketing/lanzamiento/BRIEF-FINAL-LANZAMIENTO-2026-12-17.md</span>
+      <span>HOSTS &amp; SPEAKERS FOR DEC 17 ARE PLACEHOLDERS ONLY &middot; NOTHING LIVE WITHOUT CANDELA OK</span>
+    </footer>
+  </div>
+</body>
+</html>

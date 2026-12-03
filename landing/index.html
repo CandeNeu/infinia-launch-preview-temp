@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-lp-variant="lp_a_squeeze">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infinia Longevity · Prelanzamiento 17 de diciembre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/motion.css" />
+  <link rel="stylesheet" href="../shared/ui.css" />
+  <style>
+    :root {
+      --navy: #081d30;
+      --navy-2: #0d2740;
+      --green: #24352f;
+      --cream: #f5f0ea;
+      --paper: #eee9df;
+      --white: #fbf9f5;
+      --ink: #16110d;
+      --ink-soft: #4c453e;
+      --gold: #c8b080;
+      --gold-stroke: #a88850;
+      --gold-text: #6e5228;
+      --sage: #7e9a84;
+      --muted: #b9ad9c;
+      --line-dark: rgba(200,176,128,.22);
+      --line: rgba(22,17,13,.11);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Montserrat", -apple-system, sans-serif; color: var(--ink); background: var(--cream); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    .launch-bar { background: #051320; color: var(--cream); border-bottom: 1px solid var(--line-dark); font-family: "IBM Plex Mono", monospace; font-size: 11.5px; letter-spacing: .08em; }
+    .launch-bar__in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 40px; padding: 8px 0; flex-wrap: wrap; }
+    .launch-bar__meta { display: inline-flex; align-items: center; gap: 9px; color: var(--muted); }
+    .pulse { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); animation: pulse 2.2s infinite; }
+    @keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(200,176,128,.55)} 70%{box-shadow:0 0 0 7px rgba(200,176,128,0)} 100%{box-shadow:0 0 0 0 rgba(200,176,128,0)} }
+    .cd { display: inline-flex; gap: 6px; color: var(--gold); }
+    .cd strong { color: var(--cream); font-weight: 500; }
+
+    .header { position: sticky; top: 0; z-index: 40; background: rgba(8,29,48,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line-dark); }
+    .header__in { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 20px; }
+    .wm { font-size: 14px; letter-spacing: .25em; color: var(--cream); }
+    .wm b { font-weight: 700; }
+    .wm span { font-weight: 300; opacity: .62; }
+    .nav { display: flex; gap: 26px; font-size: 13px; color: var(--muted); }
+    .nav a:hover { color: var(--cream); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 24px; border-radius: 5px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border: 1px solid transparent; transition: .2s ease; }
+    .btn--gold { background: var(--gold); color: var(--navy); box-shadow: 0 8px 24px rgba(200,176,128,.22); }
+    .btn--gold:hover { background: #d8c49a; }
+    .btn--outline { border-color: rgba(200,176,128,.55); color: var(--cream); background: transparent; padding: 9px 16px; font-size: 12.5px; }
+    .btn--full { width: 100%; }
+
+    .hero { position: relative; background: var(--navy); color: var(--cream); padding: 54px 0 68px; overflow: hidden; }
+    .hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; opacity: .24; }
+    .hero__scrim { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(8,29,48,.95) 0%, rgba(8,29,48,.82) 55%, rgba(8,29,48,.88) 100%); }
+    .hero__grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 48px; align-items: center; }
+
+    .hero h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.8rem, 4.9vw, 4.3rem); font-weight: 500; line-height: 1.02; letter-spacing: -.02em; margin-bottom: 18px; }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero__sub { font-size: 16.5px; color: #e2dad0; max-width: 48ch; margin-bottom: 22px; font-weight: 300; line-height: 1.6; }
+
+    .telemetry-strip { background: rgba(5,19,32,.78); border: 1px solid rgba(200,176,128,.34); border-radius: 12px; padding: 14px 18px; margin-bottom: 22px; max-width: 520px; }
+    .tel-top { display: flex; justify-content: space-between; align-items: center; font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--gold); margin-bottom: 6px; }
+    .tel-live { display: inline-flex; align-items: center; gap: 6px; color: #a7c9ae; }
+    .tel-dot { width: 6px; height: 6px; border-radius: 50%; background: #8ec99a; box-shadow: 0 0 8px #8ec99a; animation: pulse 1.8s infinite; }
+    .tel-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(200,176,128,.16); font-size: 11px; color: var(--muted); }
+    .tel-metrics strong { display: block; font-family: "IBM Plex Mono", monospace; font-size: 13px; color: var(--cream); }
+
+    .hero__proof { display: flex; align-items: center; gap: 14px; }
+    .avatars { display: flex; }
+    .avatars img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid var(--navy); background: #14324c; margin-left: -10px; }
+    .avatars img:first-child { margin-left: 0; }
+    .hero__proof p { font-size: 13.5px; color: #d6cec2; }
+    .hero__proof strong { color: var(--cream); }
+
+    .card { background: rgba(13,39,64,.94); backdrop-filter: blur(12px); border: 1px solid rgba(200,176,128,.38); border-radius: 14px; padding: 28px; box-shadow: 0 24px 60px rgba(0,0,0,.38); }
+    .card h2 { font-family: "Cormorant Garamond", serif; font-size: 2rem; font-weight: 500; line-height: 1.08; margin-bottom: 8px; color: var(--cream); }
+    .card > p { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
+    .form { display: grid; gap: 12px; }
+    .hp { position: absolute; left: -9999px; }
+    .field { display: grid; gap: 5px; }
+    .field label { font-size: 12px; color: #e4ddd2; font-weight: 500; }
+    .field input { height: 44px; padding: 0 14px; border-radius: 5px; border: 1px solid rgba(200,176,128,.28); background: rgba(8,29,48,.75); color: var(--cream); font-family: inherit; font-size: 14px; outline: none; }
+    .field input:focus { border-color: var(--gold); }
+    .check { display: grid; grid-template-columns: 16px 1fr; gap: 10px; align-items: start; font-size: 12px; color: var(--muted); cursor: pointer; }
+    .check input { margin-top: 2px; accent-color: var(--gold); }
+    .form-err { font-size: 12.5px; color: var(--gold); background: rgba(200,176,128,.12); padding: 9px 12px; border-radius: 4px; }
+    .foot-note { text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
+    .sec { padding: 80px 0; }
+    .sec--dark { background: var(--navy); color: var(--cream); }
+    .sec--green { background: var(--green); color: var(--cream); }
+    .sec--navy { background: #061727; color: var(--cream); text-align: center; }
+    .sec-head { max-width: 680px; margin-bottom: 36px; }
+    .sec-head h2 { font-family: "Cormorant Garamond", serif; font-size: clamp(2.1rem, 3.6vw, 3.1rem); font-weight: 500; line-height: 1.06; color: var(--navy); margin-bottom: 10px; }
+    .sec-head h2 em { font-style: italic; color: var(--gold-text); }
+    .sec-head p { color: var(--ink-soft); font-size: 15.5px; }
+    .sec--dark .sec-head h2, .sec--green .sec-head h2 { color: var(--cream); }
+    .sec--dark .sec-head h2 em, .sec--green .sec-head h2 em { color: var(--gold); }
+    .sec--dark .sec-head p, .sec--green .sec-head p { color: #d8d0c4; }
+
+    .photo-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .p-card { background: var(--white); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: 0 12px 30px rgba(22,17,13,.06); display: flex; flex-direction: column; }
+    .p-card .photo-zoom { height: 230px; }
+    .p-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+    .p-card__body { padding: 20px 22px 22px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .p-card h3 { font-family: "Cormorant Garamond", serif; font-size: 1.6rem; font-weight: 600; color: var(--navy); line-height: 1.15; }
+    .p-card p { font-size: 14px; color: var(--ink-soft); line-height: 1.55; }
+    .mini-meter { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--gold-text); }
+    .mini-meter .anim-bar-track { background: rgba(8,29,48,.1); margin-top: 6px; }
+
+    .sys-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .sys-tab { padding: 10px 18px; border-radius: 99px; border: 1px solid var(--line-dark); background: rgba(255,255,255,.04); color: #dcd4c8; font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer; transition: .2s ease; }
+    .sys-tab:hover { border-color: var(--gold); color: var(--cream); }
+    .sys-tab.active { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 700; box-shadow: 0 0 18px rgba(200,176,128,.4); }
+    .sys-stage { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center; background: #0c2339; border: 1px solid rgba(200,176,128,.34); border-radius: 16px; padding: 28px; }
+    .sys-bars { display: grid; gap: 16px; }
+    .sb-row { display: grid; gap: 6px; }
+    .sb-top { display: flex; justify-content: space-between; font-size: 13px; }
+    .sb-top span { color: var(--muted); font-family: "IBM Plex Mono", monospace; font-size: 11.5px; }
+    .sb-top strong { color: var(--cream); }
+    .sys-chart-box { background: rgba(5,19,32,.72); border: 1px solid var(--line-dark); border-radius: 12px; padding: 20px; }
+    .sys-chart-box h3 { font-family: "Cormorant Garamond", serif; font-size: 1.8rem; color: var(--cream); margin-bottom: 6px; }
+    .sys-chart-box p { font-size: 13.5px; color: #d6cec2; margin-bottom: 14px; }
+    .sys-svg { width: 100%; height: 115px; display: block; }
+
+    .final-cd { display: inline-grid; grid-template-columns: repeat(4, 82px); gap: 10px; margin: 22px 0 26px; }
+    .fc { padding: 14px 8px; border: 1px solid var(--line-dark); border-radius: 6px; background: rgba(255,255,255,.03); }
+    .fc strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 2rem; color: var(--gold); line-height: 1; margin-bottom: 4px; }
+    .fc span { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--muted); text-transform: uppercase; }
+
+    footer { background: #051320; color: var(--muted); padding: 36px 0 88px; font-size: 12.5px; border-top: 1px solid var(--line-dark); }
+    .foot__in { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
+    .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .foot-links a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+    .foot-links a:hover { color: var(--cream); }
+
+    @media (max-width: 960px) {
+      .hero__grid, .photo-cards, .sys-stage { grid-template-columns: 1fr; }
+      .nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="launch-bar">
+    <div class="container launch-bar__in">
+      <div class="launch-bar__meta">
+        <span class="pulse" aria-hidden="true"></span>
+        <span>PRELANZAMIENTO &middot; JUEVES 17 DE DICIEMBRE &middot; ONLINE Y GRATUITO</span>
+      </div>
+      <div class="cd" aria-live="polite">
+        <span><strong data-cd="days">--</strong>d</span> :
+        <span><strong data-cd="hours">--</strong>h</span> :
+        <span><strong data-cd="minutes">--</strong>m</span> :
+        <span><strong data-cd="seconds">--</strong>s</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__in">
+      <a href="../index.html" class="wm"><b>INFINIA</b> <span>LONGEVITY</span></a>
+      <nav class="nav">
+        <a href="#problema">Por qué importa</a>
+        <a href="#sistemas">Los 5 sistemas</a>
+        <a href="#edicion-anterior">Edición anterior</a>
+      </nav>
+      <a href="#lista-espera" class="btn btn--outline" data-track-cta="header_cta">Anotarme gratis</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero living-bg" id="hero" data-constellation data-track-section="hero">
+      <img class="hero__bg ed-grade" src="../assets/editorial/walk_photo.jpg" data-parallax="0.14" alt="" />
+      <div class="hero__scrim"></div>
+      <div class="container hero__grid">
+        <div>
+          <h1>Tus análisis dicen &ldquo;normal&rdquo;.<br /><em>Tu biología cuenta otra historia.</em></h1>
+          <p class="hero__sub">
+            El <strong>17 de diciembre</strong> abrimos Infinia con un encuentro virtual gratuito. Recibí antes nuestra serie breve por mail sobre protocolos personalizados y asegurá tu lugar primero.
+          </p>
+
+          <div class="telemetry-strip spot-card">
+            <div class="tel-top">
+              <span>LECTURA INTEGRADA · SEÑAL EN VIVO</span>
+              <span class="tel-live"><i class="tel-dot"></i>CONTINUO</span>
+            </div>
+            <div style="height:68px;"><canvas class="live-wave-canvas" data-live-wave data-wave-mode="spike"></canvas></div>
+            <div class="tel-metrics">
+              <div><strong data-count-to="100" data-prefix="+">+100</strong>Biomarcadores</div>
+              <div><strong data-count-to="14" data-suffix=" días">14 días</strong>Lectura diaria</div>
+              <div><strong data-count-to="1160" data-prefix="+">+1.160</strong>En Edición I</div>
+            </div>
+          </div>
+
+          <div class="hero__proof">
+            <div class="avatars">
+              <img src="../assets/cutouts/marcelo-campos.png" alt="" />
+              <img src="../assets/cutouts/flor-leinado.png" alt="" />
+              <img src="../assets/cutouts/sol-attie.png" alt="" />
+              <img src="../assets/cutouts/pablo-de-caso.png" alt="" />
+            </div>
+            <p>Online y sin costo · Anfitrión y panel del 17/12 anunciados próximamente.</p>
+          </div>
+        </div>
+
+        <aside class="card spot-card" data-no-tilt data-smart-form id="lista-espera" data-track-section="form">
+          <h2>Reservá tu lugar gratis</h2>
+          <p>En 10 segundos. Elegí tu perfil para recibir la serie previa adecuada y el acceso del 17/12.</p>
+
+          <div class="seg-switch" role="group" aria-label="Tipo de registro">
+            <button type="button" class="seg-btn active" data-seg="b2c_consumer">Para mi salud</button>
+            <button type="button" class="seg-btn" data-seg="b2b_partner">Profesional / Partner</button>
+          </div>
+
+          <form class="form" novalidate>
+            <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" />
+            <div class="b2b-role-wrap" hidden>
+              <select name="partnerRole" aria-label="Especialidad o rol">
+                <option value="medico">Soy médico/a</option>
+                <option value="nutricionista">Soy nutricionista</option>
+                <option value="deporte">Trabajo en movimiento / deporte</option>
+                <option value="clinica">Dirijo una clínica o centro</option>
+                <option value="difusion">Quiero ser partner de difusión</option>
+              </select>
+            </div>
+            <div class="field"><label for="a-name">Nombre</label><input id="a-name" name="firstName" type="text" placeholder="Tu nombre" required /></div>
+            <div class="field"><label for="a-email">Email</label><input id="a-email" name="email" type="email" placeholder="nombre@ejemplo.com" required /></div>
+            <label class="check"><input type="checkbox" name="consent" required /><span>Acepto recibir por mail la serie previa y el acceso al 17/12 según la <a href="../legal/privacidad.html" style="color:var(--gold);text-decoration:underline;">Política de Privacidad</a>.</span></label>
+            <p class="form-err" hidden></p>
+            <button type="submit" class="btn btn--gold btn--full" data-track-cta="hero_form_submit">Reservar mi lugar gratis &rarr;</button>
+            <p class="foot-note">Sin costo ni spam. Podés darte de baja cuando quieras.</p>
+          </form>
+
+          <div class="step2-card" hidden>
+            <span class="step2-badge">LISTA DE ESPERA CONFIRMADA</span>
+            <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:#f5f0ea;">Ya estás adentro.</h3>
+            <p class="step2-msg" style="font-size:13.5px;color:#dfd7cb;"></p>
+            <div class="step2-wa-row">
+              <input type="tel" name="step2Whatsapp" placeholder="WhatsApp opcional (aviso 30 min antes)" />
+              <button type="button" class="step2-btn step2-btn--gold" data-wa-save>Avisarme</button>
+            </div>
+            <div class="step2-actions">
+              <button type="button" class="step2-btn" data-ics-btn>Agendar 17/12 (.ics)</button>
+              <a class="step2-btn" href="https://wa.me/?text=Me%20anot%C3%A9%20al%20encuentro%20gratuito%20de%20Infinia%20Longevity%20del%2017%20de%20diciembre.%20Te%20paso%20el%20link%3A%20https%3A%2F%2Fwww.infinia-longevity.com" target="_blank" rel="noopener" data-track-cta="whatsapp_share_click">Invitar por WhatsApp</a>
+              <button type="button" class="step2-btn" data-reset-btn>Nuevo registro</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="bio-marquee">
+      <div class="bio-marquee__track">
+        <span class="bio-pill"><i></i>ApoB <span>Cardiovascular</span></span>
+        <span class="bio-pill"><i></i>Glucosa 24/7 <span>Curva continua</span></span>
+        <span class="bio-pill"><i></i>Insulina &amp; HOMA-IR <span>Metabólico</span></span>
+        <span class="bio-pill"><i></i>PCR ultrasensible <span>Inflamación</span></span>
+        <span class="bio-pill"><i></i>Cortisol 8h / 16h <span>Hormonal</span></span>
+        <span class="bio-pill"><i></i>VO₂ máx <span>Capacidad aeróbica</span></span>
+        <span class="bio-pill"><i></i>HRV &amp; Sueño REM <span>Recuperación</span></span>
+        <span class="bio-pill"><i></i>Fuerza de agarre <span>Autonomía</span></span>
+        <span class="bio-pill"><i></i>ApoB <span>Cardiovascular</span></span>
+        <span class="bio-pill"><i></i>Glucosa 24/7 <span>Curva continua</span></span>
+        <span class="bio-pill"><i></i>Insulina &amp; HOMA-IR <span>Metabólico</span></span>
+        <span class="bio-pill"><i></i>PCR ultrasensible <span>Inflamación</span></span>
+        <span class="bio-pill"><i></i>Cortisol 8h / 16h <span>Hormonal</span></span>
+        <span class="bio-pill"><i></i>VO₂ máx <span>Capacidad aeróbica</span></span>
+        <span class="bio-pill"><i></i>HRV &amp; Sueño REM <span>Recuperación</span></span>
+        <span class="bio-pill"><i></i>Fuerza de agarre <span>Autonomía</span></span>
+      </div>
+    </div>
+
+    <section class="sec" id="problema" data-track-section="problem_contrast">
+      <div class="container">
+        <div class="sec-head reveal">
+          <h2>Por qué los chequeos sueltos <em>ya no alcanzan.</em></h2>
+          <p>Tres límites del enfoque tradicional y qué cambia cuando los datos se leen en conjunto.</p>
+        </div>
+        <div class="photo-cards">
+          <article class="p-card spot-card reveal">
+            <div class="photo-zoom"><img class="ed-grade" src="../assets/editorial/floor_photo.jpg" alt="" /></div>
+            <div class="p-card__body">
+              <h3>Fuerza y capacidad real</h3>
+              <p>Un análisis anual en ayunas no mide tu fuerza funcional ni tu reserva física para los próximos 20 años.</p>
+              <div class="mini-meter"><span>Prevención funcional</span><div class="anim-bar-track"><div class="anim-bar-fill" style="width:90%"></div></div></div>
+            </div>
+          </article>
+          <article class="p-card spot-card reveal reveal-d1">
+            <div class="photo-zoom"><img class="ed-grade" src="../assets/editorial/market_photo.jpg" alt="" /></div>
+            <div class="p-card__body">
+              <h3>Basta de recetas copiadas</h3>
+              <p>La misma comida genera respuestas completamente distintas en cada metabolismo. Medir reemplaza adivinar.</p>
+              <div class="mini-meter"><span>Personalización real</span><div class="anim-bar-track"><div class="anim-bar-fill" style="width:95%"></div></div></div>
+            </div>
+          </article>
+          <article class="p-card spot-card reveal reveal-d2">
+            <div class="photo-zoom"><img class="ed-grade" src="../assets/editorial/breath_photo.jpg" alt="" /></div>
+            <div class="p-card__body">
+              <h3>Datos con criterio médico</h3>
+              <p>La tecnología ordena señales complejas; un médico en longevidad las traduce en dos o tres prioridades claras.</p>
+              <div class="mini-meter"><span>Lectura clínica integrada</span><div class="anim-bar-track"><div class="anim-bar-fill" style="width:100%"></div></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--dark living-bg" id="sistemas" data-constellation data-track-section="systems_explorer">
+      <div class="container">
+        <div class="sec-head reveal">
+          <h2>Explorá cómo se conectan <em>los cinco sistemas.</em></h2>
+          <p>Tocá cada sistema para ver qué queda afuera en una consulta básica y qué lee un protocolo integrado.</p>
+        </div>
+        <div class="sys-tabs" role="tablist">
+          <button type="button" class="sys-tab active" data-sys="metabolico">Metabólico</button>
+          <button type="button" class="sys-tab" data-sys="cardio">Cardiovascular</button>
+          <button type="button" class="sys-tab" data-sys="inflamacion">Inflamación</button>
+          <button type="button" class="sys-tab" data-sys="hormonal">Hormonal</button>
+          <button type="button" class="sys-tab" data-sys="recuperacion">Sueño y Estrés</button>
+        </div>
+        <div class="sys-stage spot-card reveal" data-no-tilt>
+          <div class="sys-bars" id="sys-bars"></div>
+          <div class="sys-chart-box">
+            <h3 id="sys-title">Metabólico en vivo</h3>
+            <p id="sys-desc"></p>
+            <svg class="sys-svg" id="sys-svg" viewBox="0 0 380 110" fill="none"></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--green" id="edicion-anterior" data-track-section="summit_season_1">
+      <div class="container">
+        <div class="sec-head reveal">
+          <h2>Voces reales de nuestra <em>primera edición.</em></h2>
+          <p>Más de 1.160 personas se sumaron a la Temporada 1. Escuchá un fragmento de cada especialista y conocé su mirada.</p>
+        </div>
+
+        <div class="cutout-grid">
+          <article class="cutout-card cutout-card--dark spot-card reveal">
+            <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/marcelo-campos.png" alt="Dr. Marcelo Campos" /></div>
+            <div class="cutout-content">
+              <div class="cutout-head"><h4>Dr. Marcelo Campos</h4><a class="cutout-ig" href="https://www.instagram.com/dr.marcelo_campos/" target="_blank" rel="noopener" data-track-cta="a_ig_marcelo">@dr.marcelo_campos &nearr;</a></div>
+              <span class="cutout-role">Médico · Longevidad y antienvejecimiento</span>
+              <div class="cutout-quote">«Un reloj detectó una arritmia silenciosa que evitó un ACV.»</div>
+              <p class="cutout-note">Cómo la IA y los wearables cruzan señales que una consulta de 15 minutos pasa por alto.</p>
+              <button type="button" class="voice-btn" data-audio="../assets/audio/marcelo.mp3" data-speaker="marcelo" data-label="Escuchar voz (28 s)">
+                <span class="eq-bars"><i></i><i></i><i></i></span><span class="v-label">Escuchar voz (28 s)</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="cutout-card cutout-card--dark spot-card reveal reveal-d1">
+            <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/flor-leinado.png" alt="Dra. Flor Leinado" /></div>
+            <div class="cutout-content">
+              <div class="cutout-head"><h4>Dra. Flor Leinado</h4><a class="cutout-ig" href="https://www.instagram.com/dra.florleinado/" target="_blank" rel="noopener" data-track-cta="a_ig_flor">@dra.florleinado &nearr;</a></div>
+              <span class="cutout-role">Médica · Medicina del deporte</span>
+              <div class="cutout-quote">«Si te levantás del piso sin usar las manos, de la silla te vas a levantar.»</div>
+              <p class="cutout-note">Por qué la prevención empieza con fuerza funcional y capacidad años antes del consultorio.</p>
+              <button type="button" class="voice-btn" data-audio="../assets/audio/flor.mp3" data-speaker="flor" data-label="Escuchar voz (28 s)">
+                <span class="eq-bars"><i></i><i></i><i></i></span><span class="v-label">Escuchar voz (28 s)</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="cutout-card cutout-card--dark spot-card reveal reveal-d2">
+            <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/sol-attie.png" alt="Lic. Sol Attie" /></div>
+            <div class="cutout-content">
+              <div class="cutout-head"><h4>Lic. Sol Attie</h4><a class="cutout-ig" href="https://www.instagram.com/sol_attie/" target="_blank" rel="noopener" data-track-cta="a_ig_sol">@sol_attie &nearr;</a></div>
+              <span class="cutout-role">Lic. en Nutrición · UBA</span>
+              <div class="cutout-quote">«No existe una receta igual para todos: importa tu respuesta real.»</div>
+              <p class="cutout-note">Proteína, masa muscular y nutrición real frente a las modas genéricas de redes.</p>
+              <button type="button" class="voice-btn" data-audio="../assets/audio/sol.mp3" data-speaker="sol" data-label="Escuchar voz (25 s)">
+                <span class="eq-bars"><i></i><i></i><i></i></span><span class="v-label">Escuchar voz (25 s)</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="cutout-card cutout-card--dark spot-card reveal reveal-d3">
+            <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/pablo-de-caso.png" alt="Dr. Pablo De Caso" /></div>
+            <div class="cutout-content">
+              <div class="cutout-head"><h4>Dr. Pablo De Caso</h4><a class="cutout-ig" href="https://www.instagram.com/drdecasopablo/" target="_blank" rel="noopener" data-track-cta="a_ig_pablo">@drdecasopablo &nearr;</a></div>
+              <span class="cutout-role">Médico · Reumatología integrativa</span>
+              <div class="cutout-quote">«Longevidad es llegar con lucidez, autoválido y con propósito.»</div>
+              <p class="cutout-note">El caso real del tenista de 80 años N.º 10 del mundo y por qué no existe una píldora mágica.</p>
+              <button type="button" class="voice-btn" data-audio="../assets/audio/pablo.mp3" data-speaker="pablo" data-label="Escuchar voz (17 s)">
+                <span class="eq-bars"><i></i><i></i><i></i></span><span class="v-label">Escuchar voz (17 s)</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="endcard-stamp reveal">
+          <div class="endcard-stamp__line">Con datos, no con promesas.</div>
+          <div class="endcard-stamp__meta">INFINIA LONGEVITY &middot; NUEVA EDICIÓN: JUEVES 17 DE DICIEMBRE (ELENCO ANUNCIADO PRÓXIMAMENTE)</div>
+        </div>
+        <p class="review-only" style="margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c8b080;">[REVIEW MODE: anfitrión/a y especialistas del 17/12 sin definir; conectar endpoint real antes de pautar.]</p>
+      </div>
+    </section>
+
+    <section class="sec sec--navy" id="final-cta" data-track-section="final_cta">
+      <div class="container reveal">
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.3rem);font-weight:500;line-height:1.06;">
+          Medí. Entendé. Cambiá.<br /><em style="color:var(--gold);">Guardá tu lugar para el 17 de diciembre.</em>
+        </h2>
+        <div class="final-cd">
+          <div class="fc"><strong data-cd="days">--</strong><span>Días</span></div>
+          <div class="fc"><strong data-cd="hours">--</strong><span>Horas</span></div>
+          <div class="fc"><strong data-cd="minutes">--</strong><span>Min</span></div>
+          <div class="fc"><strong data-cd="seconds">--</strong><span>Seg</span></div>
+        </div>
+        <div><a href="#lista-espera" class="btn btn--gold" data-track-cta="bottom_cta">Anotarme gratis &rarr;</a></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-sticky-cta">
+    <span><strong>17 DE DICIEMBRE · GRATIS</strong>Reservá tu lugar en 10 s</span>
+    <a href="#lista-espera" data-track-cta="mobile_sticky_cta">Anotarme &rarr;</a>
+  </div>
+
+  <footer>
+    <div class="container foot__in">
+      <div>
+        <span class="wm"><b>INFINIA</b> <span>LONGEVITY</span></span>
+        <p style="margin-top:6px;">Contenido educativo. No diagnostica enfermedades ni reemplaza consulta médica · &copy; 2026 Infinia Longevity</p>
+      </div>
+      <div class="foot-links">
+        <a href="../legal/privacidad.html">Política de Privacidad</a>
+        <a href="../legal/terminos.html">Términos y Condiciones</a>
+        <a href="../legal/aviso-medico.html">Aviso Médico</a>
+        <a href="mailto:info@infinia-longevity.com">info@infinia-longevity.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../shared/analytics.js"></script>
+  <script src="../shared/motion.js"></script>
+  <script src="../shared/ui.js"></script>
+  <script>
+    const LAUNCH_TS = new Date("2026-12-17T19:00:00-03:00").getTime();
+    const pad = (n) => String(Math.max(0, n)).padStart(2, "0");
+    function updateCD() {
+      const diff = Math.max(0, LAUNCH_TS - Date.now());
+      document.querySelectorAll('[data-cd="days"]').forEach((e) => (e.textContent = pad(Math.floor(diff / 86400000))));
+      document.querySelectorAll('[data-cd="hours"]').forEach((e) => (e.textContent = pad(Math.floor((diff % 86400000) / 3600000))));
+      document.querySelectorAll('[data-cd="minutes"]').forEach((e) => (e.textContent = pad(Math.floor((diff % 3600000) / 60000))));
+      document.querySelectorAll('[data-cd="seconds"]').forEach((e) => (e.textContent = pad(Math.floor((diff % 60000) / 1000))));
+    }
+    updateCD(); setInterval(updateCD, 1000);
+
+    const SYSTEMS = {
+      metabolico: { title: "Metabólico en vivo", desc: "Cruzar glucosa continua con insulina en ayunas y HbA1c revela picos diarios invisibles en un análisis aislado.", bars: [{ name: "Insulina + HOMA-IR", tag: "Sensibilidad temprana", pct: 86 }, { name: "Curva continua 24 h", tag: "Impacto real de comidas", pct: 95 }, { name: "HbA1c (memoria 90 días)", tag: "Promedio metabólico", pct: 78 }], path: "M10 86 C 55 84, 82 26, 132 34 C 185 42, 215 74, 265 62 C 308 52, 338 36, 370 42", dot: [132, 34] },
+      cardio: { title: "Cardiovascular de precisión", desc: "ApoB y Lp(a) muestran riesgo real en partículas incluso cuando el colesterol tradicional da «normal».", bars: [{ name: "ApoB (conteo de partículas)", tag: "Más preciso que LDL", pct: 92 }, { name: "Lp(a) genética", tag: "Una medición clave", pct: 80 }, { name: "Ratio TG / HDL + Homocisteína", tag: "Perfil vascular completo", pct: 85 }], path: "M10 74 C 65 68, 120 58, 175 46 C 235 34, 295 28, 370 22", dot: [235, 34] },
+      inflamacion: { title: "Inflamación silenciosa", desc: "La PCR ultrasensible y la ferritina detectan inflamación crónica de bajo grado antes de que duela.", bars: [{ name: "PCR ultrasensible", tag: "Inflamación sistémica", pct: 90 }, { name: "Ferritina + Ácido úrico", tag: "Carga oxidativa", pct: 76 }, { name: "Fibrinógeno + NLR", tag: "Balance inmune", pct: 84 }], path: "M10 38 C 70 46, 130 62, 195 56 C 255 50, 315 72, 370 68", dot: [195, 56] },
+      hormonal: { title: "Curva hormonal, no un punto", desc: "Medir cortisol a las 8 h y a las 16 h el mismo día muestra tu ritmo real, no una foto incompleta.", bars: [{ name: "Cortisol 8 h y 16 h", tag: "Curva circadiana real", pct: 94 }, { name: "Tiroides (TSH + T4 libre)", tag: "Motor metabólico", pct: 82 }, { name: "DHEA-S + Testosterona libre", tag: "Vitalidad y músculo", pct: 88 }], path: "M10 24 C 80 30, 140 52, 210 68 C 275 82, 325 88, 370 90", dot: [140, 52] },
+      recuperacion: { title: "Sueño, HRV y recuperación", desc: "La variabilidad cardíaca (HRV) y la arquitectura del sueño revelan cómo responde tu sistema nervioso al estrés.", bars: [{ name: "HRV nocturna (RMSSD)", tag: "Tono autonómico", pct: 91 }, { name: "Sueño profundo + REM", tag: "Reparación cognitiva", pct: 87 }, { name: "Estrés percibido (PSS-10)", tag: "Cruce objetivo + diario", pct: 79 }], path: "M10 78 C 60 44, 110 72, 165 36 C 220 20, 285 48, 370 28", dot: [165, 36] },
+    };
+    function renderSystem(key) {
+      const s = SYSTEMS[key];
+      document.getElementById("sys-title").textContent = s.title;
+      document.getElementById("sys-desc").textContent = s.desc;
+      document.getElementById("sys-bars").innerHTML = s.bars.map((b) => `<div class="sb-row"><div class="sb-top"><strong>${b.name}</strong><span>${b.tag}</span></div><div class="anim-bar-track"><div class="anim-bar-fill" style="width:${b.pct}%"></div></div></div>`).join("");
+      document.getElementById("sys-svg").innerHTML = `<line x1="0" y1="55" x2="380" y2="55" stroke="rgba(200,176,128,.18)" stroke-dasharray="4 4"/><path class="draw-line glow-gold" d="${s.path}" stroke="#c8b080" stroke-width="2.8" fill="none"/><circle class="pulse-node glow-sage" cx="${s.dot[0]}" cy="${s.dot[1]}" r="5.5" fill="#8ec99a"/>`;
+    }
+    document.querySelectorAll(".sys-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sys-tab").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const k = btn.getAttribute("data-sys");
+        renderSystem(k);
+        if (window.InfiniaAnalytics) window.InfiniaAnalytics.track("systems_explorer_click", { system: k });
+      });
+    });
+    renderSystem("metabolico");
+  </script>
+</body>
+</html>

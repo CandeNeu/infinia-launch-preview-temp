@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-lp-variant="lp_b_editorial">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Por qué tus análisis dicen «normal» y tu biología cuenta otra historia · Cuadernos de Longevidad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/motion.css" />
+  <link rel="stylesheet" href="../shared/ui.css" />
+  <style>
+    :root {
+      --navy: #081d30;
+      --green: #24352f;
+      --cream: #f5f0ea;
+      --paper: #eee9df;
+      --white: #fbf9f5;
+      --ink: #16110d;
+      --ink-soft: #4c453e;
+      --gold: #c8b080;
+      --gold-stroke: #a88850;
+      --gold-text: #6e5228;
+      --sage: #7e9a84;
+      --line: rgba(22, 17, 13, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--cream); color: var(--ink); font-family: "Montserrat", -apple-system, sans-serif; line-height: 1.76; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    .masthead { background: rgba(245,240,234,.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 30; }
+    .masthead__in { max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .pub-name { font-family: "Cormorant Garamond", serif; font-size: 20px; font-weight: 600; color: var(--navy); letter-spacing: .02em; }
+    .pub-name span { font-family: "Montserrat", sans-serif; font-size: 11px; letter-spacing: .22em; color: var(--gold-text); margin-left: 10px; font-weight: 600; }
+    .mast-right { display: flex; align-items: center; gap: 16px; }
+    .read-pct { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--ink-soft); }
+    .share-btn { padding: 7px 13px; border-radius: 99px; border: 1px solid var(--line); background: var(--white); color: var(--navy); font-size: 12px; font-weight: 600; cursor: pointer; transition: .2s; }
+    .share-btn:hover { border-color: var(--gold-stroke); }
+
+    .article-top { max-width: 920px; margin: 0 auto; padding: 54px 24px 0; text-align: center; }
+    .section-tag { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 14px; }
+    h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.6rem, 5.2vw, 4.35rem); font-weight: 500; line-height: 1.03; color: var(--navy); margin-bottom: 20px; letter-spacing: -.018em; }
+    h1 em { font-style: italic; color: var(--gold-text); }
+    .dek { font-size: 18.5px; color: var(--ink-soft); max-width: 64ch; margin: 0 auto 26px; line-height: 1.62; }
+    .byline { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 18px; padding: 14px 22px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 12.5px; color: var(--ink-soft); margin-bottom: 34px; }
+    .byline b { color: var(--navy); }
+
+    .hero-figure { max-width: 1040px; margin: 0 auto 38px; padding: 0 24px; }
+    .hero-figure__frame { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--white); }
+    .hero-figure img { width: 100%; max-height: 520px; object-fit: cover; object-position: center 22%; }
+    .hero-figure figcaption { padding: 13px 20px; font-size: 12.5px; color: var(--ink-soft); display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+
+    .ed-layout { max-width: 1120px; margin: 36px auto 0; padding: 0 24px 80px; display: grid; grid-template-columns: 210px minmax(0, 780px); gap: 48px; align-items: start; }
+    .toc-rail { position: sticky; top: 88px; display: grid; gap: 10px; padding-right: 12px; border-right: 1px solid var(--line); }
+    .toc-rail small { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .14em; color: var(--gold-text); margin-bottom: 4px; }
+    .toc-link { font-size: 12.5px; color: var(--ink-soft); padding: 4px 0 4px 12px; border-left: 2px solid transparent; transition: .2s; line-height: 1.35; }
+    .toc-link:hover, .toc-link.active { color: var(--navy); font-weight: 600; border-left-color: var(--gold-stroke); }
+
+    .prose p { margin-bottom: 22px; font-size: 16.5px; color: #26211c; }
+    .prose p.dropcap::first-letter { float: left; font-family: "Cormorant Garamond", serif; font-size: 4.4rem; line-height: .82; padding: 6px 12px 0 0; color: var(--navy); font-weight: 600; }
+    .prose h2 { font-family: "Cormorant Garamond", serif; font-size: 2.3rem; font-weight: 600; color: var(--navy); line-height: 1.1; margin: 52px 0 18px; }
+    .cite-sup { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--gold-text); vertical-align: super; margin-left: 2px; }
+
+    .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 32px 0; }
+    .stat-box { background: var(--white); border: 1px solid var(--line); border-top: 2px solid var(--gold-stroke); border-radius: 10px; padding: 18px; }
+    .stat-box strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 2.3rem; color: var(--navy); line-height: 1; margin-bottom: 6px; }
+    .stat-box span { font-size: 12.5px; color: var(--ink-soft); line-height: 1.4; display: block; }
+
+    .sim-card { background: var(--navy); color: var(--cream); border-radius: 14px; padding: 28px; margin: 36px 0; border: 1px solid rgba(200,176,128,.36); box-shadow: 0 22px 54px rgba(8,29,48,.22); }
+    .sim-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+    .sim-head small { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; letter-spacing: .12em; color: var(--gold); }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .sim-tab { padding: 7px 14px; border-radius: 99px; border: 1px solid rgba(200,176,128,.35); background: rgba(255,255,255,.04); color: #dcd4c8; font-family: inherit; font-size: 12px; cursor: pointer; transition: .2s; }
+    .sim-tab.active { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 700; box-shadow: 0 0 14px rgba(200,176,128,.45); }
+    .sim-card h3 { font-family: "Cormorant Garamond", serif; font-size: 1.85rem; font-weight: 500; margin-bottom: 16px; }
+    .spectrum-wrap { position: relative; padding: 28px 0 16px; }
+    .spectrum-bar { position: relative; height: 42px; border-radius: 8px; background: rgba(255,255,255,.07); border: 1px solid rgba(200,176,128,.25); overflow: hidden; }
+    .sp-lab { position: absolute; left: 8%; width: 82%; top: 0; bottom: 0; background: rgba(185,173,156,.2); border-left: 1px dashed var(--gold); border-right: 1px dashed var(--gold); }
+    .sp-opt { position: absolute; left: 16%; width: 34%; top: 4px; bottom: 4px; background: rgba(126,154,132,.52); border: 1px solid #96c7a0; border-radius: 5px; box-shadow: 0 0 16px rgba(126,154,132,.45); }
+    .sp-pin { position: absolute; top: 18px; width: 4px; height: 58px; background: #e6d2a4; box-shadow: 0 0 14px rgba(200,176,128,.95); transition: left .25s cubic-bezier(.22,1,.36,1); border-radius: 99px; }
+    .sp-pin-label { position: absolute; top: -24px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 600; color: var(--navy); background: #e6d2a4; padding: 2px 8px; border-radius: 4px; }
+    .sim-slider { width: 100%; margin: 14px 0 12px; accent-color: var(--gold); cursor: pointer; }
+    .sim-readout { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+    .sim-box { background: rgba(255,255,255,.04); border: 1px solid rgba(200,176,128,.2); border-radius: 8px; padding: 12px 14px; font-size: 12.5px; color: #dcd4c8; }
+    .sim-box strong { display: block; font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--gold); margin-bottom: 4px; }
+
+    .cgm-card { background: #0c2339; color: var(--cream); border-radius: 14px; padding: 26px; margin: 34px 0; border: 1px solid rgba(200,176,128,.34); }
+    .cgm-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+    .cgm-top h3 { font-family: "Cormorant Garamond", serif; font-size: 1.8rem; font-weight: 500; }
+    .cgm-toggle { display: inline-flex; background: rgba(255,255,255,.06); padding: 4px; border-radius: 99px; border: 1px solid rgba(200,176,128,.28); }
+    .cgm-btn { padding: 7px 14px; border-radius: 99px; border: none; background: transparent; color: #d8d0c4; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .cgm-btn.active { background: var(--gold); color: var(--navy); }
+    .cgm-caption { font-size: 13.5px; color: #dcd4c8; margin-bottom: 0 !important; }
+
+    .ed-split { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; margin: 34px 0; background: var(--white); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .ed-split img { width: 100%; height: 100%; min-height: 290px; object-fit: cover; object-position: center 20%; }
+    .ed-split__copy { padding: 24px 26px 24px 4px; }
+    .ed-split__copy h3 { font-family: "Cormorant Garamond", serif; font-size: 1.75rem; color: var(--navy); line-height: 1.15; margin-bottom: 10px; }
+    .ed-split__copy p { font-size: 14.5px; margin-bottom: 0; color: var(--ink-soft); }
+
+    .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 32px 0; }
+    .duo figure { background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    .duo img { width: 100%; height: 245px; object-fit: cover; object-position: center 25%; }
+    .duo figcaption { padding: 12px 15px; font-size: 13px; color: var(--ink-soft); }
+    .duo strong { display: block; color: var(--navy); font-size: 14px; margin-bottom: 2px; }
+
+    .refs-box { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin: 36px 0; font-size: 12px; color: var(--ink-soft); }
+    .refs-box h4 { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; letter-spacing: .12em; color: var(--navy); margin-bottom: 10px; text-transform: uppercase; }
+    .refs-box ol { margin-left: 18px; display: grid; gap: 5px; }
+
+    .ed-invite { background: var(--green); color: var(--cream); border-radius: 14px; padding: 34px 30px; margin-top: 42px; border: 1px solid rgba(200,176,128,.35); }
+    .ed-invite small { display: block; font-family: "IBM Plex Mono", monospace; font-size: 10.5px; letter-spacing: .14em; color: var(--gold); margin-bottom: 8px; }
+    .ed-invite h2 { font-family: "Cormorant Garamond", serif; font-size: 2.3rem; color: var(--cream); margin: 0 0 10px; line-height: 1.08; }
+    .ed-invite h2 em { font-style: italic; color: var(--gold); }
+    .ed-invite > p { font-size: 14.5px; color: #dcd4c8; margin-bottom: 18px; }
+    .ed-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .ed-form input { height: 46px; padding: 0 14px; border-radius: 5px; border: 1px solid rgba(200,176,128,.35); background: rgba(8,29,48,.48); color: var(--cream); font-family: inherit; font-size: 14px; }
+    .ed-form .full { grid-column: 1 / -1; }
+    .consent { grid-column: 1 / -1; display: flex; gap: 10px; align-items: start; font-size: 12px; color: #d0c8bc; cursor: pointer; }
+    .consent input { margin-top: 3px; accent-color: var(--gold); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 5px; font-size: 14px; font-weight: 600; cursor: pointer; border: none; background: var(--gold); color: var(--navy); transition: .2s; }
+    .btn:hover { background: #d7c398; }
+    .form-err { grid-column: 1 / -1; font-size: 12.5px; color: var(--gold); background: rgba(200,176,128,.12); padding: 9px 12px; border-radius: 4px; }
+
+    footer { background: #051320; color: #b9ad9c; border-top: 1px solid rgba(200,176,128,.24); padding: 40px 24px 88px; font-size: 12.5px; }
+    .foot__in { max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; gap: 28px; flex-wrap: wrap; }
+    .foot-links { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 8px; }
+    .foot-links a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+    .foot-links a:hover { color: var(--cream); }
+
+    @media (max-width: 960px) {
+      .ed-layout { grid-template-columns: 1fr; }
+      .toc-rail { display: none; }
+    }
+    @media (max-width: 720px) {
+      .stat-row, .ed-split, .duo, .ed-form, .sim-readout { grid-template-columns: 1fr; }
+      .ed-split__copy { padding: 20px; }
+      .read-pct { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead__in">
+      <a href="../index.html" class="pub-name">Cuadernos de Longevidad <span>POR INFINIA</span></a>
+      <div class="mast-right">
+        <span class="read-pct" id="read-pct">LECTURA · 0%</span>
+        <button type="button" class="share-btn" id="share-article" data-track-cta="article_share">Compartir nota</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="article-top" id="hero" data-track-section="hero">
+    <p class="section-tag">Informe especial &middot; Medicina preventiva y biomarcadores</p>
+    <h1>Por qué tus análisis dicen &ldquo;normal&rdquo; <em>y tu biología cuenta otra historia.</em></h1>
+    <p class="dek">
+      Millones de adultos entre 35 y 65 años cierran su chequeo anual tranquilos porque ningún valor tiene un asterisco. Pero la estadística detrás del rango «normal» responde a otra pregunta y oculta años de ventaja preventiva.
+    </p>
+    <div class="byline">
+      <span><b>Redacción clínica editorial</b> · Infinia Longevity</span>
+      <span><b>Tiempo de lectura:</b> 5 minutos</span>
+      <span><b>Fuentes:</b> 6 estudios y guías revisadas</span>
+    </div>
+  </section>
+
+  <figure class="hero-figure reveal">
+    <div class="hero-figure__frame photo-zoom">
+      <img class="ed-grade" src="../assets/editorial/doctor_desk.jpg" data-parallax="0.16" alt="Revisión detallada de estudios de laboratorio" />
+      <figcaption>
+        <span>Un chequeo clásico busca enfermedad instalada. La medicina preventiva lee tendencias años antes.</span>
+        <span>Archivo editorial</span>
+      </figcaption>
+    </div>
+  </figure>
+
+  <div class="bio-marquee" aria-label="Biomarcadores monitoreados">
+    <div class="bio-marquee__track">
+      <span class="bio-pill"><i></i>ApoB <span>Cardiovascular</span></span>
+      <span class="bio-pill"><i></i>Glucosa 24/7 <span>Curva continua</span></span>
+      <span class="bio-pill"><i></i>Insulina &amp; HOMA-IR <span>Metabólico</span></span>
+      <span class="bio-pill"><i></i>PCR ultrasensible <span>Inflamación</span></span>
+      <span class="bio-pill"><i></i>Cortisol 8h / 16h <span>Hormonal</span></span>
+      <span class="bio-pill"><i></i>VO₂ máx <span>Capacidad aeróbica</span></span>
+      <span class="bio-pill"><i></i>HRV &amp; Sueño REM <span>Recuperación</span></span>
+      <span class="bio-pill"><i></i>Fuerza de agarre <span>Autonomía</span></span>
+      <span class="bio-pill"><i></i>Lp(a) <span>Riesgo genético</span></span>
+      <span class="bio-pill"><i></i>ApoB <span>Cardiovascular</span></span>
+      <span class="bio-pill"><i></i>Glucosa 24/7 <span>Curva continua</span></span>
+      <span class="bio-pill"><i></i>Insulina &amp; HOMA-IR <span>Metabólico</span></span>
+      <span class="bio-pill"><i></i>PCR ultrasensible <span>Inflamación</span></span>
+      <span class="bio-pill"><i></i>Cortisol 8h / 16h <span>Hormonal</span></span>
+      <span class="bio-pill"><i></i>VO₂ máx <span>Capacidad aeróbica</span></span>
+      <span class="bio-pill"><i></i>HRV &amp; Sueño REM <span>Recuperación</span></span>
+      <span class="bio-pill"><i></i>Fuerza de agarre <span>Autonomía</span></span>
+      <span class="bio-pill"><i></i>Lp(a) <span>Riesgo genético</span></span>
+    </div>
+  </div>
+
+  <div class="ed-layout">
+    <aside class="toc-rail" aria-label="Capítulos de la nota">
+      <small>EN ESTA NOTA</small>
+      <a class="toc-link active" href="#cap1">1. La trampa del 95 %</a>
+      <a class="toc-link" href="#cap2">2. Lo que no entra en un tubo</a>
+      <a class="toc-link" href="#cap3">3. Voces clínicas del Summit I</a>
+      <a class="toc-link" href="#cap4">4. Cómo seguir explorando</a>
+    </aside>
+
+    <main class="prose">
+      <section id="cap1" data-track-section="chapter_1_ranges">
+        <p class="dropcap">
+          Todos conocemos esa escena. Llegás al consultorio con tres hojas impresas del laboratorio, el médico recorre las columnas en menos de un minuto, ve que no hay valores en negrita y cierra la consulta con una frase tranquilizadora: <strong>«Está todo normal, volvé el año que viene»</strong>.
+        </p>
+        <p>
+          El problema no es el laboratorio. El problema es cómo se construye un rango de referencia clínico. Según el estándar internacional CLSI EP28-A3c<span class="cite-sup">[1]</span>, el intervalo «normal» refleja simplemente el <strong>95 % central de una población general</strong>: una muestra donde conviven el sedentarismo, el mal descanso, el estrés sostenido y la resistencia a la insulina temprana.
+        </p>
+
+        <div class="stat-row reveal">
+          <div class="stat-box spot-card"><strong data-count-to="95" data-suffix="%">95%</strong><span>de la población general define el «rango normal» del laboratorio, no un estándar de salud óptima.</span></div>
+          <div class="stat-box spot-card"><strong data-count-to="120" data-suffix=" días">120 días</strong><span>vive un glóbulo rojo: tu sangre guarda memoria metabólica de meses, no de una sola mañana.</span></div>
+          <div class="stat-box spot-card"><strong data-count-to="122007">122.007</strong><span>personas analizadas en JAMA mostraron que la baja capacidad aeróbica se asocia a más riesgo que fumar.</span></div>
+        </div>
+
+        <p style="font-family:'Cormorant Garamond',serif;font-size:2rem;line-height:1.22;margin:30px 0;">
+          <span class="scrub-text">No estar enfermo hoy no significa que tu biología esté avanzando en la dirección que querés para los próximos veinte años.</span>
+        </p>
+
+        <p>
+          Por eso un colesterol LDL dentro del rango habitual puede coexistir con una carga alta de partículas aterogénicas medidas por <strong>ApoB</strong><span class="cite-sup">[2]</span>, y una inflamación silenciosa de bajo grado detectada por <strong>PCR ultrasensible</strong><span class="cite-sup">[3]</span> puede avanzar años sin dar un solo síntoma ni encender ninguna alarma en un chequeo básico.
+        </p>
+
+        <div class="sim-card living-bg spot-card reveal" data-constellation data-no-tilt id="range-simulator">
+          <div class="sim-head">
+            <small>HERRAMIENTA INTERACTIVA · EXPLORÁ EL RANGO</small>
+            <small style="color:#8ec99a;">ILUSTRACIÓN EDUCATIVA · NO DIAGNOSTICA</small>
+          </div>
+          <div class="sim-tabs">
+            <button type="button" class="sim-tab active" data-bio="glucosa">Glucosa en ayunas</button>
+            <button type="button" class="sim-tab" data-bio="insulina">Insulina</button>
+            <button type="button" class="sim-tab" data-bio="pcr">PCR ultrasensible</button>
+            <button type="button" class="sim-tab" data-bio="apob">ApoB</button>
+          </div>
+          <h3 id="sim-title">Glucosa en ayunas: cuando «sin asterisco» ya pide atención</h3>
+          <div class="spectrum-wrap">
+            <div class="spectrum-bar"><div class="sp-lab"></div><div class="sp-opt"></div></div>
+            <div class="sp-pin" id="sp-pin" style="left:66%;"><span class="sp-pin-label" id="sp-label">96 mg/dL</span></div>
+          </div>
+          <input class="sim-slider" id="sim-slider" type="range" min="15" max="88" value="66" aria-label="Explorar rango" />
+          <div class="sim-readout">
+            <div class="sim-box"><strong>PDF DE LABORATORIO TRADICIONAL</strong><span id="sim-lab-txt"></span></div>
+            <div class="sim-box"><strong>LECTURA PREVENTIVA INTEGRADA</strong><span id="sim-opt-txt"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cap2" data-track-section="chapter_2_daily_biology">
+        <h2>2. Lo que no entra en una extracción de un minuto</h2>
+        <p>
+          Incluso un buen análisis de sangre tiene un límite físico: es una fotografía tomada a las 8 de la mañana en ayunas. No muestra cómo se comporta tu cortisol a las 16 h<span class="cite-sup">[4]</span>, cuánta fuerza funcional conservás en las manos (un marcador fuertemente asociado con mortalidad cardiovascular en el estudio PURE<span class="cite-sup">[5]</span>) ni cómo responde tu glucosa a las comidas reales de tu semana.
+        </p>
+
+        <div class="ed-split spot-card reveal">
+          <div class="photo-zoom"><img class="ed-grade" src="../assets/editorial/stressed_photo.jpg" data-parallax="0.12" alt="" /></div>
+          <div class="ed-split__copy">
+            <h3>Cuando el cuerpo avisa antes que el asterisco</h3>
+            <p>Cansancio a media tarde, sueño poco reparador o pérdida gradual de masa muscular rara vez generan una urgencia médica, pero cambian por completo tu calidad de vida a diez años.</p>
+          </div>
+        </div>
+
+        <div class="cgm-card living-bg spot-card reveal" data-constellation data-no-tilt id="cgm-compare">
+          <div class="cgm-top">
+            <h3>Misma comida. Dos biologías distintas.</h3>
+            <div class="cgm-toggle">
+              <button type="button" class="cgm-btn active" data-person="A">Persona A (estable)</button>
+              <button type="button" class="cgm-btn" data-person="B">Persona B (pico alto)</button>
+            </div>
+          </div>
+          <div style="height:142px;margin:10px 0 12px;position:relative;">
+            <canvas class="live-wave-canvas" id="cgm-wave" data-live-wave data-wave-mode="calm"></canvas>
+          </div>
+          <p class="cgm-caption" id="cgm-caption"></p>
+        </div>
+
+        <div class="duo reveal">
+          <figure class="spot-card"><div class="photo-zoom"><img class="ed-grade" src="../assets/editorial/wrist_photo.jpg" alt="" /></div><figcaption><strong>Medir sin criterio también falla</strong>Acumular gráficos de sueño y pasos sin interpretación médica termina en abandono a las tres semanas.</figcaption></figure>
+          <figure class="spot-card"><div class="photo-zoom"><img class="ed-grade" src="../assets/editorial/tennis_photo.jpg" alt="" /></div><figcaption><strong>La alternativa: leer sistemas en conjunto</strong>Cruzar sangre, hábitos y señales diarias con un profesional para elegir 2 o 3 prioridades reales.</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="cap3" data-track-section="summit_season_1">
+        <h2>3. Qué dicen los especialistas: cuatro ideas clave de nuestra primera edición</h2>
+        <p>
+          Cuando reunimos a más de 1.160 personas en la primera edición del <strong>Infinia Longevity Summit</strong> (octubre 2026), cuatro especialistas de distintas disciplinas coincidieron en un mismo punto: la prevención real empieza mucho antes de un diagnóstico. Podés leer sus ideas y escuchar sus voces reales acá:
+        </p>
+
+        <div class="cutout-grid cutout-grid--single">
+          <article class="cutout-card spot-card reveal">
+            <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/marcelo-campos.png" alt="Dr. Marcelo Campos" /></div>
+            <div class="cutout-content">
+              <div class="cutout-head"><h3>Dr. Marcelo Campos</h3><a class="cutout-ig" href="https://www.instagram.com/dr.marcelo_campos/" target="_blank" rel="noopener" data-track-cta="expert_ig_marcelo">@dr.marcelo_campos &nearr;</a></div>
+              <span class="cutout-role">Médico · Longevidad y antienvejecimiento</span>
+              <div class="cutout-quote">«Un reloj detectó una fibrilación auricular silenciosa que el paciente no sentía y evitó un ACV.»</div>
+              <p class="cutout-note">Durante su charla explicó cómo los wearables y la IA permiten correlacionar cientos de variables del paciente y detectar patrones que una consulta aislada suele pasar por alto.</p>
+              <button type="button" class="voice-btn" data-audio="../assets/audio/marcelo.mp3" data-speaker="marcelo" data-label="Escuchar voz (28 s)"><span class="eq-bars"><i></i><i></i><i></i></span><span class="v-label">Escuchar voz (28 s)</span></button>
+            </div>
+          </article>
+
+          <article class="cutout-card spot-card reveal">
+            <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/flor-leinado.png" alt="Dra. Flor Leinado" /></div>
+            <div class="cutout-content">
+              <div class="cutout-head"><h3>Dra. Flor Leinado</h3><a class="cutout-ig" href="https://www.instagram.com/dra.florleinado/" target="_blank" rel="noopener" data-track-cta="expert_ig_flor">@dra.florleinado &nearr;</a></div>
+              <span class="cutout-role">Médica · Medicina del deporte</span>
+              <div class="cutout-quote">«Probá sentarte en el piso y levantarte sin usar las manos. Si te levantás del piso, de la silla te vas a levantar.»</div>
+              <p class="cutout-note">Planteó una distinción central: detectar temprano una enfermedad no es lo mismo que prevenirla. La fuerza funcional y el descanso construyen reserva mucho antes del consultorio.</p>
+              <button type="button" class="voice-btn" data-audio="../assets/audio/flor.mp3" data-speaker="flor" data-label="Escuchar voz (28 s)"><span class="eq-bars"><i></i><i></i><i></i></span><span class="v-label">Escuchar voz (28 s)</span></button>
+            </div>
+          </article>
+
+          <article class="cutout-card spot-card reveal">
+            <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/sol-attie.png" alt="Lic. Sol Attie" /></div>
+            <div class="cutout-content">
+              <div class="cutout-head"><h3>Lic. Sol Attie</h3><a class="cutout-ig" href="https://www.instagram.com/sol_attie/" target="_blank" rel="noopener" data-track-cta="expert_ig_sol">@sol_attie &nearr;</a></div>
+              <span class="cutout-role">Lic. en Nutrición · UBA</span>
+              <div class="cutout-quote">«No existe una dieta universal: importa qué hace tu metabolismo con la comida real que elegís cada día.»</div>
+              <p class="cutout-note">Abordó el rol de la proteína, la microbiota y la masa muscular, mostrando por qué copiar tendencias genéricas fracasa sin medir tu propia respuesta.</p>
+              <button type="button" class="voice-btn" data-audio="../assets/audio/sol.mp3" data-speaker="sol" data-label="Escuchar voz (25 s)"><span class="eq-bars"><i></i><i></i><i></i></span><span class="v-label">Escuchar voz (25 s)</span></button>
+            </div>
+          </article>
+
+          <article class="cutout-card spot-card reveal">
+            <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/pablo-de-caso.png" alt="Dr. Pablo De Caso" /></div>
+            <div class="cutout-content">
+              <div class="cutout-head"><h3>Dr. Pablo De Caso</h3><a class="cutout-ig" href="https://www.instagram.com/drdecasopablo/" target="_blank" rel="noopener" data-track-cta="expert_ig_pablo">@drdecasopablo &nearr;</a></div>
+              <span class="cutout-role">Médico · Reumatología integrativa</span>
+              <div class="cutout-quote">«A los 80 años se preparó para jugar dos torneos en México, los ganó y quedó número 10 del mundo.»</div>
+              <p class="cutout-note">Usó ese caso real para redefinir el objetivo de la longevidad: no perseguir juventud eterna, sino llegar con lucidez, autoválido y con propósito.</p>
+              <button type="button" class="voice-btn" data-audio="../assets/audio/pablo.mp3" data-speaker="pablo" data-label="Escuchar voz (17 s)"><span class="eq-bars"><i></i><i></i><i></i></span><span class="v-label">Escuchar voz (17 s)</span></button>
+            </div>
+          </article>
+        </div>
+
+        <div class="endcard-stamp reveal">
+          <div class="endcard-stamp__line">Con datos, no con promesas.</div>
+          <div class="endcard-stamp__meta">ARCHIVO INFINIA SUMMIT I &middot; +1.160 INSCRIPTOS</div>
+        </div>
+
+        <div class="refs-box reveal">
+          <h4>Referencias bibliográficas citadas en esta nota</h4>
+          <ol>
+            <li>CLSI EP28-A3c: <em>Defining, Establishing, and Verifying Reference Intervals in the Clinical Laboratory</em>.</li>
+            <li>Sniderman AD et al., <em>JAMA Cardiology</em> (2019): Apolipoprotein B particles and cardiovascular risk.</li>
+            <li>Ridker PM et al., <em>New England Journal of Medicine</em> (2002): C-reactive protein and silent low-grade inflammation.</li>
+            <li>Adam EK et al., <em>Psychoneuroendocrinology</em> (2017): Diurnal cortisol slopes and health outcomes.</li>
+            <li>Leong DP et al., <em>The Lancet</em> (2015, PURE Study): Prognostic value of grip strength.</li>
+            <li>Mandsager K et al., <em>JAMA Network Open</em> (2018): Cardiorespiratory fitness (VO₂ max) and long-term mortality (n = 122,007).</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="cap4" data-track-section="form">
+        <div class="ed-invite spot-card reveal" data-no-tilt data-smart-form>
+          <small>NOTA EDITORIAL &middot; PRÓXIMO ENCUENTRO ABIERTO</small>
+          <h2>Si querés profundizar: el <em>jueves 17 de diciembre</em> abrimos una nueva edición gratuita.</h2>
+          <p>
+            Antes del encuentro te enviamos 3 notas cortas por correo sobre cómo leer tus biomarcadores y evitar protocolos genéricos, más el enlace directo para conectarte el 17/12. Anfitrión y panel confirmados próximamente.
+          </p>
+
+          <div class="seg-switch" role="group" aria-label="Tipo de registro">
+            <button type="button" class="seg-btn active" data-seg="b2c_consumer">Para mi salud</button>
+            <button type="button" class="seg-btn" data-seg="b2b_partner">Profesional / Partner</button>
+          </div>
+
+          <form class="ed-form" novalidate>
+            <div class="b2b-role-wrap full" hidden>
+              <select name="partnerRole" aria-label="Especialidad o rol">
+                <option value="medico">Soy médico/a</option>
+                <option value="nutricionista">Soy nutricionista</option>
+                <option value="deporte">Trabajo en movimiento / deporte</option>
+                <option value="clinica">Dirijo una clínica o centro</option>
+                <option value="difusion">Quiero ser partner de difusión</option>
+              </select>
+            </div>
+            <input type="text" name="firstName" placeholder="Tu nombre" required />
+            <input type="email" name="email" placeholder="Tu email" required />
+            <label class="consent"><input type="checkbox" name="consent" required /><span>Acepto recibir por email la serie educativa previa y el acceso gratuito al encuentro del 17/12, según la <a href="../legal/privacidad.html" target="_blank" style="color:var(--gold);text-decoration:underline;">Política de Privacidad</a>.</span></label>
+            <p class="form-err" hidden></p>
+            <button type="submit" class="btn full" data-track-cta="editorial_form_submit">Recibir las notas y reservar mi acceso gratis &rarr;</button>
+          </form>
+
+          <div class="step2-card" hidden>
+            <span class="step2-badge">LISTA DE ESPERA CONFIRMADA</span>
+            <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.95rem;color:#f5f0ea;">Listo, ya estás anotado/a.</h3>
+            <p class="step2-msg" style="font-size:13.5px;color:#dfd7cb;"></p>
+            <div class="step2-wa-row">
+              <input type="tel" name="step2Whatsapp" placeholder="WhatsApp opcional (aviso 30 min antes)" />
+              <button type="button" class="step2-btn step2-btn--gold" data-wa-save>Avisarme</button>
+            </div>
+            <div class="step2-actions">
+              <button type="button" class="step2-btn" data-ics-btn>Agendar 17/12 (.ics)</button>
+              <a class="step2-btn" href="https://wa.me/?text=Te%20comparto%20esta%20nota%20sobre%20por%20qu%C3%A9%20los%20an%C3%A1lisis%20normales%20no%20alcanzan%20y%20el%20encuentro%20gratuito%20del%2017%2F12%3A%20https%3A%2F%2Fwww.infinia-longevity.com" target="_blank" rel="noopener" data-track-cta="whatsapp_share_click">Compartir por WhatsApp</a>
+              <button type="button" class="step2-btn" data-reset-btn>Nuevo registro</button>
+            </div>
+          </div>
+          <p class="review-only" style="margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c8b080;">[REVIEW MODE: anfitrión/a y elenco del 17/12 pendientes de confirmación.]</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- CALM 70%-SCROLL EDITORIAL SLIDE-IN -->
+  <aside class="slide-invite" aria-label="Invitación editorial">
+    <div class="slide-invite__top">
+      <small>CUADERNOS DE LONGEVIDAD</small>
+      <button type="button" class="slide-invite__close" aria-label="Cerrar">&times;</button>
+    </div>
+    <h4>¿Te sirvió esta lectura?</h4>
+    <p>Recibí 3 notas cortas más antes del encuentro abierto del 17 de diciembre. Sin costo ni spam.</p>
+    <a href="#cap4" data-track-cta="slide_in_cta">Reservar acceso gratis &rarr;</a>
+  </aside>
+
+  <div class="mobile-sticky-cta">
+    <span><strong>17 DE DICIEMBRE · GRATIS</strong>Recibí la serie previa y el acceso</span>
+    <a href="#cap4" data-track-cta="mobile_sticky_cta">Anotarme &rarr;</a>
+  </div>
+
+  <footer>
+    <div class="foot__in">
+      <div>
+        <strong style="letter-spacing:.24em;color:#f5f0ea;">INFINIA <span style="font-weight:300;opacity:.65;">LONGEVITY</span></strong>
+        <p style="margin-top:6px;">Medicina de precisión para la longevidad. Con datos, no con promesas.</p>
+      </div>
+      <div>
+        <div class="foot-links">
+          <a href="../legal/privacidad.html">Política de Privacidad</a>
+          <a href="../legal/terminos.html">Términos y Condiciones</a>
+          <a href="../legal/aviso-medico.html">Aviso Médico</a>
+          <a href="mailto:info@infinia-longevity.com">info@infinia-longevity.com</a>
+        </div>
+        <p>Contenido educativo. No diagnostica enfermedades ni reemplaza una consulta médica · &copy; 2026 Infinia Longevity · Buenos Aires, Argentina.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../shared/analytics.js"></script>
+  <script src="../shared/motion.js"></script>
+  <script src="../shared/ui.js"></script>
+  <script>
+    const pctEl = document.getElementById("read-pct");
+    const tocLinks = document.querySelectorAll(".toc-link");
+    const chapters = ["cap1", "cap2", "cap3", "cap4"].map((id) => document.getElementById(id));
+    window.addEventListener("scroll", () => {
+      const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const p = Math.min(100, Math.round((window.scrollY / max) * 100));
+      if (pctEl) pctEl.textContent = `LECTURA · ${p}%`;
+      let current = "cap1";
+      chapters.forEach((sec) => { if (sec && sec.getBoundingClientRect().top <= 160) current = sec.id; });
+      tocLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === `#${current}`));
+    }, { passive: true });
+
+    document.getElementById("share-article").addEventListener("click", async (e) => {
+      try { await navigator.clipboard.writeText(window.location.href); e.target.textContent = "Link copiado ✓"; setTimeout(() => (e.target.textContent = "Compartir nota"), 1800); } catch (_) {}
+    });
+
+    const BIOS = {
+      glucosa: { title: "Glucosa en ayunas: cuando «sin asterisco» ya pide atención", unit: "mg/dL", minV: 72, maxV: 112 },
+      insulina: { title: "Insulina en ayunas: señales tempranas años antes", unit: "µU/mL", minV: 2.5, maxV: 20 },
+      pcr: { title: "PCR ultrasensible: inflamación que no duele", unit: "mg/L", minV: 0.2, maxV: 4.5 },
+      apob: { title: "ApoB: contar partículas reales en la pared arterial", unit: "mg/dL", minV: 55, maxV: 135 },
+    };
+    let curBio = "glucosa";
+    const slider = document.getElementById("sim-slider");
+    const pin = document.getElementById("sp-pin");
+    const pinLabel = document.getElementById("sp-label");
+    const labTxt = document.getElementById("sim-lab-txt");
+    const optTxt = document.getElementById("sim-opt-txt");
+
+    function updateSim() {
+      const b = BIOS[curBio];
+      const pos = Number(slider.value);
+      pin.style.left = `${pos}%`;
+      const val = b.minV + ((pos - 15) / 73) * (b.maxV - b.minV);
+      pinLabel.textContent = `${val >= 20 ? Math.round(val) : val.toFixed(1)} ${b.unit}`;
+      document.getElementById("sim-title").textContent = b.title;
+      if (pos <= 50) {
+        labTxt.textContent = "Dentro del rango de laboratorio (sin asterisco).";
+        optTxt.textContent = "Zona óptima preventiva: buena base para sostener hábitos.";
+      } else if (pos <= 78) {
+        labTxt.textContent = "Sigue marcando «normal» en el PDF tradicional (cero asteriscos).";
+        optTxt.textContent = "Zona de atención temprana: conviene cruzar con sueño, estrés y hábitos.";
+      } else {
+        labTxt.textContent = "Recién acá aparece el asterisco en un chequeo convencional.";
+        optTxt.textContent = "Llegó tarde: una lectura integrada busca verlo años antes.";
+      }
+    }
+    document.querySelectorAll(".sim-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        curBio = btn.getAttribute("data-bio");
+        updateSim();
+        if (window.InfiniaAnalytics) window.InfiniaAnalytics.track("biomarker_sim_tab", { biomarker: curBio });
+      });
+    });
+    slider.addEventListener("input", updateSim);
+    slider.addEventListener("change", () => {
+      if (window.InfiniaAnalytics) window.InfiniaAnalytics.track("biomarker_sim_drag", { biomarker: curBio, position: Number(slider.value) });
+    });
+    updateSim();
+
+    const cgmWave = document.getElementById("cgm-wave");
+    const cgmCap = document.getElementById("cgm-caption");
+    function renderCGM(who) {
+      const isA = who === "A";
+      if (cgmWave && cgmWave._setMode) cgmWave._setMode(isA ? "calm" : "spike");
+      else if (cgmWave) cgmWave.setAttribute("data-wave-mode", isA ? "calm" : "spike");
+      cgmCap.innerHTML = isA
+        ? "<strong>Persona A (curva en tiempo real):</strong> respuesta glucémica suave tras el almuerzo y energía sostenida toda la tarde."
+        : "<strong>Persona B (curva en tiempo real):</strong> mismo plato, pico brusco a la hora y caída posterior. Fatiga y antojos que una dieta genérica no explica.";
+    }
+    document.querySelectorAll(".cgm-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cgm-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const p = btn.getAttribute("data-person");
+        renderCGM(p);
+        if (window.InfiniaAnalytics) window.InfiniaAnalytics.track("cgm_curve_toggle", { persona: p });
+      });
+    });
+    renderCGM("A");
+  </script>
+</body>
+</html>
