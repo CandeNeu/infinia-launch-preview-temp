@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Infinia Longevity · Email Flow Preview (7 Correos Hook-First)</title>
+  <title>Infinia Longevity · 3-Track Email Flows (Consumers, Partners &amp; General Updates)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --navy: #081d30;
+      --navy-2: #0f2b44;
       --green: #24352f;
       --cream: #f5f0ea;
       --paper: #eee9df;
@@ -19,72 +20,142 @@
       --gold: #c8b080;
       --gold-stroke: #a88850;
       --gold-text: #6e5228;
+      --sage: #7e9a84;
       --line: rgba(22, 17, 13, 0.12);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { background: var(--paper); color: var(--ink); font-family: "Montserrat", -apple-system, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
 
-    .topbar { background: var(--navy); color: var(--cream); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid rgba(200,176,128,.28); }
-    .wordmark { font-size: 13px; letter-spacing: .25em; color: var(--cream); text-decoration: none; }
+    .topbar { background: var(--navy); color: var(--cream); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid rgba(200,176,128,.28); flex-wrap: wrap; }
+    .wordmark { font-size: 12.5px; letter-spacing: .24em; color: var(--cream); text-decoration: none; }
     .wordmark b { font-weight: 700; }
     .wordmark span { font-weight: 300; opacity: .65; }
     .controls { display: flex; gap: 8px; align-items: center; }
-    .ctrl-btn { padding: 7px 13px; border-radius: 4px; border: 1px solid rgba(200,176,128,.4); background: transparent; color: var(--cream); font-family: "IBM Plex Mono", monospace; font-size: 11px; cursor: pointer; }
+    .ctrl-btn { padding: 7px 13px; border-radius: 4px; border: 1px solid rgba(200,176,128,.4); background: transparent; color: var(--cream); font-family: "IBM Plex Mono", monospace; font-size: 11px; cursor: pointer; transition: .18s; }
     .ctrl-btn.active { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 600; }
 
-    .layout { display: grid; grid-template-columns: 350px 1fr; flex: 1; }
-    .sidebar { background: var(--cream); border-right: 1px solid var(--line); padding: 18px 14px; overflow-y: auto; }
-    .group-label { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .14em; color: var(--gold-text); text-transform: uppercase; margin: 14px 8px 8px; }
-    .group-label:first-child { margin-top: 2px; }
+    /* 3-TRACK SWITCHER BAR */
+    .track-bar { background: #0d2338; padding: 12px 24px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; border-bottom: 2px solid var(--gold); }
+    .track-bar-label { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .14em; color: var(--gold); text-transform: uppercase; margin-right: 4px; }
+    .track-pill { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 6px; border: 1px solid rgba(200,176,128,.3); background: rgba(255,255,255,.04); color: #dcd4c8; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; transition: .18s; }
+    .track-pill:hover { border-color: var(--gold); color: var(--cream); }
+    .track-pill.active { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+    .track-pill small { font-family: "IBM Plex Mono", monospace; font-size: 10px; opacity: .82; font-weight: 500; }
+    .track-pill.active small { color: var(--navy); opacity: .9; }
 
-    .email-tab { width: 100%; text-align: left; background: var(--white); border: 1px solid var(--line); border-left: 3px solid transparent; border-radius: 7px; padding: 11px 12px; margin-bottom: 8px; cursor: pointer; font-family: inherit; transition: .18s ease; }
+    .layout { display: grid; grid-template-columns: 360px 1fr; flex: 1; }
+    .sidebar { background: var(--cream); border-right: 1px solid var(--line); padding: 18px 14px; overflow-y: auto; }
+    .track-info { background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--gold-stroke); border-radius: 8px; padding: 12px 13px; margin-bottom: 14px; }
+    .track-info .ti-tag { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; letter-spacing: .12em; color: var(--gold-text); text-transform: uppercase; margin-bottom: 4px; }
+    .track-info p { font-size: 11.8px; color: var(--ink-soft); line-height: 1.45; }
+    .track-info code { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--navy); background: var(--paper); padding: 1px 5px; border-radius: 3px; }
+
+    .email-tab { width: 100%; text-align: left; background: var(--white); border: 1px solid var(--line); border-left: 3px solid transparent; border-radius: 8px; padding: 11px 12px; margin-bottom: 8px; cursor: pointer; font-family: inherit; transition: .18s ease; }
     .email-tab:hover { border-color: rgba(168,136,80,.45); }
     .email-tab.active { border-left-color: var(--navy); background: #fff; box-shadow: 0 6px 18px rgba(8,29,48,.08); }
-    .email-tab.countdown.active { border-left-color: var(--gold-stroke); }
+    .email-tab.partner.active { border-left-color: var(--green); }
+    .email-tab.common.active { border-left-color: var(--gold-stroke); }
     .et-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
     .et-id { font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 600; color: var(--navy); }
     .et-time { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; color: var(--gold-text); }
     .et-sub { font-size: 12px; font-weight: 600; color: var(--ink); line-height: 1.3; margin-bottom: 3px; }
     .et-hook { font-size: 11px; color: var(--ink-soft); font-style: italic; }
 
-    .stage { padding: 28px 32px; display: flex; flex-direction: column; align-items: center; overflow-y: auto; }
-    .meta-bar { width: 100%; max-width: 660px; background: var(--white); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 18px; display: grid; gap: 6px; font-size: 12.5px; }
-    .meta-line { display: grid; grid-template-columns: 95px 1fr; gap: 10px; }
-    .meta-line span { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--gold-text); text-transform: uppercase; padding-top: 2px; }
+    .stage { padding: 26px 32px 48px; display: flex; flex-direction: column; align-items: center; overflow-y: auto; }
+    .meta-bar { width: 100%; max-width: 660px; background: var(--white); border: 1px solid var(--line); border-radius: 10px; padding: 15px 18px; margin-bottom: 18px; display: grid; gap: 6px; font-size: 12.5px; }
+    .meta-line { display: grid; grid-template-columns: 96px 1fr; gap: 10px; }
+    .meta-line span { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--gold-text); text-transform: uppercase; padding-top: 2px; }
     .meta-line strong { color: var(--navy); }
 
     .inbox-frame { width: 100%; max-width: 640px; background: #ffffff; border: 1px solid rgba(22,17,13,.15); border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(8,29,48,.12); transition: max-width .25s ease; }
     .inbox-frame.mobile { max-width: 390px; }
-    .mail-head { background: var(--navy); color: var(--cream); padding: 20px 28px; border-bottom: 2px solid var(--gold); display: flex; justify-content: space-between; align-items: center; }
-    .mail-head .wm { font-size: 12px; letter-spacing: .24em; }
+    .mail-head { background: var(--navy); color: var(--cream); padding: 18px 28px; border-bottom: 1px solid rgba(200,176,128,.28); display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .mail-head .wm { font-size: 11.5px; letter-spacing: .24em; }
     .mail-head .wm b { font-weight: 700; }
     .mail-head .wm span { font-weight: 300; opacity: .65; }
-    .mail-head .tag { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--gold); }
-    .mail-hero-img { width: 100%; height: 190px; object-fit: cover; object-position: center 35%; display: block; border-bottom: 1px solid var(--line); }
+    .mail-head .tag { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; color: var(--gold); letter-spacing: .08em; }
+
+    /* PURE EDITORIAL HEADER GRAPHICS (ZERO UGLY STOCK/VIDEO STILLS) */
+    .mail-visual { background: linear-gradient(155deg, #0b243b 0%, #081d30 62%, #132a28 100%); color: var(--cream); padding: 26px 28px; border-bottom: 2px solid var(--gold); position: relative; overflow: hidden; }
+    .mail-visual--green { background: linear-gradient(155deg, #1d2f29 0%, #24352f 65%, #0e2436 100%); }
+    .mail-visual--cream { background: linear-gradient(155deg, #f5f0ea 0%, #eee9df 100%); color: var(--navy); border-bottom: 2px solid var(--gold-stroke); }
+    .mv-kicker { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .16em; color: var(--gold); text-transform: uppercase; margin-bottom: 10px; }
+    .mail-visual--cream .mv-kicker { color: var(--gold-text); }
+    .mv-title { font-family: "Cormorant Garamond", Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.15; margin-bottom: 12px; }
+    .mv-title em { font-style: italic; color: var(--gold); }
+    .mail-visual--cream .mv-title em { color: var(--gold-text); }
+
+    /* Inline visual widgets inside email header */
+    .mv-bar-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(200,176,128,.25); border-radius: 8px; padding: 14px 16px; }
+    .mv-bar-labels { display: flex; justify-content: space-between; font-family: "IBM Plex Mono", monospace; font-size: 9.5px; color: #c9c0b2; margin-bottom: 8px; }
+    .mv-bar-track { height: 12px; border-radius: 99px; background: rgba(255,255,255,.12); position: relative; overflow: hidden; }
+    .mv-bar-opt { position: absolute; left: 16%; width: 28%; top: 0; bottom: 0; background: linear-gradient(90deg, #7e9a84, #c8b080); border-radius: 99px; }
+    .mv-bar-dot { position: absolute; left: 68%; top: -2px; width: 16px; height: 16px; border-radius: 50%; background: #c8b080; border: 2px solid #081d30; }
+    .mv-bar-cap { display: flex; justify-content: space-between; font-size: 11px; color: #dcd4c8; margin-top: 9px; gap: 10px; }
+    .mv-bar-cap strong { color: var(--gold); }
+
+    .mv-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .mv-stat { background: rgba(255,255,255,.05); border: 1px solid rgba(200,176,128,.25); border-top: 2px solid var(--gold); border-radius: 7px; padding: 10px 12px; }
+    .mv-stat b { display: block; font-family: "Cormorant Garamond", serif; font-size: 23px; color: var(--cream); line-height: 1.05; margin-bottom: 2px; }
+    .mv-stat span { font-size: 10.5px; color: #c9c0b2; line-height: 1.3; display: block; }
+
+    .mv-cutout-row { display: grid; grid-template-columns: 74px 1fr; gap: 14px; align-items: center; background: rgba(255,255,255,.05); border: 1px solid rgba(200,176,128,.28); border-radius: 10px; padding: 10px 14px 0; }
+    .mv-cutout-row img { width: 74px; height: 86px; object-fit: contain; object-position: bottom center; display: block; filter: drop-shadow(0 6px 12px rgba(0,0,0,.35)); }
+    .mv-cutout-copy { padding-bottom: 10px; }
+    .mv-cutout-copy blockquote { font-family: "Cormorant Garamond", serif; font-size: 19px; font-style: italic; color: var(--cream); line-height: 1.22; margin-bottom: 4px; }
+    .mv-cutout-copy small { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--gold); }
+
+    .mv-countdown { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .mv-cd-badge { font-family: "Cormorant Garamond", serif; font-size: 38px; font-weight: 600; color: var(--gold); line-height: 1; border: 1px solid rgba(200,176,128,.45); background: rgba(255,255,255,.04); padding: 10px 18px; border-radius: 8px; }
+    .mv-cd-meta { flex: 1; min-width: 190px; }
+    .mv-cd-meta strong { display: block; font-size: 14px; color: var(--cream); margin-bottom: 3px; }
+    .mv-cd-meta span { font-size: 12px; color: #c9c0b2; }
+
     .mail-body { padding: 28px 32px; color: #26211c; font-size: 15px; line-height: 1.7; }
     .mail-hook { font-family: "Cormorant Garamond", Georgia, serif; font-size: 27px; font-weight: 600; line-height: 1.18; color: var(--navy); margin-bottom: 18px; }
     .mail-body p { margin-bottom: 15px; }
     .mail-body ul, .mail-body ol { margin: 0 0 18px 20px; }
     .mail-body li { margin-bottom: 8px; }
-    .mail-cta { display: inline-block; margin: 8px 0 18px; padding: 13px 22px; border-radius: 4px; background: var(--navy); color: var(--cream); font-size: 13.5px; font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--gold); }
+    .mail-cta { display: inline-block; margin: 6px 0 18px; padding: 13px 22px; border-radius: 5px; background: var(--navy); color: var(--cream); font-size: 13.5px; font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--gold); }
+    .mail-box { background: var(--cream); border: 1px solid var(--line); border-left: 3px solid var(--gold-stroke); border-radius: 7px; padding: 14px 16px; margin: 14px 0 18px; font-size: 13.5px; }
     .ph { display: inline-block; padding: 1px 6px; border: 1px dashed var(--gold-stroke); background: #f8f3e8; color: var(--gold-text); font-family: "IBM Plex Mono", monospace; font-size: 11px; border-radius: 3px; }
+    .mail-visual .ph { background: rgba(200,176,128,.16); color: var(--gold); border-color: rgba(200,176,128,.55); }
     .mail-sign { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14px; color: var(--navy); font-weight: 600; }
-    .mail-foot { background: var(--cream); padding: 16px 28px; font-size: 11px; color: var(--ink-soft); border-top: 1px solid var(--line); line-height: 1.5; }
+    .mail-foot { background: var(--cream); padding: 16px 28px; font-size: 11px; color: var(--ink-soft); border-top: 1px solid var(--line); line-height: 1.55; }
+    .mail-foot a { color: var(--navy); text-decoration: underline; }
 
-    @media (max-width: 900px) {
+    .inbox-frame.mobile .mail-body { padding: 22px 20px; font-size: 14px; }
+    .inbox-frame.mobile .mail-visual { padding: 20px 18px; }
+    .inbox-frame.mobile .mv-stats { grid-template-columns: 1fr; }
+
+    @media (max-width: 920px) {
       .layout { grid-template-columns: 1fr; }
       .sidebar { border-right: none; border-bottom: 1px solid var(--line); }
+      .stage { padding: 20px 14px 40px; }
     }
   </style>
 </head>
 <body>
   <header class="topbar">
-    <a href="../index.html" class="wordmark"><b>INFINIA</b> <span>LONGEVITY</span> &middot; EMAIL FLOW PREVIEW (HOOK-FIRST)</a>
+    <a href="../index.html" class="wordmark"><b>INFINIA</b> <span>LONGEVITY</span> &middot; EMAIL ARCHITECTURE (3 TRACKS · HOOK-FIRST)</a>
     <div class="controls">
       <button type="button" class="ctrl-btn active" id="btn-desktop">DESKTOP (640px)</button>
       <button type="button" class="ctrl-btn" id="btn-mobile">MOBILE (390px)</button>
     </div>
   </header>
+
+  <nav class="track-bar" aria-label="Email flow tracks">
+    <span class="track-bar-label">Select Flow:</span>
+    <button type="button" class="track-pill active" data-track="consumer">
+      1. Consumers (B2C) <small>5 emails · Subscription Waitlist</small>
+    </button>
+    <button type="button" class="track-pill" data-track="partner">
+      2. Potential Partners (B2B) <small>4 emails · Doctors &amp; Clinics</small>
+    </button>
+    <button type="button" class="track-pill" data-track="common">
+      3. Common · General Updates <small>5 emails · Countdown &amp; Broadcasts</small>
+    </button>
+  </nav>
 
   <div class="layout">
     <aside class="sidebar" id="sidebar"></aside>
@@ -95,191 +166,444 @@
           <div class="wm"><b>INFINIA</b> <span>LONGEVITY</span></div>
           <div class="tag" id="mail-tag"></div>
         </div>
-        <img class="mail-hero-img" id="mail-img" src="" alt="" />
+        <div id="mail-visual-slot"></div>
         <div class="mail-body" id="mail-body"></div>
         <div class="mail-foot">
           Contenido educativo e informativo. No diagnostica enfermedades ni reemplaza una consulta médica presencial.<br />
-          Recibís este correo porque te anotaste en la lista de espera del 17/12 · <span class="ph">[LINK DE BAJA REAL]</span>
+          <a href="../legal/privacidad.html">Política de Privacidad</a> · <a href="../legal/terminos.html">Términos y Condiciones</a> · <a href="../legal/aviso-medico.html">Aviso Médico</a> · <span class="ph">[LINK DE BAJA REAL]</span>
         </div>
       </div>
     </main>
   </div>
 
   <script>
-    const EMAILS = [
-      {
-        group: "Bloque 1 · Educación (Hook directo · 0 producto)",
-        id: "EMAIL 0",
-        timing: "Inmediato al registrarse",
-        tag: "BIENVENIDA · 0 PRODUCT PITCH",
-        img: "../assets/editorial/walk_photo.jpg",
-        subject: "Ya tenés tu lugar · Qué es Infinia y qué pasa hasta el 17/12",
-        preheader: "Sin folletos ni precios por ahora. Tres ideas clave antes del jueves 17.",
-        hookPreview: "«Con datos, no con promesas.»",
-        body: `
-          <div class="mail-hook">Con datos, no con promesas.</div>
-          <p><strong>{{firstName}}</strong>, esa frase resume por qué estás leyendo esto, y por qué antes del <strong>jueves 17 de diciembre</strong> no te vamos a mandar folletos ni listas de precios.</p>
-          <p>Tu lugar en la lista de espera ya está confirmado para el <strong>jueves 17 de diciembre a las <span class="ph">[19:00 ART · A CONFIRMAR]</span></strong>.</p>
-          <p>En pocas líneas, Infinia Longevity nació alrededor de un problema simple: casi nadie conecta lo que dicen tus análisis con lo que pasa en tu cuerpo todos los días. Combinamos medicina preventiva con lectura integrada de biomarcadores y hábitos reales, siempre guiada por médicos.</p>
-          <ol>
-            <li>Por qué un análisis que dice «normal» suele llegar tarde.</li>
-            <li>Qué está fallando en la mayoría de los enfoques de salud y bienestar actuales.</li>
-            <li>Qué cambia cuando dejás de adivinar y trabajás con un protocolo pensado para tu biología.</li>
-          </ol>
-          <p>Guardá el <strong>jueves 17 de diciembre</strong>. El acceso online y gratuito te llega directo a esta casilla.</p>
-          <div class="mail-sign">Candela · Infinia Longevity</div>
-        `,
+    const TRACKS = {
+      consumer: {
+        label: "Track 1 · Consumers (B2C)",
+        listTag: "waitlist_b2c_subscription_20261217",
+        summary: "Triggered when a visitor selects «Para mi salud». Pure education first with zero product pitch upfront, building clarity for the subscription waitlist.",
+        cls: "consumer",
+        emails: [
+          {
+            id: "C0 · WELCOME",
+            timing: "Inmediato al registrarse",
+            tag: "B2C · BIENVENIDA · 0 PRODUCT PITCH",
+            subject: "Ya tenés tu lugar · Qué es Infinia y qué pasa hasta el 17/12",
+            preheader: "Sin folletos ni precios por ahora. Tres ideas clave antes del jueves 17.",
+            hookPreview: "«Con datos, no con promesas.»",
+            visual: `
+              <div class="mail-visual">
+                <div class="mv-kicker">LISTA DE ESPERA CONFIRMADA · SALUD PERSONAL</div>
+                <div class="mv-title">Con datos, <em>no con promesas.</em></div>
+                <div class="mv-stats">
+                  <div class="mv-stat"><b>17 DIC</b><span>Summit online y gratuito</span></div>
+                  <div class="mv-stat"><b>3 ideas</b><span>Serie breve sin venta previa</span></div>
+                  <div class="mv-stat"><b>Prioridad</b><span>Cupo en lista de espera</span></div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Con datos, no con promesas.</div>
+              <p><strong>{{firstName}}</strong>, esa frase resume por qué estás leyendo esto, y por qué antes del <strong>jueves 17 de diciembre</strong> no te vamos a mandar folletos ni listas de precios.</p>
+              <p>Tu lugar en la lista de espera para tu salud ya quedó confirmado para el <strong>jueves 17 de diciembre a las <span class="ph">[19:00 ART · A CONFIRMAR]</span></strong>.</p>
+              <p>Infinia Longevity nació alrededor de un problema simple: casi nadie conecta lo que dicen tus análisis con lo que pasa en tu cuerpo todos los días. Combinamos medicina preventiva con lectura integrada de biomarcadores y hábitos reales, siempre guiada por médicos.</p>
+              <ol>
+                <li>Por qué un análisis que dice «normal» suele llegar tarde.</li>
+                <li>Qué está fallando en la mayoría de los enfoques de salud y bienestar actuales.</li>
+                <li>Qué cambia cuando dejás de adivinar y trabajás con un protocolo pensado para tu biología.</li>
+              </ol>
+              <p>Guardá el <strong>jueves 17 de diciembre</strong>. Los recordatorios y el enlace directo de entrada te llegan a esta misma casilla.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "C1 · THE PROBLEM",
+            timing: "Día +1 tras registro",
+            tag: "B2C · EL PROBLEMA",
+            subject: "Tus análisis dicen «normal». ¿Eso quiere decir que estás bien?",
+            preheader: "Tres páginas de laboratorio, cero asteriscos y el error más común de la prevención.",
+            hookPreview: "«Tres páginas de laboratorio. Cero asteriscos.»",
+            visual: `
+              <div class="mail-visual">
+                <div class="mv-kicker">LECTURA CLÍNICA · RANGO POBLACIONAL VS. ÓPTIMO</div>
+                <div class="mv-bar-wrap">
+                  <div class="mv-bar-labels"><span>ÓPTIMO PREVENTIVO</span><span>ZONA GRIS (SIN ASTERISCO)</span><span>ENFERMEDAD</span></div>
+                  <div class="mv-bar-track"><div class="mv-bar-opt"></div><div class="mv-bar-dot"></div></div>
+                  <div class="mv-bar-cap"><span>Un valor puede pasar <strong>años dentro del rango normal</strong> mientras el riesgo silencioso ya sube.</span></div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Tres páginas de laboratorio. Cero asteriscos. «Está todo normal, volvé el año que viene.»</div>
+              <p>Si alguna vez cerraste un chequeo anual con esa sensación de alivio, vale la pena mirar cómo se calcula la palabra «normal».</p>
+              <p>El rango de referencia de un laboratorio representa el <strong>95 % central de una población general</strong>, donde conviven el sedentarismo, el mal descanso, el estrés sostenido y alteraciones metabólicas tempranas. Está pensado para detectar una enfermedad cuando ya está instalada, no para mostrarte si tu biología va en la mejor dirección.</p>
+              <p>Un indicador de glucosa, insulina, inflamación de bajo grado o lípidos puede pasar años dentro del «rango normal» mientras tu riesgo metabólico o cardiovascular ya empezó a cambiar en silencio.</p>
+              <p>En dos días te cuento por qué la mayoría de las alternativas actuales tampoco resuelven esto de fondo.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "C2 · WHY OTHERS FAIL",
+            timing: "Día +3 tras registro",
+            tag: "B2C · POR QUÉ OTROS FALLAN",
+            subject: "Diez suplementos, un reloj y todavía sin saber qué cambiar",
+            preheader: "Tres caminos muy comunes que consumen energía y dejan la misma duda.",
+            hookPreview: "«Diez frascos en la mesada, un reloj que mide el sueño...»",
+            visual: `
+              <div class="mail-visual mail-visual--green">
+                <div class="mv-kicker">DIAGNÓSTICO DE RUIDO · 3 CAMINOS INCOMPLETOS</div>
+                <div class="mv-stats">
+                  <div class="mv-stat"><b>15 min</b><span>Consulta rápida y análisis sueltos</span></div>
+                  <div class="mv-stat"><b>Modas</b><span>Suplementos sin tu línea de base</span></div>
+                  <div class="mv-stat"><b>Gráficos</b><span>Wearables sin lectura médica</span></div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Diez frascos en la mesada, un reloj que mide el sueño todas las noches y todavía sin saber qué cambiar primero.</div>
+              <p>Cuando alguien decide ocuparse en serio de su salud futura, casi siempre termina en uno de tres lugares, y los tres fallan por lo mismo: <strong>no conectan tus datos con tu vida real</strong>.</p>
+              <ul>
+                <li><strong>La consulta de 15 minutos:</strong> diez parámetros aislados y «volvé el año que viene». No mide fuerza, composición corporal real ni respuesta diaria a comidas o sueño.</li>
+                <li><strong>Los protocolos genéricos y modas de redes:</strong> rutinas copiadas sin medir tu punto de partida. Sin datos propios, es imposible saber qué suma y qué es ruido.</li>
+                <li><strong>Wearables y PDFs sin criterio médico:</strong> gráficos sueltos que nadie cruza entre sí. Medir mucho sin un médico termina en ansiedad o abandono.</li>
+              </ul>
+              <p>El camino que funciona es otro: <strong>medir tu biología en conjunto, entender qué priorizar primero y acompañar cambios concretos en el tiempo</strong>.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "C3 · PERSONALIZED PROTOCOL",
+            timing: "Día +5 tras registro",
+            tag: "B2C · PROTOCOLO PERSONALIZADO",
+            subject: "Dos personas iguales comen lo mismo. En una, todo cambia.",
+            preheader: "Lo que pasa cuando dejás de adivinar y leés tu propia biología.",
+            hookPreview: "«Dos personas con la misma edad y el mismo peso comen exactamente lo mismo.»",
+            visual: `
+              <div class="mail-visual">
+                <div class="mv-kicker">ARCHIVO TEMPORADA 1 · +1.160 PERSONAS ANOTADAS</div>
+                <div class="mv-cutout-row">
+                  <img src="../assets/cutouts/pablo-de-caso.png" alt="Dr. Pablo De Caso" />
+                  <div class="mv-cutout-copy">
+                    <blockquote>«Longevidad es llegar con lucidez, autoválido y con propósito.»</blockquote>
+                    <small>DR. PABLO DE CASO · REUMATOLOGÍA INTEGRATIVA · @drdecasopablo</small>
+                  </div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Dos personas con la misma edad y el mismo peso comen exactamente lo mismo.</div>
+              <p>En una, la glucosa casi ni se mueve. En la otra, dispara un pico que le arruina la energía toda la tarde.</p>
+              <p>Por eso los consejos generales chocan contra un techo. Cuando pasás a un protocolo personalizado basado en tus propios datos, lo primero que desaparece es la duda constante sobre qué hacer primero:</p>
+              <ul>
+                <li><strong>Foco real:</strong> sabés cuáles son las 2 o 3 palancas con mayor impacto hoy en tu metabolismo, fuerza, descanso o estrés.</li>
+                <li><strong>Criterio clínico:</strong> una devolución humana con un médico orientado en longevidad que traduce tus datos a español claro.</li>
+                <li><strong>Evolución medible:</strong> sostener capacidad física, lucidez y autonomía a lo largo de los años.</li>
+              </ul>
+              <p>El <strong>jueves 17 de diciembre</strong> abrimos las puertas de la nueva edición para mostrarte cómo funciona todo esto en la práctica.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "C4 · WAITLIST ACCESS",
+            timing: "Post-Summit · Vie 18/12",
+            tag: "B2C · ACCESO PRIORITARIO SUSCRIPCIÓN",
+            subject: "El encuentro terminó. Ahora empieza tu línea de base.",
+            preheader: "Acceso prioritario habilitado para tu lista de espera.",
+            hookPreview: "«Ayer vimos por qué medir antes cambia todo.»",
+            visual: `
+              <div class="mail-visual mail-visual--cream">
+                <div class="mv-kicker">APERTURA PRIORITARIA · LISTA DE ESPERA B2C</div>
+                <div class="mv-title">Medí. Entendé. <em>Cambiá.</em></div>
+                <div style="font-size:12.5px;color:#4c453e;">Acceso habilitado primero para quienes se anotaron en la lista de espera del 17/12.</div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Ayer vimos por qué medir antes cambia todo. Hoy habilitamos los primeros lugares.</div>
+              <p><strong>{{firstName}}</strong>, por haberte sumado a la lista de espera para tu salud, tenés acceso prioritario a la apertura de Infinia antes de abrir cupos al público general.</p>
+              <div class="mail-box">
+                <strong>Incluye en esta etapa:</strong> evaluación inicial completa con panel de biomarcadores, lectura diaria de glucosa y hábitos, informe integrado y devolución 1 a 1 con médico orientado en longevidad, más acceso al Club para sostener el seguimiento en el tiempo. <span class="ph">[DETALLE FINAL DE CONDICIONES SUJETO A OK DE CANDELA]</span>
+              </div>
+              <a href="#" class="mail-cta" onclick="return false;">Conocer el programa y reservar mi lugar &rarr;</a>
+              <p>Si te quedó alguna duda puntual sobre cómo funciona en tu caso, respondé directamente a este correo.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          }
+        ]
       },
-      {
-        group: "Bloque 1 · Educación (Hook directo · 0 producto)",
-        id: "EMAIL 1",
-        timing: "Día +1 tras registro",
-        tag: "EL PROBLEMA",
-        img: "../assets/editorial/doctor_desk.jpg",
-        subject: "Tus análisis dicen «normal». ¿Eso quiere decir que estás bien?",
-        preheader: "Tres páginas de laboratorio, cero asteriscos… y el error más común de la prevención.",
-        hookPreview: "«Tres páginas de laboratorio. Cero asteriscos...»",
-        body: `
-          <div class="mail-hook">Tres páginas de laboratorio. Cero asteriscos. «Está todo normal, volvé el año que viene.»</div>
-          <p>Si alguna vez cerraste un chequeo anual con esa sensación de alivio, vale la pena mirar cómo se calcula la palabra «normal».</p>
-          <p>El rango de referencia de un laboratorio representa el <strong>95 % central de una población general</strong>, donde conviven el sedentarismo, el mal descanso, el estrés sostenido y alteraciones metabólicas tempranas. Está pensado para detectar una enfermedad cuando ya está instalada, no para mostrarte si tu biología va en la mejor dirección.</p>
-          <p>Un indicador de glucosa, insulina, inflamación de bajo grado o lípidos puede pasar años dentro del «rango normal» mientras tu riesgo metabólico o cardiovascular ya empezó a cambiar en silencio.</p>
-          <p>En dos días te cuento por qué la mayoría de las alternativas actuales tampoco resuelven esto de fondo.</p>
-          <div class="mail-sign">Candela · Infinia Longevity</div>
-        `,
+
+      partner: {
+        label: "Track 2 · Potential Partners (B2B)",
+        listTag: "waitlist_b2b_partners_20261217",
+        summary: "Triggered when a visitor selects «Soy profesional / posible partner» (Médico, Clínica, Empresa, Embajador). Clinical collaboration focus with strict respect for Ley 17.132 art. 20.",
+        cls: "partner",
+        emails: [
+          {
+            id: "P0 · PARTNER WELCOME",
+            timing: "Inmediato al registrarse (B2B)",
+            tag: "B2B · PROFESIONALES Y PARTNERS",
+            subject: "Tu registro como profesional / partner · Infinia Longevity",
+            preheader: "Cómo trabajamos junto a médicos, clínicas y referentes de salud.",
+            hookPreview: "«Tus pacientes ya llegan a consulta con 14 capturas de pantalla.»",
+            visual: `
+              <div class="mail-visual mail-visual--green">
+                <div class="mv-kicker">CARRIL PROFESIONALES Y PARTNERS · INFINIA LONGEVITY</div>
+                <div class="mv-title">Infraestructura de datos, <em>criterio clínico intacto.</em></div>
+                <div class="mv-stats">
+                  <div class="mv-stat"><b>+100</b><span>Biomarcadores ordenados</span></div>
+                  <div class="mv-stat"><b>14 días</b><span>Lectura continua integrada</span></div>
+                  <div class="mv-stat"><b>100 %</b><span>Alineado a ética médica</span></div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Tus pacientes ya llegan a consulta con 14 capturas de pantalla, un PDF de laboratorio y tres dudas sacadas de redes.</div>
+              <p><strong>{{firstName}}</strong>, gracias por anotarte por el carril de profesionales y posibles partners (<span class="ph">{{partnerRole}}</span>). Tu lugar para el encuentro del <strong>jueves 17 de diciembre</strong> ya está confirmado.</p>
+              <p>Antes del estreno te vamos a compartir en dos correos breves cómo pensamos el trabajo junto a médicos, nutricionistas, clínicas, empresas y referentes de salud: sin reemplazar nunca tu criterio clínico y respetando estrictamente el marco profesional y ético.</p>
+              <p>Si ya tenés una idea concreta de colaboración o querés que hablemos antes del 17/12, simplemente respondé a este correo.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "P1 · CLINICAL BOTTLENECK",
+            timing: "Día +2 tras registro (B2B)",
+            tag: "B2B · EL CUELLO DE BOTELLA CLÍNICO",
+            subject: "Quince minutos no alcanzan para cruzar cien biomarcadores",
+            preheader: "El problema operativo que enfrentan casi todas las consultas preventivas.",
+            hookPreview: "«El problema rara vez es falta de conocimiento médico. Es falta de tiempo.»",
+            visual: `
+              <div class="mail-visual">
+                <div class="mv-kicker">FLUJO CLÍNICO · ANTES VS. CON LECTURA INTEGRADA</div>
+                <div class="mv-stats">
+                  <div class="mv-stat"><b>Antes</b><span>PDFs sueltos y datos sin cruzar</span></div>
+                  <div class="mv-stat"><b>Con Infinia</b><span>5 sistemas en un solo tablero</span></div>
+                  <div class="mv-stat"><b>Resultado</b><span>Conversación clínica de alto valor</span></div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">El problema rara vez es falta de conocimiento médico. Es falta de tiempo y de datos ordenados antes de la consulta.</div>
+              <p>Cuando un profesional quiere trabajar en prevención real, suele chocar con la misma fricción: estudios dispersos en distintos laboratorios, ausencia de curvas diarias de glucosa o descanso, y pacientes que se pierden entre una consulta y la siguiente.</p>
+              <p>En Infinia diseñamos la capa operativa para resolver ese paso previo:</p>
+              <ul>
+                <li><strong>Integración en 5 sistemas:</strong> cardiovascular, metabólico, inflamatorio, hormonal y capacidad funcional en una sola vista legible.</li>
+                <li><strong>Seguimiento entre consultas:</strong> hábitos diarios y prioridades concretas para que el paciente llegue con adherencia real.</li>
+                <li><strong>Respeto absoluto por el rol médico:</strong> la tecnología ordena y visibiliza señales; el diagnóstico y la indicación son siempre del médico.</li>
+              </ul>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "P2 · COLLABORATION MODELS",
+            timing: "Día +4 tras registro (B2B)",
+            tag: "B2B · MODELOS DE ALIANZA",
+            subject: "Tres formas concretas de colaborar con Infinia en 2027",
+            preheader: "Clínicas, equipos corporativos y especialistas referentes.",
+            hookPreview: "«No existe una única forma de sumarse a un ecosistema preventivo.»",
+            visual: `
+              <div class="mail-visual mail-visual--green">
+                <div class="mv-kicker">MODELOS DE COLABORACIÓN · MARCO TRANSPARENTE</div>
+                <div class="mv-title">Alianzas construidas sobre <em>evidencia y transparencia.</em></div>
+                <div class="mv-cutout-row">
+                  <img src="../assets/cutouts/marcelo-campos.png" alt="Dr. Marcelo Campos" />
+                  <div class="mv-cutout-copy">
+                    <blockquote>«Cruzar wearables, laboratorio y criterio médico cambia lo que vemos antes de tiempo.»</blockquote>
+                    <small>DR. MARCELO CAMPOS · TEMPORADA 1 · @dr.marcelo_campos</small>
+                  </div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">No existe una única forma de sumarse a un ecosistema preventivo.</div>
+              <p>Según el perfil de cada profesional o institución, estamos abriendo tres conversaciones específicas tras el lanzamiento del 17 de diciembre:</p>
+              <ul>
+                <li><strong>Médicos y clínicas preventivas:</strong> acceso a demostración de plataforma, lectura integrada de informes y formación clínica compartida (siempre bajo cumplimiento estricto de la Ley 17.132 art. 20, sin acuerdos de dicotomía).</li>
+                <li><strong>Empresas y bienestar ejecutivo:</strong> programas de línea de base biológica y prevención para equipos de liderazgo.</li>
+                <li><strong>Especialistas y referentes (Embajadores educativos):</strong> participación en contenidos científicos, próximos Summits y espacios de divulgación basada en evidencia.</li>
+              </ul>
+              <p>El <strong>17 de diciembre</strong> vas a ver el lanzamiento completo en vivo. Al día siguiente abrimos agenda 1 a 1 para partners.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "P3 · SAMPLE REPORT & CALL",
+            timing: "Post-Summit · Vie 18/12 (B2B)",
+            tag: "B2B · INFORME DE MUESTRA + REUNIÓN",
+            subject: "¿Querés ver un informe completo de Infinia desde el lado médico?",
+            preheader: "Abrimos agenda breve de 20 minutos para profesionales y partners.",
+            hookPreview: "«La mejor forma de evaluar una herramienta clínica es ver el informe real.»",
+            visual: `
+              <div class="mail-visual mail-visual--cream">
+                <div class="mv-kicker">AGENDA ABIERTA · PROFESIONALES Y PARTNERS</div>
+                <div class="mv-title">Recorrido clínico de <em>20 minutos.</em></div>
+                <div style="font-size:12.5px;color:#4c453e;">Revisamos un informe anonimizado de punta a punta y exploramos si tiene sentido trabajar juntos.</div>
+              </div>`,
+            body: `
+              <div class="mail-hook">La mejor forma de evaluar una herramienta clínica es ver el informe real.</div>
+              <p><strong>{{firstName}}</strong>, después del estreno de ayer abrimos espacios cortos de 20 minutos para profesionales, clínicas y organizaciones que quieran conocer un caso anonimizado completo y conversar sobre posibles alianzas para 2027.</p>
+              <a href="#" class="mail-cta" onclick="return false;">Agendar 20 minutos con el equipo <span class="ph">[LINK AGENDA PARTNER]</span> &rarr;</a>
+              <p>Si preferís recibir primero el dossier institucional en PDF por este medio, respondeme «DOSSIER» y te lo envío hoy mismo.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          }
+        ]
       },
-      {
-        group: "Bloque 1 · Educación (Hook directo · 0 producto)",
-        id: "EMAIL 2",
-        timing: "Día +3 tras registro",
-        tag: "POR QUÉ OTROS FALLAN",
-        img: "../assets/editorial/wrist_photo.jpg",
-        subject: "Diez suplementos, un reloj y todavía sin saber qué cambiar",
-        preheader: "Tres caminos muy comunes que consumen energía y dejan la misma duda.",
-        hookPreview: "«Diez frascos en la mesada, un reloj que mide el sueño...»",
-        body: `
-          <div class="mail-hook">Diez frascos en la mesada, un reloj que mide el sueño todas las noches… y todavía sin saber qué cambiar primero.</div>
-          <p>Cuando alguien decide ocuparse en serio de su salud futura, casi siempre termina en uno de tres lugares, y los tres fallan por lo mismo: <strong>no conectan tus datos con tu vida real</strong>.</p>
-          <ul>
-            <li><strong>La consulta de 15 minutos:</strong> diez parámetros aislados y «volvé el año que viene». No mide fuerza, composición corporal real ni respuesta diaria a comidas o sueño.</li>
-            <li><strong>Los protocolos genéricos y modas de redes:</strong> rutinas copiadas sin medir tu punto de partida. Sin datos propios, es imposible saber qué suma y qué es ruido.</li>
-            <li><strong>Wearables y PDFs sin criterio médico:</strong> gráficos sueltos que nadie cruza entre sí. Medir mucho sin un médico termina en ansiedad o abandono.</li>
-          </ul>
-          <p>El camino que funciona es otro: <strong>medir tu biología en conjunto, entender qué priorizar primero y acompañar cambios concretos en el tiempo</strong>.</p>
-          <div class="mail-sign">Candela · Infinia Longevity</div>
-        `,
-      },
-      {
-        group: "Bloque 1 · Educación (Hook directo · 0 producto)",
-        id: "EMAIL 3",
-        timing: "Día +5 tras registro",
-        tag: "PROTOCOLO PERSONALIZADO",
-        img: "../assets/editorial/tennis_photo.jpg",
-        subject: "Dos personas iguales comen lo mismo. En una, todo cambia.",
-        preheader: "Lo que pasa cuando dejás de adivinar y leés tu propia biología.",
-        hookPreview: "«Dos personas con la misma edad y el mismo peso...»",
-        body: `
-          <div class="mail-hook">Dos personas con la misma edad y el mismo peso comen exactamente lo mismo.</div>
-          <p>En una, la glucosa casi ni se mueve. En la otra, dispara un pico que le arruina la energía toda la tarde.</p>
-          <p>Por eso los consejos generales chocan contra un techo. Cuando pasás a un protocolo personalizado basado en tus propios datos, lo primero que desaparece es la duda constante sobre qué hacer primero:</p>
-          <ul>
-            <li><strong>Foco real:</strong> sabés cuáles son las 2 o 3 palancas con mayor impacto hoy en tu metabolismo, fuerza, descanso o estrés.</li>
-            <li><strong>Criterio clínico:</strong> una devolución humana con un médico orientado en longevidad que traduce tus datos a español claro.</li>
-            <li><strong>Evolución medible:</strong> sostener capacidad física, lucidez y autonomía a lo largo de los años.</li>
-          </ul>
-          <p>En nuestra primera edición del Summit (+1.160 personas anotadas), el Dr. Pablo De Caso lo definió en una frase: longevidad es llegar con lucidez, autoválido y con propósito. El <strong>jueves 17 de diciembre</strong> volvemos a abrir ese espacio.</p>
-          <div class="mail-sign">Candela · Infinia Longevity</div>
-        `,
-      },
-      {
-        group: "Bloque 2 · Cuenta regresiva al 17/12 (Maximizar asistencia)",
-        id: "EMAIL 4",
-        timing: "Falta 1 semana · Jue 10/12",
-        tag: "COUNTDOWN · T−7 DÍAS",
-        countdown: true,
-        img: "../landing/assets/summit/summit-marcelo.jpg",
-        subject: "Falta 1 semana: el 17 de diciembre abrimos Infinia",
-        preheader: "Siete días para el Summit de Prelanzamiento. Agendalo ahora.",
-        hookPreview: "«En exactamente siete días abrimos las puertas.»",
-        body: `
-          <div class="mail-hook">En exactamente siete días abrimos las puertas.</div>
-          <p>El <strong>jueves 17 de diciembre a las <span class="ph">[19:00 ART · A CONFIRMAR]</span></strong> se estrena el Summit de Prelanzamiento de Infinia Longevity: online, gratuito y pensado para tomar decisiones de salud con datos reales.</p>
-          <ul>
-            <li><span class="ph">[PLACEHOLDER: Anfitrión/a · a confirmar]</span></li>
-            <li><span class="ph">[PLACEHOLDER: Especialista 1 y tema · a confirmar]</span></li>
-            <li><span class="ph">[PLACEHOLDER: Especialista 2 y tema · a confirmar]</span></li>
-            <li><span class="ph">[PLACEHOLDER: Especialista 3 y tema · a confirmar]</span></li>
-          </ul>
-          <a href="#" class="mail-cta" onclick="return false;">Agregar el 17/12 a mi calendario &rarr;</a>
-          <p>La semana que viene te envío el enlace directo de entrada.</p>
-          <div class="mail-sign">Candela · Infinia Longevity</div>
-        `,
-      },
-      {
-        group: "Bloque 2 · Cuenta regresiva al 17/12 (Maximizar asistencia)",
-        id: "EMAIL 5",
-        timing: "Falta 1 día · Mié 16/12",
-        tag: "COUNTDOWN · T−24 HORAS",
-        countdown: true,
-        img: "../landing/assets/summit/summit-flor.jpg",
-        subject: "Falta 1 día: tu acceso para mañana ya está listo",
-        preheader: "Guardá este correo. Mañana estrenamos.",
-        hookPreview: "«Mañana a esta hora arranca, y tu enlace ya está acá.»",
-        body: `
-          <div class="mail-hook">Mañana a esta hora arranca, y tu enlace de entrada ya está acá.</div>
-          <p>Este <strong>jueves 17 de diciembre a las <span class="ph">[19:00 ART · A CONFIRMAR]</span></strong> estrenamos el Summit de Prelanzamiento de Infinia Longevity.</p>
-          <a href="#" class="mail-cta" onclick="return false;">Entrar al Summit de Prelanzamiento <span class="ph">[LINK REAL]</span> &rarr;</a>
-          <ul>
-            <li>Bloqueá <span class="ph">[45–60 min]</span> sin interrupciones.</li>
-            <li>Traé las dudas que te quedaron de los correos de esta semana.</li>
-            <li>Al cierre habilitamos el acceso prioritario para esta lista de espera.</li>
-          </ul>
-          <div class="mail-sign">Nos vemos mañana,<br />Candela · Infinia Longevity</div>
-        `,
-      },
-      {
-        group: "Bloque 2 · Cuenta regresiva al 17/12 (Maximizar asistencia)",
-        id: "EMAIL 6A / 6B",
-        timing: "Jue 17/12 · T−3 h y T−30 min",
-        tag: "DÍA DEL LANZAMIENTO",
-        countdown: true,
-        img: "../assets/editorial/elder_photo.jpg",
-        subject: "Faltan 3 horas · Tu acceso al lanzamiento de hoy",
-        preheader: "Entrás en un clic desde este correo.",
-        hookPreview: "«Tres horas.» / «En 30 minutos abrimos la sala.»",
-        body: `
-          <div class="mail-hook">Tres horas.</div>
-          <p><strong>Envío 6A (<span class="ph">[16:00 ART]</span>):</strong> Ese es el tiempo que falta para que arranque el Summit de Prelanzamiento de Infinia Longevity.</p>
-          <a href="#" class="mail-cta" onclick="return false;">Tu acceso directo para hoy &rarr;</a>
-          <hr style="border:none;border-top:1px dashed rgba(22,17,13,.2);margin:22px 0;" />
-          <div class="mail-hook" style="font-size:24px;">En 30 minutos abrimos la sala.</div>
-          <p><strong>Envío 6B (<span class="ph">[18:30 ART]</span>):</strong> Ya podés ingresar desde el celular o la computadora:</p>
-          <a href="#" class="mail-cta" onclick="return false;">Ir ahora al Summit de Prelanzamiento &rarr;</a>
-          <div class="mail-sign">Nos vemos adentro,<br />Candela · Infinia Longevity</div>
-        `,
-      },
-    ];
+
+      common: {
+        label: "Track 3 · Common · General Updates",
+        listTag: "all_subscribers (B2C + B2B + Warm DBs)",
+        summary: "Shared launch milestones, live countdown reminders, and community updates broadcast to everyone (Consumers + Partners) via Resend/Brevo so nobody receives conflicting dates.",
+        cls: "common",
+        emails: [
+          {
+            id: "G1 · T-7 DAYS",
+            timing: "Falta 1 semana · Jue 10/12",
+            tag: "COMÚN · CUENTA REGRESIVA · T-7 DÍAS",
+            subject: "Falta 1 semana: el 17 de diciembre abrimos Infinia",
+            preheader: "Siete días para el Summit de Prelanzamiento. Agendalo ahora.",
+            hookPreview: "«En exactamente siete días abrimos las puertas.»",
+            visual: `
+              <div class="mail-visual">
+                <div class="mv-kicker">CUENTA REGRESIVA · SUMMIT DE PRELANZAMIENTO</div>
+                <div class="mv-countdown">
+                  <div class="mv-cd-badge">7 DÍAS</div>
+                  <div class="mv-cd-meta">
+                    <strong>Jueves 17 de diciembre · Online y gratuito</strong>
+                    <span>Horario: <span class="ph">[19:00 ART · A CONFIRMAR]</span> · Acceso directo a esta casilla</span>
+                  </div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">En exactamente siete días abrimos las puertas.</div>
+              <p>El <strong>jueves 17 de diciembre a las <span class="ph">[19:00 ART · A CONFIRMAR]</span></strong> se estrena el Summit de Prelanzamiento de Infinia Longevity: online, gratuito y pensado para tomar decisiones de salud con datos reales.</p>
+              <div class="mail-box">
+                <strong>Elenco y agenda de esta edición:</strong>
+                <ul style="margin:8px 0 0 18px;">
+                  <li><span class="ph">[PLACEHOLDER: Anfitrión/a · a confirmar]</span></li>
+                  <li><span class="ph">[PLACEHOLDER: Especialista 1 y tema · a confirmar]</span></li>
+                  <li><span class="ph">[PLACEHOLDER: Especialista 2 y tema · a confirmar]</span></li>
+                  <li><span class="ph">[PLACEHOLDER: Especialista 3 y tema · a confirmar]</span></li>
+                </ul>
+              </div>
+              <a href="#" class="mail-cta" onclick="return false;">Agregar el 17/12 a mi calendario &rarr;</a>
+              <p>La semana que viene te envío el enlace directo de entrada.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "G2 · T-24 HOURS",
+            timing: "Falta 1 día · Mié 16/12",
+            tag: "COMÚN · CUENTA REGRESIVA · T-24 HORAS",
+            subject: "Falta 1 día: tu acceso para mañana ya está listo",
+            preheader: "Guardá este correo. Mañana estrenamos.",
+            hookPreview: "«Mañana a esta hora arranca, y tu enlace ya está acá.»",
+            visual: `
+              <div class="mail-visual mail-visual--green">
+                <div class="mv-kicker">AVISO DE ESTRENO · MAÑANA</div>
+                <div class="mv-countdown">
+                  <div class="mv-cd-badge">24 H</div>
+                  <div class="mv-cd-meta">
+                    <strong>Tu acceso personal ya está habilitado</strong>
+                    <span>Guardá este correo para entrar en un clic mañana a las <span class="ph">[19:00 ART]</span>.</span>
+                  </div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Mañana a esta hora arranca, y tu enlace de entrada ya está acá.</div>
+              <p>Este <strong>jueves 17 de diciembre a las <span class="ph">[19:00 ART · A CONFIRMAR]</span></strong> estrenamos el Summit de Prelanzamiento de Infinia Longevity.</p>
+              <a href="#" class="mail-cta" onclick="return false;">Entrar al Summit de Prelanzamiento <span class="ph">[LINK REAL]</span> &rarr;</a>
+              <ul>
+                <li>Bloqueá <span class="ph">[45 a 60 min]</span> sin interrupciones.</li>
+                <li>Traé las preguntas que te quedaron de los correos de esta semana.</li>
+                <li>Al cierre habilitamos el acceso prioritario para cada carril de esta lista.</li>
+              </ul>
+              <div class="mail-sign">Nos vemos mañana,<br />Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "G3A · T-3 HOURS",
+            timing: "Jue 17/12 · T-3 horas",
+            tag: "COMÚN · DÍA DEL LANZAMIENTO · T-3H",
+            subject: "Faltan 3 horas · Tu acceso al lanzamiento de hoy",
+            preheader: "Entrás en un clic desde este correo.",
+            hookPreview: "«Tres horas.»",
+            visual: `
+              <div class="mail-visual">
+                <div class="mv-kicker">HOY · JUEVES 17 DE DICIEMBRE</div>
+                <div class="mv-countdown">
+                  <div class="mv-cd-badge">3 HORAS</div>
+                  <div class="mv-cd-meta">
+                    <strong>Arrancamos hoy a las <span class="ph">[19:00 ART]</span></strong>
+                    <span>Sin instalaciones ni contraseñas. Entrás desde el celular o la computadora.</span>
+                  </div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Tres horas.</div>
+              <p>Ese es el tiempo que falta para que arranque el Summit de Prelanzamiento de Infinia Longevity.</p>
+              <p>Te dejo acá arriba el enlace directo para que lo tengas a mano apenas empecemos:</p>
+              <a href="#" class="mail-cta" onclick="return false;">Tu acceso directo para hoy &rarr;</a>
+              <p>Te mando un último aviso 30 minutos antes de abrir la sala.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "G3B · T-30 MIN",
+            timing: "Jue 17/12 · T-30 minutos",
+            tag: "COMÚN · ABRIMOS SALA · T-30M",
+            subject: "En 30 minutos abrimos la sala · Infinia Longevity",
+            preheader: "Ya podés ingresar desde el celular o la computadora.",
+            hookPreview: "«En 30 minutos abrimos la sala.»",
+            visual: `
+              <div class="mail-visual mail-visual--green">
+                <div class="mv-kicker">EN VIVO EN INSTANTES</div>
+                <div class="mv-countdown">
+                  <div class="mv-cd-badge">30 MIN</div>
+                  <div class="mv-cd-meta">
+                    <strong>Sala abierta en 30 minutos</strong>
+                    <span>Hacé clic abajo para guardar la pestaña lista.</span>
+                  </div>
+                </div>
+              </div>`,
+            body: `
+              <div class="mail-hook">En 30 minutos abrimos la sala.</div>
+              <p>Ya podés ingresar desde el celular o la computadora para no perderte el comienzo:</p>
+              <a href="#" class="mail-cta" onclick="return false;">Ir ahora al Summit de Prelanzamiento &rarr;</a>
+              <div class="mail-sign">Nos vemos adentro,<br />Candela · Infinia Longevity</div>`
+          },
+          {
+            id: "G4 · GENERAL UPDATE",
+            timing: "Post-Lanzamiento · Sáb 19/12+",
+            tag: "COMÚN · ACTUALIZACIÓN GENERAL Y RECAP",
+            subject: "Lo que dejó el 17 de diciembre, en cinco minutos de lectura",
+            preheader: "Ideas clave del lanzamiento, próximos pasos y novedades de Infinia.",
+            hookPreview: "«Gracias a cada persona y profesional que estuvo del otro lado.»",
+            visual: `
+              <div class="mail-visual mail-visual--cream">
+                <div class="mv-kicker">BOLETÍN GENERAL · RESUMEN Y PRÓXIMOS PASOS</div>
+                <div class="mv-title">Lo que dejó el lanzamiento <em>y lo que viene en 2027.</em></div>
+                <div style="font-size:12.5px;color:#4c453e;">Resumen curado para toda la comunidad (salud personal y profesionales).</div>
+              </div>`,
+            body: `
+              <div class="mail-hook">Gracias a cada persona y cada profesional que estuvo del otro lado el jueves.</div>
+              <p>Si no pudiste conectarte en vivo o querés volver sobre los puntos principales, te resumimos en tres líneas lo más importante que compartimos:</p>
+              <ul>
+                <li>Por qué pasar del chequeo reactivo a una línea de base integrada cambia las decisiones de los próximos 10 años.</li>
+                <li>Cómo combinamos biomarcadores de sangre, señal diaria y criterio médico humano en un solo protocolo.</li>
+                <li>Cómo seguimos en las próximas semanas con los primeros ingresos y novedades editoriales.</li>
+              </ul>
+              <a href="#" class="mail-cta" onclick="return false;">Ver resumen y grabación <span class="ph">[SI SE APRUEBA REPLAY]</span> &rarr;</a>
+              <p>Este va a ser nuestro canal de novedades generales de Infinia: pocos envíos, siempre con datos útiles y sin ruido.</p>
+              <div class="mail-sign">Candela · Infinia Longevity</div>`
+          }
+        ]
+      }
+    };
 
     const sidebar = document.getElementById("sidebar");
     const metaBar = document.getElementById("meta-bar");
     const mailTag = document.getElementById("mail-tag");
-    const mailImg = document.getElementById("mail-img");
+    const mailVisualSlot = document.getElementById("mail-visual-slot");
     const mailBody = document.getElementById("mail-body");
     const frame = document.getElementById("inbox-frame");
+
+    let activeTrack = "consumer";
     let activeIdx = 0;
 
     function renderSidebar() {
-      let lastGroup = "";
-      sidebar.innerHTML = EMAILS.map((em, idx) => {
-        const grpHtml = em.group !== lastGroup ? `<div class="group-label">${em.group}</div>` : "";
-        lastGroup = em.group;
-        return `${grpHtml}
-          <button type="button" class="email-tab ${em.countdown ? "countdown" : ""} ${idx === activeIdx ? "active" : ""}" data-idx="${idx}">
+      const tr = TRACKS[activeTrack];
+      sidebar.innerHTML = `
+        <div class="track-info">
+          <div class="ti-tag">${tr.label}</div>
+          <p>${tr.summary}<br /><br /><strong>List tag:</strong> <code>${tr.listTag}</code></p>
+        </div>
+        ${tr.emails.map((em, idx) => `
+          <button type="button" class="email-tab ${tr.cls} ${idx === activeIdx ? "active" : ""}" data-idx="${idx}">
             <div class="et-top"><span class="et-id">${em.id}</span><span class="et-time">${em.timing}</span></div>
             <div class="et-sub">${em.subject}</div>
             <div class="et-hook">${em.hookPreview}</div>
-          </button>`;
-      }).join("");
+          </button>
+        `).join("")}
+      `;
       sidebar.querySelectorAll(".email-tab").forEach((btn) => {
         btn.addEventListener("click", () => {
           activeIdx = Number(btn.getAttribute("data-idx"));
@@ -289,26 +613,50 @@
     }
 
     function renderEmail() {
-      const em = EMAILS[activeIdx];
+      const tr = TRACKS[activeTrack];
+      const em = tr.emails[activeIdx];
       metaBar.innerHTML = `
+        <div class="meta-line"><span>Track</span><strong>${tr.label} · <code>${tr.listTag}</code></strong></div>
         <div class="meta-line"><span>Envío</span><strong>${em.id} · ${em.timing}</strong></div>
         <div class="meta-line"><span>Asunto</span><strong>${em.subject}</strong></div>
         <div class="meta-line"><span>Preheader</span><div>${em.preheader}</div></div>
         <div class="meta-line"><span>Gancho</span><div><em>${em.hookPreview}</em> (sin «Hola»)</div></div>
       `;
       mailTag.textContent = em.tag;
-      mailImg.src = em.img;
+      mailVisualSlot.innerHTML = em.visual;
       mailBody.innerHTML = em.body;
     }
 
-    function renderAll() { renderSidebar(); renderEmail(); }
+    function renderAll() {
+      document.querySelectorAll(".track-pill").forEach((p) => {
+        p.classList.toggle("active", p.getAttribute("data-track") === activeTrack);
+      });
+      renderSidebar();
+      renderEmail();
+    }
+
+    document.querySelectorAll(".track-pill").forEach((pill) => {
+      pill.addEventListener("click", () => {
+        activeTrack = pill.getAttribute("data-track");
+        activeIdx = 0;
+        renderAll();
+      });
+    });
 
     document.getElementById("btn-desktop").addEventListener("click", (e) => {
-      frame.classList.remove("mobile"); e.target.classList.add("active"); document.getElementById("btn-mobile").classList.remove("active");
+      frame.classList.remove("mobile");
+      e.target.classList.add("active");
+      document.getElementById("btn-mobile").classList.remove("active");
     });
     document.getElementById("btn-mobile").addEventListener("click", (e) => {
-      frame.classList.add("mobile"); e.target.classList.add("active"); document.getElementById("btn-desktop").classList.remove("active");
+      frame.classList.add("mobile");
+      e.target.classList.add("active");
+      document.getElementById("btn-desktop").classList.remove("active");
     });
+
+    // Support direct ?track=partner or ?track=common links
+    const qsTrack = new URLSearchParams(window.location.search).get("track");
+    if (qsTrack && TRACKS[qsTrack]) activeTrack = qsTrack;
 
     renderAll();
   </script>
