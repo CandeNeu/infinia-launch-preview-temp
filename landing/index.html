@@ -49,9 +49,10 @@
     .wm span { font-weight: 300; opacity: .62; }
     .nav { display: flex; gap: 26px; font-size: 13px; color: var(--muted); }
     .nav a:hover { color: var(--cream); }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 24px; border-radius: 5px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border: 1px solid transparent; transition: .2s ease; }
-    .btn--gold { background: var(--gold); color: var(--navy); box-shadow: 0 8px 24px rgba(200,176,128,.22); }
-    .btn--gold:hover { background: #d8c49a; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 24px; border-radius: 6px; font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; border: 1px solid transparent; transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; }
+    .btn--gold { background: linear-gradient(135deg, #ead6a8 0%, #c8b080 55%, #b39258 100%); color: #081d30; box-shadow: 0 8px 26px rgba(200,176,128,.38), inset 0 1px 0 rgba(255,255,255,.55); }
+    .btn--gold:hover { filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 12px 30px rgba(200,176,128,.48), inset 0 1px 0 rgba(255,255,255,.65); }
+    .btn--nav { padding: 10px 18px; font-size: 13px; letter-spacing: .01em; }
     .btn--outline { border-color: rgba(200,176,128,.55); color: var(--cream); background: transparent; padding: 9px 16px; font-size: 12.5px; }
     .btn--full { width: 100%; }
 
@@ -170,7 +171,7 @@
         <a href="#sistemas">Los 5 sistemas</a>
         <a href="#edicion-anterior">Edición anterior</a>
       </nav>
-      <a href="#lista-espera" class="btn btn--outline" data-track-cta="header_cta">Anotarme gratis</a>
+      <a href="#lista-espera" class="btn btn--gold btn--nav" data-track-cta="header_cta">Anotarme gratis &rarr;</a>
     </div>
   </header>
 
