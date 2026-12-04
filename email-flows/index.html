@@ -6,120 +6,120 @@
   <title>Infinia Longevity · 3-Track Email Flows (Consumers, Partners &amp; General Updates)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/horizonte.css" />
   <style>
     :root {
-      --navy: #081d30;
-      --navy-2: #0f2b44;
-      --green: #24352f;
-      --cream: #f5f0ea;
-      --paper: #eee9df;
-      --white: #fbf9f5;
-      --ink: #16110d;
+      --navy: #1C1612;
+      --navy-2: #2D221B;
+      --green: #3D2E24;
+      --cream: #F4EFE7;
+      --paper: #ECE4D8;
+      --white: #FAF7F2;
+      --ink: #1C1612;
       --ink-soft: #4c453e;
-      --gold: #c8b080;
-      --gold-stroke: #a88850;
-      --gold-text: #6e5228;
-      --sage: #7e9a84;
+      --gold: #E2BE7C;
+      --gold-stroke: #C69752;
+      --gold-text: #845F2A;
+      --sage: #C69752;
       --line: rgba(22, 17, 13, 0.12);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { background: var(--paper); color: var(--ink); font-family: "Montserrat", -apple-system, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+    body { background: var(--paper); color: var(--ink); font-family: 'Switzer', -apple-system, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
 
-    .topbar { background: var(--navy); color: var(--cream); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid rgba(200,176,128,.28); flex-wrap: wrap; }
+    .topbar { background: var(--navy); color: var(--cream); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid rgba(226, 190, 124,.28); flex-wrap: wrap; }
     .wordmark { font-size: 12.5px; letter-spacing: .24em; color: var(--cream); text-decoration: none; }
     .wordmark b { font-weight: 700; }
     .wordmark span { font-weight: 300; opacity: .65; }
     .controls { display: flex; gap: 8px; align-items: center; }
-    .ctrl-btn { padding: 7px 13px; border-radius: 4px; border: 1px solid rgba(200,176,128,.4); background: transparent; color: var(--cream); font-family: "IBM Plex Mono", monospace; font-size: 11px; cursor: pointer; transition: .18s; }
+    .ctrl-btn { padding: 7px 13px; border-radius: 4px; border: 1px solid rgba(226, 190, 124,.4); background: transparent; color: var(--cream); font-family: 'Fragment Mono', monospace; font-size: 11px; cursor: pointer; transition: .18s; }
     .ctrl-btn.active { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 600; }
 
     /* 3-TRACK SWITCHER BAR */
-    .track-bar { background: #0d2338; padding: 12px 24px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; border-bottom: 2px solid var(--gold); }
-    .track-bar-label { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .14em; color: var(--gold); text-transform: uppercase; margin-right: 4px; }
-    .track-pill { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 6px; border: 1px solid rgba(200,176,128,.3); background: rgba(255,255,255,.04); color: #dcd4c8; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; transition: .18s; }
+    .track-bar { background: #2A201A; padding: 12px 24px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; border-bottom: 2px solid var(--gold); }
+    .track-bar-label { font-family: 'Fragment Mono', monospace; font-size: 10px; letter-spacing: .14em; color: var(--gold); text-transform: uppercase; margin-right: 4px; }
+    .track-pill { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 6px; border: 1px solid rgba(226, 190, 124,.3); background: rgba(255,255,255,.04); color: #dcd4c8; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; transition: .18s; }
     .track-pill:hover { border-color: var(--gold); color: var(--cream); }
     .track-pill.active { background: var(--gold); color: var(--navy); border-color: var(--gold); }
-    .track-pill small { font-family: "IBM Plex Mono", monospace; font-size: 10px; opacity: .82; font-weight: 500; }
+    .track-pill small { font-family: 'Fragment Mono', monospace; font-size: 10px; opacity: .82; font-weight: 500; }
     .track-pill.active small { color: var(--navy); opacity: .9; }
 
     .layout { display: grid; grid-template-columns: 360px 1fr; flex: 1; }
     .sidebar { background: var(--cream); border-right: 1px solid var(--line); padding: 18px 14px; overflow-y: auto; }
     .track-info { background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--gold-stroke); border-radius: 8px; padding: 12px 13px; margin-bottom: 14px; }
-    .track-info .ti-tag { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; letter-spacing: .12em; color: var(--gold-text); text-transform: uppercase; margin-bottom: 4px; }
+    .track-info .ti-tag { font-family: 'Fragment Mono', monospace; font-size: 9.5px; letter-spacing: .12em; color: var(--gold-text); text-transform: uppercase; margin-bottom: 4px; }
     .track-info p { font-size: 11.8px; color: var(--ink-soft); line-height: 1.45; }
-    .track-info code { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--navy); background: var(--paper); padding: 1px 5px; border-radius: 3px; }
+    .track-info code { font-family: 'Fragment Mono', monospace; font-size: 10.5px; color: var(--navy); background: var(--paper); padding: 1px 5px; border-radius: 3px; }
 
     .email-tab { width: 100%; text-align: left; background: var(--white); border: 1px solid var(--line); border-left: 3px solid transparent; border-radius: 8px; padding: 11px 12px; margin-bottom: 8px; cursor: pointer; font-family: inherit; transition: .18s ease; }
-    .email-tab:hover { border-color: rgba(168,136,80,.45); }
-    .email-tab.active { border-left-color: var(--navy); background: #fff; box-shadow: 0 6px 18px rgba(8,29,48,.08); }
+    .email-tab:hover { border-color: rgba(198, 151, 82,.45); }
+    .email-tab.active { border-left-color: var(--navy); background: #fff; box-shadow: 0 6px 18px rgba(28, 22, 18,.08); }
     .email-tab.partner.active { border-left-color: var(--green); }
     .email-tab.common.active { border-left-color: var(--gold-stroke); }
     .et-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
-    .et-id { font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 600; color: var(--navy); }
-    .et-time { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; color: var(--gold-text); }
+    .et-id { font-family: 'Fragment Mono', monospace; font-size: 10px; font-weight: 600; color: var(--navy); }
+    .et-time { font-family: 'Fragment Mono', monospace; font-size: 9.5px; color: var(--gold-text); }
     .et-sub { font-size: 12px; font-weight: 600; color: var(--ink); line-height: 1.3; margin-bottom: 3px; }
     .et-hook { font-size: 11px; color: var(--ink-soft); font-style: italic; }
 
     .stage { padding: 26px 32px 48px; display: flex; flex-direction: column; align-items: center; overflow-y: auto; }
     .meta-bar { width: 100%; max-width: 660px; background: var(--white); border: 1px solid var(--line); border-radius: 10px; padding: 15px 18px; margin-bottom: 18px; display: grid; gap: 6px; font-size: 12.5px; }
     .meta-line { display: grid; grid-template-columns: 96px 1fr; gap: 10px; }
-    .meta-line span { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--gold-text); text-transform: uppercase; padding-top: 2px; }
+    .meta-line span { font-family: 'Fragment Mono', monospace; font-size: 10px; color: var(--gold-text); text-transform: uppercase; padding-top: 2px; }
     .meta-line strong { color: var(--navy); }
 
-    .inbox-frame { width: 100%; max-width: 640px; background: #ffffff; border: 1px solid rgba(22,17,13,.15); border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(8,29,48,.12); transition: max-width .25s ease; }
+    .inbox-frame { width: 100%; max-width: 640px; background: #ffffff; border: 1px solid rgba(22,17,13,.15); border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(28, 22, 18,.12); transition: max-width .25s ease; }
     .inbox-frame.mobile { max-width: 390px; }
-    .mail-head { background: var(--navy); color: var(--cream); padding: 18px 28px; border-bottom: 1px solid rgba(200,176,128,.28); display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .mail-head { background: var(--navy); color: var(--cream); padding: 18px 28px; border-bottom: 1px solid rgba(226, 190, 124,.28); display: flex; justify-content: space-between; align-items: center; gap: 10px; }
     .mail-head .wm { font-size: 11.5px; letter-spacing: .24em; }
     .mail-head .wm b { font-weight: 700; }
     .mail-head .wm span { font-weight: 300; opacity: .65; }
-    .mail-head .tag { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; color: var(--gold); letter-spacing: .08em; }
+    .mail-head .tag { font-family: 'Fragment Mono', monospace; font-size: 9.5px; color: var(--gold); letter-spacing: .08em; }
 
     /* PURE EDITORIAL HEADER GRAPHICS (ZERO UGLY STOCK/VIDEO STILLS) */
-    .mail-visual { background: linear-gradient(155deg, #0b243b 0%, #081d30 62%, #132a28 100%); color: var(--cream); padding: 26px 28px; border-bottom: 2px solid var(--gold); position: relative; overflow: hidden; }
-    .mail-visual--green { background: linear-gradient(155deg, #1d2f29 0%, #24352f 65%, #0e2436 100%); }
-    .mail-visual--cream { background: linear-gradient(155deg, #f5f0ea 0%, #eee9df 100%); color: var(--navy); border-bottom: 2px solid var(--gold-stroke); }
-    .mv-kicker { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .16em; color: var(--gold); text-transform: uppercase; margin-bottom: 10px; }
+    .mail-visual { background: linear-gradient(155deg, #261D17 0%, #1C1612 62%, #33261D 100%); color: var(--cream); padding: 26px 28px; border-bottom: 2px solid var(--gold); position: relative; overflow: hidden; }
+    .mail-visual--green { background: linear-gradient(155deg, #32251C 0%, #3D2E24 65%, #241B15 100%); }
+    .mail-visual--cream { background: linear-gradient(155deg, #F4EFE7 0%, #ECE4D8 100%); color: var(--navy); border-bottom: 2px solid var(--gold-stroke); }
+    .mv-kicker { font-family: 'Fragment Mono', monospace; font-size: 10px; letter-spacing: .16em; color: var(--gold); text-transform: uppercase; margin-bottom: 10px; }
     .mail-visual--cream .mv-kicker { color: var(--gold-text); }
-    .mv-title { font-family: "Cormorant Garamond", Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.15; margin-bottom: 12px; }
+    .mv-title { font-family: 'Gambetta', Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.15; margin-bottom: 12px; }
     .mv-title em { font-style: italic; color: var(--gold); }
     .mail-visual--cream .mv-title em { color: var(--gold-text); }
 
     /* Inline visual widgets inside email header */
-    .mv-bar-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(200,176,128,.25); border-radius: 8px; padding: 14px 16px; }
-    .mv-bar-labels { display: flex; justify-content: space-between; font-family: "IBM Plex Mono", monospace; font-size: 9.5px; color: #c9c0b2; margin-bottom: 8px; }
+    .mv-bar-wrap { background: rgba(255,255,255,.05); border: 1px solid rgba(226, 190, 124,.25); border-radius: 8px; padding: 14px 16px; }
+    .mv-bar-labels { display: flex; justify-content: space-between; font-family: 'Fragment Mono', monospace; font-size: 9.5px; color: #c9c0b2; margin-bottom: 8px; }
     .mv-bar-track { height: 12px; border-radius: 99px; background: rgba(255,255,255,.12); position: relative; overflow: hidden; }
-    .mv-bar-opt { position: absolute; left: 16%; width: 28%; top: 0; bottom: 0; background: linear-gradient(90deg, #7e9a84, #c8b080); border-radius: 99px; }
-    .mv-bar-dot { position: absolute; left: 68%; top: -2px; width: 16px; height: 16px; border-radius: 50%; background: #c8b080; border: 2px solid #081d30; }
+    .mv-bar-opt { position: absolute; left: 16%; width: 28%; top: 0; bottom: 0; background: linear-gradient(90deg, #C69752, #E2BE7C); border-radius: 99px; }
+    .mv-bar-dot { position: absolute; left: 68%; top: -2px; width: 16px; height: 16px; border-radius: 50%; background: #E2BE7C; border: 2px solid #1C1612; }
     .mv-bar-cap { display: flex; justify-content: space-between; font-size: 11px; color: #dcd4c8; margin-top: 9px; gap: 10px; }
     .mv-bar-cap strong { color: var(--gold); }
 
     .mv-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    .mv-stat { background: rgba(255,255,255,.05); border: 1px solid rgba(200,176,128,.25); border-top: 2px solid var(--gold); border-radius: 7px; padding: 10px 12px; }
-    .mv-stat b { display: block; font-family: "Cormorant Garamond", serif; font-size: 23px; color: var(--cream); line-height: 1.05; margin-bottom: 2px; }
+    .mv-stat { background: rgba(255,255,255,.05); border: 1px solid rgba(226, 190, 124,.25); border-top: 2px solid var(--gold); border-radius: 7px; padding: 10px 12px; }
+    .mv-stat b { display: block; font-family: 'Gambetta', serif; font-size: 23px; color: var(--cream); line-height: 1.05; margin-bottom: 2px; }
     .mv-stat span { font-size: 10.5px; color: #c9c0b2; line-height: 1.3; display: block; }
 
-    .mv-cutout-row { display: grid; grid-template-columns: 74px 1fr; gap: 14px; align-items: center; background: rgba(255,255,255,.05); border: 1px solid rgba(200,176,128,.28); border-radius: 10px; padding: 10px 14px 0; }
+    .mv-cutout-row { display: grid; grid-template-columns: 74px 1fr; gap: 14px; align-items: center; background: rgba(255,255,255,.05); border: 1px solid rgba(226, 190, 124,.28); border-radius: 10px; padding: 10px 14px 0; }
     .mv-cutout-row img { width: 74px; height: 86px; object-fit: contain; object-position: bottom center; display: block; filter: drop-shadow(0 6px 12px rgba(0,0,0,.35)); }
     .mv-cutout-copy { padding-bottom: 10px; }
-    .mv-cutout-copy blockquote { font-family: "Cormorant Garamond", serif; font-size: 19px; font-style: italic; color: var(--cream); line-height: 1.22; margin-bottom: 4px; }
-    .mv-cutout-copy small { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--gold); }
+    .mv-cutout-copy blockquote { font-family: 'Gambetta', serif; font-size: 19px; font-style: italic; color: var(--cream); line-height: 1.22; margin-bottom: 4px; }
+    .mv-cutout-copy small { font-family: 'Fragment Mono', monospace; font-size: 10px; color: var(--gold); }
 
     .mv-countdown { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
-    .mv-cd-badge { font-family: "Cormorant Garamond", serif; font-size: 38px; font-weight: 600; color: var(--gold); line-height: 1; border: 1px solid rgba(200,176,128,.45); background: rgba(255,255,255,.04); padding: 10px 18px; border-radius: 8px; }
+    .mv-cd-badge { font-family: 'Gambetta', serif; font-size: 38px; font-weight: 600; color: var(--gold); line-height: 1; border: 1px solid rgba(226, 190, 124,.45); background: rgba(255,255,255,.04); padding: 10px 18px; border-radius: 8px; }
     .mv-cd-meta { flex: 1; min-width: 190px; }
     .mv-cd-meta strong { display: block; font-size: 14px; color: var(--cream); margin-bottom: 3px; }
     .mv-cd-meta span { font-size: 12px; color: #c9c0b2; }
 
     .mail-body { padding: 28px 32px; color: #26211c; font-size: 15px; line-height: 1.7; }
-    .mail-hook { font-family: "Cormorant Garamond", Georgia, serif; font-size: 27px; font-weight: 600; line-height: 1.18; color: var(--navy); margin-bottom: 18px; }
+    .mail-hook { font-family: 'Gambetta', Georgia, serif; font-size: 27px; font-weight: 600; line-height: 1.18; color: var(--navy); margin-bottom: 18px; }
     .mail-body p { margin-bottom: 15px; }
     .mail-body ul, .mail-body ol { margin: 0 0 18px 20px; }
     .mail-body li { margin-bottom: 8px; }
     .mail-cta { display: inline-block; margin: 6px 0 18px; padding: 13px 22px; border-radius: 5px; background: var(--navy); color: var(--cream); font-size: 13.5px; font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--gold); }
     .mail-box { background: var(--cream); border: 1px solid var(--line); border-left: 3px solid var(--gold-stroke); border-radius: 7px; padding: 14px 16px; margin: 14px 0 18px; font-size: 13.5px; }
-    .ph { display: inline-block; padding: 1px 6px; border: 1px dashed var(--gold-stroke); background: #f8f3e8; color: var(--gold-text); font-family: "IBM Plex Mono", monospace; font-size: 11px; border-radius: 3px; }
-    .mail-visual .ph { background: rgba(200,176,128,.16); color: var(--gold); border-color: rgba(200,176,128,.55); }
+    .ph { display: inline-block; padding: 1px 6px; border: 1px dashed var(--gold-stroke); background: #f8f3e8; color: var(--gold-text); font-family: 'Fragment Mono', monospace; font-size: 11px; border-radius: 3px; }
+    .mail-visual .ph { background: rgba(226, 190, 124,.16); color: var(--gold); border-color: rgba(226, 190, 124,.55); }
     .mail-sign { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14px; color: var(--navy); font-weight: 600; }
     .mail-foot { background: var(--cream); padding: 16px 28px; font-size: 11px; color: var(--ink-soft); border-top: 1px solid var(--line); line-height: 1.55; }
     .mail-foot a { color: var(--navy); text-decoration: underline; }
@@ -137,7 +137,7 @@
 </head>
 <body>
   <header class="topbar">
-    <a href="../index.html" class="wordmark"><b>INFINIA</b> <span>LONGEVITY</span> &middot; EMAIL ARCHITECTURE (3 TRACKS · HOOK-FIRST)</a>
+    <a href="../index.html" class="hz-logo"><img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:22px;" /><span style="font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;color:var(--gold-light);border-left:1px solid rgba(226,190,124,.28);padding-left:10px;">EMAIL FLOWS · 3 TRACKS</span></a>
     <div class="controls">
       <button type="button" class="ctrl-btn active" id="btn-desktop">DESKTOP (640px)</button>
       <button type="button" class="ctrl-btn" id="btn-mobile">MOBILE (390px)</button>

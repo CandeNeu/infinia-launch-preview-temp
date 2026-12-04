@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-lp-variant="lp_c_b2b_vsl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recorrido Clínico de Plataforma · Infinia para Profesionales y Clínicas</title>
+  <link rel="stylesheet" href="../shared/horizonte.css" />
+  <link rel="stylesheet" href="../shared/motion.css" />
+  <link rel="stylesheet" href="../shared/ui.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body { background: var(--cream); color: var(--ink); font-family: var(--font-sans); line-height: 1.6; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    h1, h2, h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.02em; }
+    h1 em, h2 em, h3 em { font-style: italic; }
+    .kicker { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); display: inline-block; margin-bottom: 10px; }
+    .kicker--dark { color: var(--gold-light); }
+    .topbar { background: var(--espresso-deep); color: var(--muted); border-bottom: 1px solid var(--line-dark); font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .08em; }
+    .topbar__in { display: flex; justify-content: space-between; align-items: center; min-height: 38px; padding: 6px 0; gap: 12px; flex-wrap: wrap; }
+    .header { position: sticky; top: 0; z-index: 40; background: rgba(244,239,231,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .header--dark { background: rgba(28,22,18,.94); border-bottom-color: var(--line-dark); }
+    .header__in { display: flex; justify-content: space-between; align-items: center; height: 68px; gap: 14px; }
+    .h-actions { display: flex; align-items: center; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 999px; font-family: var(--font-sans); font-size: 13.5px; font-weight: 600; cursor: pointer; border: 1px solid transparent; transition: .2s; }
+    .btn--dark { background: var(--espresso); color: var(--cream); }
+    .btn--dark:hover { background: var(--cafe); }
+    .btn--sm { padding: 9px 16px; font-size: 12.5px; }
+    .sec { padding: 76px 0; }
+    .sec--paper { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .sec--dark { background: var(--espresso); color: var(--cream); }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+    .card--dark { background: rgba(42,32,26,.9); border: 1px solid rgba(226,190,124,.28); color: var(--cream); }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .b2b-form { display: grid; gap: 11px; margin-top: 14px; }
+    .b2b-form input, .b2b-form select { height: 44px; padding: 0 13px; border-radius: 7px; border: 1px solid rgba(226,190,124,.30); background: rgba(28,22,18,.78); color: var(--cream); font-family: var(--font-sans); font-size: 13.5px; width: 100%; }
+    .b2b-form label.chk { display: flex; gap: 9px; align-items: flex-start; font-size: 12px; color: var(--muted); cursor: pointer; }
+    .b2b-form label.chk input { width: auto; height: auto; margin-top: 3px; accent-color: var(--gold); }
+    .ok-card { padding: 16px; border-radius: 10px; background: rgba(198,151,82,.16); border: 1px solid rgba(226,190,124,.45); color: var(--cream); font-size: 13.5px; margin-top: 12px; }
+    .law-note { margin-top: 18px; padding: 14px 18px; border-radius: 10px; background: var(--cream); border: 1px solid rgba(198,151,82,.42); border-left: 3px solid var(--gold); font-size: 12.5px; color: var(--ink-soft); }
+    footer { background: var(--espresso-deep); color: var(--muted); padding: 36px 0 48px; border-top: 1px solid var(--line-dark); font-size: 12.5px; }
+    .foot__in { display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .foot-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .foot-links a { color: var(--gold-light); text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 900px) { .grid-2, .grid-3, .split-hero { grid-template-columns: 1fr !important; } }
+
+    body { background: var(--espresso); color: var(--cream); }
+    .vsl-wrap { max-width: 960px; margin: 0 auto; text-align: center; padding: 48px 24px 64px; }
+    .vsl-wrap h1 { font-size: clamp(2.4rem, 4.5vw, 3.8rem); line-height: 1.04; color: var(--cream); margin-bottom: 14px; }
+    .vsl-wrap h1 em { color: var(--gold-light); }
+    .vsl-box { background: #14100D; border: 1px solid rgba(226,190,124,.36); border-radius: 16px; overflow: hidden; margin: 28px 0 26px; text-align: left; box-shadow: 0 28px 70px rgba(0,0,0,.5); }
+    .vsl-stage { padding: 28px; min-height: 290px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; align-items: center; }
+    .chap-row { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-dark); background: var(--cafe-elevated); }
+    .chap { padding: 15px 18px; border: none; border-right: 1px solid var(--line-dark); background: transparent; color: var(--cream); text-align: left; cursor: pointer; font-family: var(--font-sans); transition: .2s; }
+    .chap:last-child { border-right: none; }
+    .chap.active, .chap:hover { background: rgba(198,151,82,.16); }
+    .chap span { display: block; font-family: var(--font-mono); font-size: 10px; color: var(--gold-light); margin-bottom: 3px; }
+    .chap strong { font-size: 13px; }
+    .clin-row { display: flex; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 8px; background: rgba(28,22,18,.78); border: 1px solid rgba(226,190,124,.18); font-size: 12.5px; margin-bottom: 8px; }
+    .clin-row span { font-family: var(--font-mono); font-size: 11px; color: var(--gold-light); }
+    .fit-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .fit-card { background: var(--white); color: var(--ink); border-radius: 14px; padding: 26px; border-top: 3px solid var(--gold); }
+    .fit-card ul { list-style: none; display: grid; gap: 9px; margin-top: 12px; font-size: 14px; color: var(--ink-soft); }
+    @media (max-width: 820px) { .vsl-stage, .chap-row, .fit-cols { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__in">
+      <span>WALKTHROUGH CLÍNICO B2B · PORTAL MÉDICO + MODELO PARA CLÍNICAS</span>
+      <a href="../index.html" style="color:var(--gold-light);">&larr; Hub</a>
+    </div>
+  </div>
+  <header class="header header--dark">
+    <div class="container header__in">
+      <a href="../index.html" class="hz-logo"><img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:25px;" /></a>
+      <div class="h-actions">
+        <a href="../landing-c-vsl/index.html" class="hz-pro-link">¿Sos paciente? (VSL B2C) &rarr;</a>
+        <a href="#demo-b2b" class="btn hz-marker btn--sm">Agendar demo clínica</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hz-sunrise hz-grain">
+    <div class="vsl-wrap" style="position:relative;z-index:2;">
+      <span class="kicker kicker--dark">DEMO INTERACTIVA · 90 SEGUNDOS · SOLO PROFESIONALES Y CLÍNICAS</span>
+      <h1>Cómo se ve el tablero clínico de Infinia <em>antes de que entre tu paciente.</em></h1>
+      <p style="color:#D8CCBC;max-width:60ch;margin:0 auto;font-size:15.5px;">
+        Recorré los 3 módulos del entorno profesional: síntesis pre-consulta, correlación de 14 días de CGM con +100 biomarcadores y modelo institucional Ley 17.132.
+      </p>
+
+      <div class="vsl-box">
+        <div class="vsl-stage" id="vsl-b2b-stage"></div>
+        <div class="chap-row">
+          <button class="chap active" data-ch="0"><span>CAPÍTULO 01 · 0:00</span><strong>Briefing IA Pre-Consulta</strong></button>
+          <button class="chap" data-ch="1"><span>CAPÍTULO 02 · 0:32</span><strong>Correlación CGM + 100 Labs</strong></button>
+          <button class="chap" data-ch="2"><span>CAPÍTULO 03 · 1:05</span><strong>Modelo Partner &amp; Clínicas</strong></button>
+        </div>
+      </div>
+
+      <div class="card card--dark" id="demo-b2b" style="text-align:left;max-width:760px;margin:0 auto;">
+        <span class="kicker kicker--dark">SOLICITUD DE DEMOSTRACIÓN 1:1</span>
+        <h2 style="font-size:2rem;color:var(--cream);margin-bottom:6px;">Probá el tablero clínico <em>con un caso real de ejemplo.</em></h2>
+        <p style="font-size:13.5px;color:var(--muted);">Reservá una revisión breve de 15 minutos con el equipo de Infinia y recibí acceso prioritario a la cohorte profesional.</p>
+        <form id="f-lpc-b2b" class="b2b-form" style="grid-template-columns:1fr 1fr;">
+          <input type="text" placeholder="Nombre y apellido" required />
+          <input type="email" placeholder="Email profesional" required />
+          <select required>
+            <option value="">Perfil profesional...</option>
+            <option>Médico / Especialista independiente</option>
+            <option>Director / Socio de clínica o centro médico</option>
+            <option>Nutricionista / Medicina del deporte</option>
+            <option>Bienestar corporativo</option>
+          </select>
+          <input type="text" placeholder="Ciudad / Institución" required />
+          <label class="chk" style="grid-column:1/-1;"><input type="checkbox" required /> <span>Acepto recibir la demo grabada, el caso clínico ejemplo y propuesta B2B.</span></label>
+          <button type="submit" class="btn hz-marker" style="grid-column:1/-1;">Solicitar acceso a la demo clínica</button>
+        </form>
+        <div id="ok-lpc-b2b" class="ok-card" hidden><strong>Solicitud recibida.</strong> Te enviaremos el walkthrough completo del portal médico y el link de agenda B2B.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="background:var(--cream);color:var(--ink);">
+    <div class="container">
+      <span class="kicker">EVALUACIÓN DE ENCAJE</span>
+      <h2 style="font-size:2.3rem;color:var(--espresso);margin-bottom:22px;">Para qué perfil profesional <em>está diseñada esta plataforma.</em></h2>
+      <div class="fit-cols">
+        <div class="fit-card">
+          <h3 style="font-size:1.65rem;color:var(--espresso);">Ideal si buscás...</h3>
+          <ul>
+            <li>✓ Practicar medicina preventiva y de longevidad con +100 datos integrados.</li>
+            <li>✓ Delegar envíos de kits, sensores CGM y recordatorios al paciente.</li>
+            <li>✓ Sumar una unidad de longevidad a tu clínica bajo fee institucional fijo.</li>
+            <li>✓ Re-testear a tus pacientes con protocolos comparables año a año.</li>
+          </ul>
+        </div>
+        <div class="fit-card" style="border-top-color:var(--cafe);background:var(--paper);">
+          <h3 style="font-size:1.65rem;color:var(--espresso);">No es para vos si buscás...</h3>
+          <ul>
+            <li>× Esquemas de comisiones por derivación individual (no compatibles con Ley 17.132).</li>
+            <li>× Diagnósticos automáticos por IA sin intervención ni criterio médico.</li>
+            <li>× Protocolos «anti-age» genéricos o venta de suplementos milagrosos.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot__in">
+      <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:22px;" />
+      <div class="foot-links">
+        <a href="../landing-c-vsl/index.html">VSL Pacientes (B2C)</a>
+        <a href="../main-site/partners.html">Sitio Partners</a>
+        <a href="../legal/aviso-medico.html">Aviso Médico</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../shared/motion.js"></script>
+  <script>
+    const CHS = [
+      {
+        title: "Briefing IA Pre-Consulta",
+        desc: "Antes de abrir la videollamada o recibir al paciente, el portal resume los 5 sistemas, prioriza hallazgos fuera de rango óptimo y sugiere preguntas clínicas. Ahorro promedio: 32 minutos por caso.",
+        rows: [["Alerta #1 · Cardiometabólico","ApoB 108 · HOMA 2.9"],["Alerta #2 · Glucemia CGM","3 picos >155 mg/dL"],["Estado Índice Infinia","Descriptivo · Editable"]]
+      },
+      {
+        title: "Correlación CGM + 100 Biomarcadores",
+        desc: "Cruzá la curva real de glucosa de 14 días con sueño profundo, HRV, cortisol 8h/16h e InBody para diseñar cambios de hábito precisos y medibles.",
+        rows: [["Tiempo en rango (70–120)","88% · SD 21 mg/dL"],["Cortisol vespertino","Elevado · Sueño 5h50"],["Masa magra / Visceral","InBody integrado"]]
+      },
+      {
+        title: "Modelo Partner & Clínicas (Ley 17.132)",
+        desc: "Honorario médico fijo por devolución o acuerdo institucional con fee fijo de plataforma a personas jurídicas. Cero comisiones por derivación; la relación clínica es 100% tuya.",
+        rows: [["Profesional asociado","Honorario fijo / consulta"],["Clínicas (B2B2C)","Fee institucional fijo"],["Operación de kit y labs","100% gestionada por Infinia"]]
+      }
+    ];
+    const stage = document.getElementById("vsl-b2b-stage");
+    function showCh(i) {
+      const c = CHS[i];
+      stage.innerHTML = `
+        <div>
+          <span class="kicker kicker--dark">MÓDULO 0${i+1} · PORTAL PROFESIONAL</span>
+          <h3 style="font-size:2rem;color:var(--cream);margin-bottom:10px;line-height:1.1;">${c.title}</h3>
+          <p style="font-size:14.5px;color:#D4C8B8;">${c.desc}</p>
+        </div>
+        <div>
+          ${c.rows.map(([k,v]) => `<div class="clin-row"><strong>${k}</strong><span>${v}</span></div>`).join("")}
+        </div>
+      `;
+    }
+    showCh(0);
+    document.querySelectorAll(".chap").forEach((b) => {
+      b.addEventListener("click", () => {
+        document.querySelectorAll(".chap").forEach((x) => x.classList.remove("active"));
+        b.classList.add("active");
+        showCh(Number(b.dataset.ch));
+      });
+    });
+    document.getElementById("f-lpc-b2b").addEventListener("submit", (e) => {
+      e.preventDefault(); e.target.hidden = true; document.getElementById("ok-lpc-b2b").hidden = false;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Infinia Longevity Mark — Oro Solar (#C69752)"><defs>
+    <mask id="center-halo-oro-solar" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="white"/>
+      <circle cx="256" cy="256" r="32" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#center-halo-oro-solar)">
+    <g fill="none" stroke="#C69752" stroke-width="28" stroke-linecap="butt">
+      <line x1="190" y1="168" x2="322" y2="168"/>
+      <line x1="190" y1="344" x2="322" y2="344"/>
+    </g>
+    <path d="M 256,104 Q 120,180 256,256 Q 392,332 256,408" fill="none" stroke="#C69752" stroke-width="35.2" stroke-linecap="round"/>
+    <path d="M 256,104 Q 392,180 256,256 Q 120,332 256,408" fill="none" stroke="#C69752" stroke-width="35.2" stroke-linecap="round"/>
+  </g>
+  <circle cx="256" cy="104" r="29" fill="#C69752"/>
+  <circle cx="256" cy="408" r="29" fill="#C69752"/>
+  <circle cx="256" cy="256" r="25" fill="#C69752"/>
+</svg>

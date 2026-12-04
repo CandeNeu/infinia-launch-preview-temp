@@ -6,42 +6,42 @@
   <title>Por qué tus análisis dicen «normal» y tu biología cuenta otra historia · Cuadernos de Longevidad</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/horizonte.css" />
   <link rel="stylesheet" href="../shared/motion.css" />
   <link rel="stylesheet" href="../shared/ui.css" />
   <style>
     :root {
-      --navy: #081d30;
-      --green: #24352f;
-      --cream: #f5f0ea;
-      --paper: #eee9df;
-      --white: #fbf9f5;
-      --ink: #16110d;
+      --navy: #1C1612;
+      --green: #3D2E24;
+      --cream: #F4EFE7;
+      --paper: #ECE4D8;
+      --white: #FAF7F2;
+      --ink: #1C1612;
       --ink-soft: #4c453e;
-      --gold: #c8b080;
-      --gold-stroke: #a88850;
-      --gold-text: #6e5228;
-      --sage: #7e9a84;
+      --gold: #E2BE7C;
+      --gold-stroke: #C69752;
+      --gold-text: #845F2A;
+      --sage: #C69752;
       --line: rgba(22, 17, 13, 0.12);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { background: var(--cream); color: var(--ink); font-family: "Montserrat", -apple-system, sans-serif; line-height: 1.76; -webkit-font-smoothing: antialiased; }
+    body { background: var(--cream); color: var(--ink); font-family: 'Switzer', -apple-system, sans-serif; line-height: 1.76; -webkit-font-smoothing: antialiased; }
     img { max-width: 100%; display: block; }
     a { color: inherit; text-decoration: none; }
 
     .masthead { background: rgba(245,240,234,.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 30; }
     .masthead__in { max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-    .pub-name { font-family: "Cormorant Garamond", serif; font-size: 20px; font-weight: 600; color: var(--navy); letter-spacing: .02em; }
-    .pub-name span { font-family: "Montserrat", sans-serif; font-size: 11px; letter-spacing: .22em; color: var(--gold-text); margin-left: 10px; font-weight: 600; }
+    .pub-name { font-family: 'Gambetta', serif; font-size: 20px; font-weight: 600; color: var(--navy); letter-spacing: .02em; }
+    .pub-name span { font-family: 'Switzer', sans-serif; font-size: 11px; letter-spacing: .22em; color: var(--gold-text); margin-left: 10px; font-weight: 600; }
     .mast-right { display: flex; align-items: center; gap: 16px; }
-    .read-pct { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--ink-soft); }
+    .read-pct { font-family: 'Fragment Mono', monospace; font-size: 11px; color: var(--ink-soft); }
     .share-btn { padding: 7px 13px; border-radius: 99px; border: 1px solid var(--line); background: var(--white); color: var(--navy); font-size: 12px; font-weight: 600; cursor: pointer; transition: .2s; }
     .share-btn:hover { border-color: var(--gold-stroke); }
 
     .article-top { max-width: 920px; margin: 0 auto; padding: 54px 24px 0; text-align: center; }
     .section-tag { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 14px; }
-    h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.6rem, 5.2vw, 4.35rem); font-weight: 500; line-height: 1.03; color: var(--navy); margin-bottom: 20px; letter-spacing: -.018em; }
+    h1 { font-family: 'Gambetta', Georgia, serif; font-size: clamp(2.6rem, 5.2vw, 4.35rem); font-weight: 500; line-height: 1.03; color: var(--navy); margin-bottom: 20px; letter-spacing: -.018em; }
     h1 em { font-style: italic; color: var(--gold-text); }
     .dek { font-size: 18.5px; color: var(--ink-soft); max-width: 64ch; margin: 0 auto 26px; line-height: 1.62; }
     .byline { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 18px; padding: 14px 22px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 12.5px; color: var(--ink-soft); margin-bottom: 34px; }
@@ -54,42 +54,42 @@
 
     .ed-layout { max-width: 1120px; margin: 36px auto 0; padding: 0 24px 80px; display: grid; grid-template-columns: 210px minmax(0, 780px); gap: 48px; align-items: start; }
     .toc-rail { position: sticky; top: 88px; display: grid; gap: 10px; padding-right: 12px; border-right: 1px solid var(--line); }
-    .toc-rail small { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: .14em; color: var(--gold-text); margin-bottom: 4px; }
+    .toc-rail small { font-family: 'Fragment Mono', monospace; font-size: 10px; letter-spacing: .14em; color: var(--gold-text); margin-bottom: 4px; }
     .toc-link { font-size: 12.5px; color: var(--ink-soft); padding: 4px 0 4px 12px; border-left: 2px solid transparent; transition: .2s; line-height: 1.35; }
     .toc-link:hover, .toc-link.active { color: var(--navy); font-weight: 600; border-left-color: var(--gold-stroke); }
 
     .prose p { margin-bottom: 22px; font-size: 16.5px; color: #26211c; }
-    .prose p.dropcap::first-letter { float: left; font-family: "Cormorant Garamond", serif; font-size: 4.4rem; line-height: .82; padding: 6px 12px 0 0; color: var(--navy); font-weight: 600; }
-    .prose h2 { font-family: "Cormorant Garamond", serif; font-size: 2.3rem; font-weight: 600; color: var(--navy); line-height: 1.1; margin: 52px 0 18px; }
-    .cite-sup { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--gold-text); vertical-align: super; margin-left: 2px; }
+    .prose p.dropcap::first-letter { float: left; font-family: 'Gambetta', serif; font-size: 4.4rem; line-height: .82; padding: 6px 12px 0 0; color: var(--navy); font-weight: 600; }
+    .prose h2 { font-family: 'Gambetta', serif; font-size: 2.3rem; font-weight: 600; color: var(--navy); line-height: 1.1; margin: 52px 0 18px; }
+    .cite-sup { font-family: 'Fragment Mono', monospace; font-size: 10px; color: var(--gold-text); vertical-align: super; margin-left: 2px; }
 
     .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 32px 0; }
     .stat-box { background: var(--white); border: 1px solid var(--line); border-top: 2px solid var(--gold-stroke); border-radius: 10px; padding: 18px; }
-    .stat-box strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 2.3rem; color: var(--navy); line-height: 1; margin-bottom: 6px; }
+    .stat-box strong { display: block; font-family: 'Gambetta', serif; font-size: 2.3rem; color: var(--navy); line-height: 1; margin-bottom: 6px; }
     .stat-box span { font-size: 12.5px; color: var(--ink-soft); line-height: 1.4; display: block; }
 
-    .sim-card { background: var(--navy); color: var(--cream); border-radius: 14px; padding: 28px; margin: 36px 0; border: 1px solid rgba(200,176,128,.36); box-shadow: 0 22px 54px rgba(8,29,48,.22); }
+    .sim-card { background: var(--navy); color: var(--cream); border-radius: 14px; padding: 28px; margin: 36px 0; border: 1px solid rgba(226, 190, 124,.36); box-shadow: 0 22px 54px rgba(28, 22, 18,.22); }
     .sim-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-    .sim-head small { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; letter-spacing: .12em; color: var(--gold); }
+    .sim-head small { font-family: 'Fragment Mono', monospace; font-size: 10.5px; letter-spacing: .12em; color: var(--gold); }
     .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
-    .sim-tab { padding: 7px 14px; border-radius: 99px; border: 1px solid rgba(200,176,128,.35); background: rgba(255,255,255,.04); color: #dcd4c8; font-family: inherit; font-size: 12px; cursor: pointer; transition: .2s; }
-    .sim-tab.active { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 700; box-shadow: 0 0 14px rgba(200,176,128,.45); }
-    .sim-card h3 { font-family: "Cormorant Garamond", serif; font-size: 1.85rem; font-weight: 500; margin-bottom: 16px; }
+    .sim-tab { padding: 7px 14px; border-radius: 99px; border: 1px solid rgba(226, 190, 124,.35); background: rgba(255,255,255,.04); color: #dcd4c8; font-family: inherit; font-size: 12px; cursor: pointer; transition: .2s; }
+    .sim-tab.active { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 700; box-shadow: 0 0 14px rgba(226, 190, 124,.45); }
+    .sim-card h3 { font-family: 'Gambetta', serif; font-size: 1.85rem; font-weight: 500; margin-bottom: 16px; }
     .spectrum-wrap { position: relative; padding: 28px 0 16px; }
-    .spectrum-bar { position: relative; height: 42px; border-radius: 8px; background: rgba(255,255,255,.07); border: 1px solid rgba(200,176,128,.25); overflow: hidden; }
+    .spectrum-bar { position: relative; height: 42px; border-radius: 8px; background: rgba(255,255,255,.07); border: 1px solid rgba(226, 190, 124,.25); overflow: hidden; }
     .sp-lab { position: absolute; left: 8%; width: 82%; top: 0; bottom: 0; background: rgba(185,173,156,.2); border-left: 1px dashed var(--gold); border-right: 1px dashed var(--gold); }
-    .sp-opt { position: absolute; left: 16%; width: 34%; top: 4px; bottom: 4px; background: rgba(126,154,132,.52); border: 1px solid #96c7a0; border-radius: 5px; box-shadow: 0 0 16px rgba(126,154,132,.45); }
-    .sp-pin { position: absolute; top: 18px; width: 4px; height: 58px; background: #e6d2a4; box-shadow: 0 0 14px rgba(200,176,128,.95); transition: left .25s cubic-bezier(.22,1,.36,1); border-radius: 99px; }
-    .sp-pin-label { position: absolute; top: -24px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 600; color: var(--navy); background: #e6d2a4; padding: 2px 8px; border-radius: 4px; }
+    .sp-opt { position: absolute; left: 16%; width: 34%; top: 4px; bottom: 4px; background: rgba(198, 151, 82,.52); border: 1px solid #E2BE7C; border-radius: 5px; box-shadow: 0 0 16px rgba(198, 151, 82,.45); }
+    .sp-pin { position: absolute; top: 18px; width: 4px; height: 58px; background: #E2BE7C; box-shadow: 0 0 14px rgba(226, 190, 124,.95); transition: left .25s cubic-bezier(.22,1,.36,1); border-radius: 99px; }
+    .sp-pin-label { position: absolute; top: -24px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-family: 'Fragment Mono', monospace; font-size: 11px; font-weight: 600; color: var(--navy); background: #E2BE7C; padding: 2px 8px; border-radius: 4px; }
     .sim-slider { width: 100%; margin: 14px 0 12px; accent-color: var(--gold); cursor: pointer; }
     .sim-readout { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
-    .sim-box { background: rgba(255,255,255,.04); border: 1px solid rgba(200,176,128,.2); border-radius: 8px; padding: 12px 14px; font-size: 12.5px; color: #dcd4c8; }
-    .sim-box strong { display: block; font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: var(--gold); margin-bottom: 4px; }
+    .sim-box { background: rgba(255,255,255,.04); border: 1px solid rgba(226, 190, 124,.2); border-radius: 8px; padding: 12px 14px; font-size: 12.5px; color: #dcd4c8; }
+    .sim-box strong { display: block; font-family: 'Fragment Mono', monospace; font-size: 10.5px; color: var(--gold); margin-bottom: 4px; }
 
-    .cgm-card { background: #0c2339; color: var(--cream); border-radius: 14px; padding: 26px; margin: 34px 0; border: 1px solid rgba(200,176,128,.34); }
+    .cgm-card { background: #2A201A; color: var(--cream); border-radius: 14px; padding: 26px; margin: 34px 0; border: 1px solid rgba(226, 190, 124,.34); }
     .cgm-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-    .cgm-top h3 { font-family: "Cormorant Garamond", serif; font-size: 1.8rem; font-weight: 500; }
-    .cgm-toggle { display: inline-flex; background: rgba(255,255,255,.06); padding: 4px; border-radius: 99px; border: 1px solid rgba(200,176,128,.28); }
+    .cgm-top h3 { font-family: 'Gambetta', serif; font-size: 1.8rem; font-weight: 500; }
+    .cgm-toggle { display: inline-flex; background: rgba(255,255,255,.06); padding: 4px; border-radius: 99px; border: 1px solid rgba(226, 190, 124,.28); }
     .cgm-btn { padding: 7px 14px; border-radius: 99px; border: none; background: transparent; color: #d8d0c4; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
     .cgm-btn.active { background: var(--gold); color: var(--navy); }
     .cgm-caption { font-size: 13.5px; color: #dcd4c8; margin-bottom: 0 !important; }
@@ -97,7 +97,7 @@
     .ed-split { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; margin: 34px 0; background: var(--white); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
     .ed-split img { width: 100%; height: 100%; min-height: 290px; object-fit: cover; object-position: center 20%; }
     .ed-split__copy { padding: 24px 26px 24px 4px; }
-    .ed-split__copy h3 { font-family: "Cormorant Garamond", serif; font-size: 1.75rem; color: var(--navy); line-height: 1.15; margin-bottom: 10px; }
+    .ed-split__copy h3 { font-family: 'Gambetta', serif; font-size: 1.75rem; color: var(--navy); line-height: 1.15; margin-bottom: 10px; }
     .ed-split__copy p { font-size: 14.5px; margin-bottom: 0; color: var(--ink-soft); }
 
     .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 32px 0; }
@@ -107,24 +107,24 @@
     .duo strong { display: block; color: var(--navy); font-size: 14px; margin-bottom: 2px; }
 
     .refs-box { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin: 36px 0; font-size: 12px; color: var(--ink-soft); }
-    .refs-box h4 { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; letter-spacing: .12em; color: var(--navy); margin-bottom: 10px; text-transform: uppercase; }
+    .refs-box h4 { font-family: 'Fragment Mono', monospace; font-size: 10.5px; letter-spacing: .12em; color: var(--navy); margin-bottom: 10px; text-transform: uppercase; }
     .refs-box ol { margin-left: 18px; display: grid; gap: 5px; }
 
-    .ed-invite { background: var(--green); color: var(--cream); border-radius: 14px; padding: 34px 30px; margin-top: 42px; border: 1px solid rgba(200,176,128,.35); }
-    .ed-invite small { display: block; font-family: "IBM Plex Mono", monospace; font-size: 10.5px; letter-spacing: .14em; color: var(--gold); margin-bottom: 8px; }
-    .ed-invite h2 { font-family: "Cormorant Garamond", serif; font-size: 2.3rem; color: var(--cream); margin: 0 0 10px; line-height: 1.08; }
+    .ed-invite { background: var(--green); color: var(--cream); border-radius: 14px; padding: 34px 30px; margin-top: 42px; border: 1px solid rgba(226, 190, 124,.35); }
+    .ed-invite small { display: block; font-family: 'Fragment Mono', monospace; font-size: 10.5px; letter-spacing: .14em; color: var(--gold); margin-bottom: 8px; }
+    .ed-invite h2 { font-family: 'Gambetta', serif; font-size: 2.3rem; color: var(--cream); margin: 0 0 10px; line-height: 1.08; }
     .ed-invite h2 em { font-style: italic; color: var(--gold); }
     .ed-invite > p { font-size: 14.5px; color: #dcd4c8; margin-bottom: 18px; }
     .ed-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .ed-form input { height: 46px; padding: 0 14px; border-radius: 5px; border: 1px solid rgba(200,176,128,.35); background: rgba(8,29,48,.48); color: var(--cream); font-family: inherit; font-size: 14px; }
+    .ed-form input { height: 46px; padding: 0 14px; border-radius: 5px; border: 1px solid rgba(226, 190, 124,.35); background: rgba(28, 22, 18,.48); color: var(--cream); font-family: inherit; font-size: 14px; }
     .ed-form .full { grid-column: 1 / -1; }
     .consent { grid-column: 1 / -1; display: flex; gap: 10px; align-items: start; font-size: 12px; color: #d0c8bc; cursor: pointer; }
     .consent input { margin-top: 3px; accent-color: var(--gold); }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 24px; border-radius: 6px; font-size: 14px; font-weight: 700; cursor: pointer; border: none; background: linear-gradient(135deg, #ead6a8 0%, #c8b080 55%, #b39258 100%); color: #081d30; box-shadow: 0 8px 26px rgba(200,176,128,.38), inset 0 1px 0 rgba(255,255,255,.55); transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; }
-    .btn:hover { filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 12px 30px rgba(200,176,128,.48), inset 0 1px 0 rgba(255,255,255,.65); }
-    .form-err { grid-column: 1 / -1; font-size: 12.5px; color: var(--gold); background: rgba(200,176,128,.12); padding: 9px 12px; border-radius: 4px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 24px; border-radius: 6px; font-size: 14px; font-weight: 700; cursor: pointer; border: none; background: linear-gradient(135deg, #E2BE7C 0%, #E2BE7C 55%, #AE7F3D 100%); color: #1C1612; box-shadow: 0 8px 26px rgba(226, 190, 124,.38), inset 0 1px 0 rgba(255,255,255,.55); transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; }
+    .btn:hover { filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 12px 30px rgba(226, 190, 124,.48), inset 0 1px 0 rgba(255,255,255,.65); }
+    .form-err { grid-column: 1 / -1; font-size: 12.5px; color: var(--gold); background: rgba(226, 190, 124,.12); padding: 9px 12px; border-radius: 4px; }
 
-    footer { background: #051320; color: #b9ad9c; border-top: 1px solid rgba(200,176,128,.24); padding: 40px 24px 88px; font-size: 12.5px; }
+    footer { background: #130F0C; color: #b9ad9c; border-top: 1px solid rgba(226, 190, 124,.24); padding: 40px 24px 88px; font-size: 12.5px; }
     .foot__in { max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; gap: 28px; flex-wrap: wrap; }
     .foot-links { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 8px; }
     .foot-links a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
@@ -144,8 +144,8 @@
 <body>
   <header class="masthead">
     <div class="masthead__in">
-      <a href="../index.html" class="pub-name">Cuadernos de Longevidad <span>POR INFINIA</span></a>
-      <div class="mast-right">
+      <a href="../index.html" class="hz-logo"><img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-light.svg" alt="Infinia Longevity" style="height:24px;" /><span style="font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;color:var(--gold-text);border-left:1px solid var(--line);padding-left:10px;">CUADERNOS</span></a>
+      <div class="mast-right"><a href="../landing-b-editorial-b2b/index.html" class="hz-pro-link hz-pro-link--light">¿Sos profesional? &rarr;</a>
         <span class="read-pct" id="read-pct">LECTURA · 0%</span>
         <button type="button" class="share-btn" id="share-article" data-track-cta="article_share">Compartir nota</button>
       </div>
@@ -222,7 +222,7 @@
           <div class="stat-box spot-card"><strong data-count-to="122007">122.007</strong><span>personas analizadas en JAMA mostraron que la baja capacidad aeróbica se asocia a más riesgo que fumar.</span></div>
         </div>
 
-        <p style="font-family:'Cormorant Garamond',serif;font-size:2rem;line-height:1.22;margin:30px 0;">
+        <p style="font-family:'Gambetta',serif;font-size:2rem;line-height:1.22;margin:30px 0;">
           <span class="scrub-text">No estar enfermo hoy no significa que tu biología esté avanzando en la dirección que querés para los próximos veinte años.</span>
         </p>
 
@@ -233,7 +233,7 @@
         <div class="sim-card living-bg spot-card reveal" data-constellation data-no-tilt id="range-simulator">
           <div class="sim-head">
             <small>HERRAMIENTA INTERACTIVA · EXPLORÁ EL RANGO</small>
-            <small style="color:#8ec99a;">ILUSTRACIÓN EDUCATIVA · NO DIAGNOSTICA</small>
+            <small style="color:#E2BE7C;">ILUSTRACIÓN EDUCATIVA · NO DIAGNOSTICA</small>
           </div>
           <div class="sim-tabs">
             <button type="button" class="sim-tab active" data-bio="glucosa">Glucosa en ayunas</button>
@@ -366,11 +366,6 @@
             Antes del encuentro te enviamos 3 notas cortas por correo sobre cómo leer tus biomarcadores y evitar protocolos genéricos, más el enlace directo para conectarte el 17/12. Anfitrión y panel confirmados próximamente.
           </p>
 
-          <div class="seg-switch" role="group" aria-label="Tipo de registro">
-            <button type="button" class="seg-btn active" data-seg="b2c_consumer">Para mi salud</button>
-            <button type="button" class="seg-btn" data-seg="b2b_partner">Profesional / Partner</button>
-          </div>
-
           <form class="ed-form" novalidate>
             <div class="b2b-role-wrap full" hidden>
               <select name="partnerRole" aria-label="Especialidad o rol">
@@ -390,7 +385,7 @@
 
           <div class="step2-card" hidden>
             <span class="step2-badge">LISTA DE ESPERA CONFIRMADA</span>
-            <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.95rem;color:#f5f0ea;">Listo, ya estás anotado/a.</h3>
+            <h3 style="font-family:'Gambetta',serif;font-size:1.95rem;color:#F4EFE7;">Listo, ya estás anotado/a.</h3>
             <p class="step2-msg" style="font-size:13.5px;color:#dfd7cb;"></p>
             <div class="step2-wa-row">
               <input type="tel" name="step2Whatsapp" placeholder="WhatsApp opcional (aviso 30 min antes)" />
@@ -402,7 +397,7 @@
               <button type="button" class="step2-btn" data-reset-btn>Nuevo registro</button>
             </div>
           </div>
-          <p class="review-only" style="margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#c8b080;">[REVIEW MODE: anfitrión/a y elenco del 17/12 pendientes de confirmación.]</p>
+          <p class="review-only" style="margin-top:12px;font-family:'Fragment Mono',monospace;font-size:11px;color:#E2BE7C;">[REVIEW MODE: anfitrión/a y elenco del 17/12 pendientes de confirmación.]</p>
         </div>
       </section>
     </main>
@@ -427,7 +422,7 @@
   <footer>
     <div class="foot__in">
       <div>
-        <strong style="letter-spacing:.24em;color:#f5f0ea;">INFINIA <span style="font-weight:300;opacity:.65;">LONGEVITY</span></strong>
+        <strong style="letter-spacing:.24em;color:#F4EFE7;">INFINIA <span style="font-weight:300;opacity:.65;">LONGEVITY</span></strong>
         <p style="margin-top:6px;">Medicina de precisión para la longevidad. Con datos, no con promesas.</p>
       </div>
       <div>

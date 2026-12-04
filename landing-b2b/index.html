@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-lp-variant="lp_a_b2b_squeeze">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infinia para Profesionales y Clínicas · Piloto &amp; Encuentro 17/12</title>
+  <link rel="stylesheet" href="../shared/horizonte.css" />
+  <link rel="stylesheet" href="../shared/motion.css" />
+  <link rel="stylesheet" href="../shared/ui.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body { background: var(--cream); color: var(--ink); font-family: var(--font-sans); line-height: 1.6; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    h1, h2, h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.02em; }
+    h1 em, h2 em, h3 em { font-style: italic; }
+    .kicker { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); display: inline-block; margin-bottom: 10px; }
+    .kicker--dark { color: var(--gold-light); }
+    .topbar { background: var(--espresso-deep); color: var(--muted); border-bottom: 1px solid var(--line-dark); font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .08em; }
+    .topbar__in { display: flex; justify-content: space-between; align-items: center; min-height: 38px; padding: 6px 0; gap: 12px; flex-wrap: wrap; }
+    .header { position: sticky; top: 0; z-index: 40; background: rgba(244,239,231,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .header--dark { background: rgba(28,22,18,.94); border-bottom-color: var(--line-dark); }
+    .header__in { display: flex; justify-content: space-between; align-items: center; height: 68px; gap: 14px; }
+    .h-actions { display: flex; align-items: center; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 999px; font-family: var(--font-sans); font-size: 13.5px; font-weight: 600; cursor: pointer; border: 1px solid transparent; transition: .2s; }
+    .btn--dark { background: var(--espresso); color: var(--cream); }
+    .btn--dark:hover { background: var(--cafe); }
+    .btn--sm { padding: 9px 16px; font-size: 12.5px; }
+    .sec { padding: 76px 0; }
+    .sec--paper { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .sec--dark { background: var(--espresso); color: var(--cream); }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+    .card--dark { background: rgba(42,32,26,.9); border: 1px solid rgba(226,190,124,.28); color: var(--cream); }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .b2b-form { display: grid; gap: 11px; margin-top: 14px; }
+    .b2b-form input, .b2b-form select { height: 44px; padding: 0 13px; border-radius: 7px; border: 1px solid rgba(226,190,124,.30); background: rgba(28,22,18,.78); color: var(--cream); font-family: var(--font-sans); font-size: 13.5px; width: 100%; }
+    .b2b-form label.chk { display: flex; gap: 9px; align-items: flex-start; font-size: 12px; color: var(--muted); cursor: pointer; }
+    .b2b-form label.chk input { width: auto; height: auto; margin-top: 3px; accent-color: var(--gold); }
+    .ok-card { padding: 16px; border-radius: 10px; background: rgba(198,151,82,.16); border: 1px solid rgba(226,190,124,.45); color: var(--cream); font-size: 13.5px; margin-top: 12px; }
+    .law-note { margin-top: 18px; padding: 14px 18px; border-radius: 10px; background: var(--cream); border: 1px solid rgba(198,151,82,.42); border-left: 3px solid var(--gold); font-size: 12.5px; color: var(--ink-soft); }
+    footer { background: var(--espresso-deep); color: var(--muted); padding: 36px 0 48px; border-top: 1px solid var(--line-dark); font-size: 12.5px; }
+    .foot__in { display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .foot-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .foot-links a { color: var(--gold-light); text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 900px) { .grid-2, .grid-3, .split-hero { grid-template-columns: 1fr !important; } }
+
+    .split-hero { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 40px; align-items: start; padding: 54px 0 68px; }
+    .split-hero h1 { font-size: clamp(2.5rem, 4.4vw, 3.8rem); line-height: 1.03; color: var(--espresso); margin-bottom: 16px; }
+    .split-hero h1 em { color: var(--gold-text); }
+    .metric-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0 26px; }
+    .m-box { background: var(--white); border: 1px solid var(--line); border-top: 2px solid var(--gold); border-radius: 10px; padding: 14px; }
+    .m-box strong { display: block; font-family: var(--font-display); font-size: 1.9rem; color: var(--espresso); line-height: 1; margin-bottom: 4px; }
+    .m-box span { font-family: var(--font-mono); font-size: 10px; color: var(--bronce); }
+    .clinical-bullets { list-style: none; display: grid; gap: 10px; font-size: 14.5px; color: var(--ink-soft); }
+    .clinical-bullets li { padding-left: 20px; position: relative; }
+    .clinical-bullets li::before { content: "→"; position: absolute; left: 0; color: var(--gold-text); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__in">
+      <span>INFINIA B2B · PILOTO PROFESIONAL Y CLÍNICAS · COHORTE DICIEMBRE 2026</span>
+      <a href="../index.html" style="color:var(--gold-light);">&larr; Hub</a>
+    </div>
+  </div>
+  <header class="header">
+    <div class="container header__in">
+      <a href="../index.html" class="hz-logo"><img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-light.svg" alt="Infinia Longevity" style="height:25px;" /></a>
+      <div class="h-actions">
+        <a href="../landing/index.html" class="hz-pro-link hz-pro-link--light">¿Buscás para tu salud? (B2C) &rarr;</a>
+        <a href="#solicitud" class="btn btn--dark btn--sm">Solicitar dosier B2B</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="container split-hero">
+    <div>
+      <span class="kicker">INFRAESTRUCTURA DE LONGEVIDAD PARA MÉDICOS Y CENTROS</span>
+      <h1>Sumá medicina de longevidad a tu práctica. <em>Sin construir la operación.</em></h1>
+      <p style="font-size:16px;color:var(--ink-soft);max-width:52ch;">
+        Infinia coordina los +100 biomarcadores, 14 días de CGM, composición InBody y el briefing clínico asistido por IA. Vos recibís el tablero listo para conducir devoluciones de alto valor y re-testeos longitudinales.
+      </p>
+      <div class="metric-strip">
+        <div class="m-box"><strong>+100</strong><span>BIOMARCADORES INTEGRADOS</span></div>
+        <div class="m-box"><strong>14 d</strong><span>GLUCOSA CONTINUA + WEARABLE</span></div>
+        <div class="m-box"><strong>0 hs</strong><span>CARGA DE RECEPCIÓN</span></div>
+      </div>
+      <ul class="clinical-bullets">
+        <li><strong>Briefing pre-consulta:</strong> correlaciones entre metabolismo, inflamación, cortisol y sueño ordenadas antes del turno.</li>
+        <li><strong>Autonomía clínica total:</strong> el Índice Infinia es descriptivo y orienta; nunca reemplaza ni automatiza tu diagnóstico.</li>
+        <li><strong>Marco legal argentino claro:</strong> honorario profesional fijo o fee fijo de plataforma a clínicas (Ley 17.132 art. 20).</li>
+      </ul>
+      <div class="law-note">
+        <strong>Diferencia clave con la página de pacientes:</strong> este acceso entrega el dosier técnico para profesionales, un reporte clínico de ejemplo y prioridad para la cohorte B2B y el Summit del 17/12.
+      </div>
+    </div>
+
+    <aside class="card card--dark hz-sunrise hz-grain" id="solicitud">
+      <div style="position:relative;z-index:2;">
+        <span class="kicker kicker--dark">ACCESO PROFESIONAL · LISTA B2B</span>
+        <h2 style="font-size:2rem;color:var(--cream);line-height:1.08;margin-bottom:6px;">Recibí el reporte clínico <em>y la ficha B2B.</em></h2>
+        <p style="font-size:13.5px;color:var(--muted);">Te enviamos el PDF técnico de biomarcadores, el modelo operativo para profesionales/clínicas y acceso prioritario al encuentro del 17/12.</p>
+        <form id="f-lpa-b2b" class="b2b-form">
+          <input type="text" name="name" placeholder="Dr. / Dra. / Lic. Nombre y Apellido" required />
+          <input type="email" name="email" placeholder="Email profesional" required />
+          <select name="role" required>
+            <option value="">Especialidad o perfil institucional...</option>
+            <option value="medico">Médico clínico / Longevidad</option>
+            <option value="especialista">Cardiólogo / Deportólogo / Endocrinólogo</option>
+            <option value="nutricion">Lic. en Nutrición</option>
+            <option value="clinica">Director / Socio de clínica o centro médico</option>
+          </select>
+          <input type="text" name="org" placeholder="Clínica / Consultorio y ciudad" required />
+          <label class="chk"><input type="checkbox" required /> <span>Confirmo que soy profesional o represento una institución de salud y deseo recibir el dosier B2B.</span></label>
+          <button type="submit" class="btn hz-marker" style="width:100%;">Recibir dosier técnico + acceso B2B</button>
+        </form>
+        <div id="ok-lpa-b2b" class="ok-card" hidden>
+          <strong>Registro B2B confirmado.</strong> Te enviamos la ficha técnica clínica, el reporte de ejemplo y el enlace para coordinar una demo 1:1 del portal médico.
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <section class="sec sec--paper">
+    <div class="container">
+      <span class="kicker">ESTRUCTURA DE COLABORACIÓN</span>
+      <h2 style="font-size:2.4rem;color:var(--espresso);margin-bottom:24px;">Qué delegás en Infinia <em>y qué queda en tus manos.</em></h2>
+      <div class="grid-3">
+        <div class="card">
+          <span class="kicker">01 · LOGÍSTICA Y KIT</span>
+          <h3 style="font-size:1.5rem;margin-bottom:8px;">Operación llave en mano</h3>
+          <p style="font-size:14px;color:var(--ink-soft);">Envío del kit, sensor CGM, coordinación de extracción en laboratorio, InBody y onboarding del paciente por WhatsApp.</p>
+        </div>
+        <div class="card">
+          <span class="kicker">02 · SÍNTESIS CLÍNICA</span>
+          <h3 style="font-size:1.5rem;margin-bottom:8px;">Tablero listo en minutos</h3>
+          <p style="font-size:14px;color:var(--ink-soft);">Dejás de cruzar 5 PDFs manualmente. Recibís tendencias, rangos óptimos y alertas priorizadas listas para tu devolución.</p>
+        </div>
+        <div class="card">
+          <span class="kicker">03 · RETENCIÓN</span>
+          <h3 style="font-size:1.5rem;margin-bottom:8px;">Re-testeo longitudinal</h3>
+          <p style="font-size:14px;color:var(--ink-soft);">Acompañamiento de hábitos entre consultas y re-evaluación periódica comparable para demostrar resultados objetivos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot__in">
+      <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:22px;" />
+      <div class="foot-links">
+        <a href="../main-site/partners.html">Sitio Partners Completo</a>
+        <a href="../landing/index.html">Versión Pacientes (B2C)</a>
+        <a href="../legal/aviso-medico.html">Aviso Médico</a>
+        <a href="../legal/privacidad.html">Privacidad</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../shared/motion.js"></script>
+  <script>
+    document.getElementById("f-lpa-b2b").addEventListener("submit", (e) => {
+      e.preventDefault(); e.target.hidden = true; document.getElementById("ok-lpa-b2b").hidden = false;
+    });
+  </script>
+</body>
+</html>

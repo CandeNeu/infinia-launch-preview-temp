@@ -1,0 +1,212 @@
+/* ==========================================================================
+   INFINIA LONGEVITY · HORIZONTE CÁLIDO + EVOLUTION A (LOCKED DESIGN SYSTEM)
+   Palette: Espresso #1C1612 · Café Tostado #3D2E24 · Bronce #6A523B ·
+            Crema Piedra #F4EFE7 · Oro Solar #C69752 · Oro Luz #E2BE7C
+   Fonts:   Gambetta (Display + True Italic) · Switzer (Body/UI) ·
+            Fragment Mono (Meta/Lab Data) · Supreme (Wordmark)
+   ========================================================================== */
+
+@font-face { font-family: 'Gambetta'; font-weight: 400; font-style: normal; font-display: swap; src: url('./fonts/Gambetta-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Gambetta'; font-weight: 500; font-style: normal; font-display: swap; src: url('./fonts/Gambetta-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Gambetta'; font-weight: 600; font-style: normal; font-display: swap; src: url('./fonts/Gambetta-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Gambetta'; font-weight: 400; font-style: italic; font-display: swap; src: url('./fonts/Gambetta-RegularItalic.ttf') format('truetype'); }
+@font-face { font-family: 'Gambetta'; font-weight: 500; font-style: italic; font-display: swap; src: url('./fonts/Gambetta-MediumItalic.ttf') format('truetype'); }
+@font-face { font-family: 'Gambetta'; font-weight: 600; font-style: italic; font-display: swap; src: url('./fonts/Gambetta-MediumItalic.ttf') format('truetype'); }
+
+@font-face { font-family: 'Switzer'; font-weight: 300; font-style: normal; font-display: swap; src: url('./fonts/Switzer-Light.ttf') format('truetype'); }
+@font-face { font-family: 'Switzer'; font-weight: 400; font-style: normal; font-display: swap; src: url('./fonts/Switzer-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Switzer'; font-weight: 500; font-style: normal; font-display: swap; src: url('./fonts/Switzer-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Switzer'; font-weight: 600; font-style: normal; font-display: swap; src: url('./fonts/Switzer-Semibold.ttf') format('truetype'); }
+@font-face { font-family: 'Switzer'; font-weight: 700; font-style: normal; font-display: swap; src: url('./fonts/Switzer-Semibold.ttf') format('truetype'); }
+
+@font-face { font-family: 'Fragment Mono'; font-weight: 400; font-style: normal; font-display: swap; src: url('./fonts/FragmentMono-Regular.ttf') format('truetype'); }
+
+@font-face { font-family: 'Supreme'; font-weight: 300; font-style: normal; font-display: swap; src: url('./fonts/Supreme-Light.ttf') format('truetype'); }
+@font-face { font-family: 'Supreme'; font-weight: 400; font-style: normal; font-display: swap; src: url('./fonts/Supreme-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Supreme'; font-weight: 500; font-style: normal; font-display: swap; src: url('./fonts/Supreme-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Supreme'; font-weight: 700; font-style: normal; font-display: swap; src: url('./fonts/Supreme-Bold.ttf') format('truetype'); }
+
+:root {
+  /* Canonical Horizonte Cálido Tokens */
+  --espresso: #1C1612;
+  --espresso-deep: #130F0C;
+  --cafe: #3D2E24;
+  --cafe-elevated: #2A201A;
+  --bronce: #6A523B;
+  --cream: #F4EFE7;
+  --paper: #ECE4D8;
+  --white: #FAF7F2;
+  --ink: #1C1612;
+  --ink-soft: #52473E;
+  --muted: #C2B4A3;
+  --gold: #C69752;
+  --gold-light: #E2BE7C;
+  --gold-stroke: #B08242;
+  --gold-text: #845F2A;
+  --sage: #C69752; /* Re-mapped from green to warm solar gold */
+  --line-dark: rgba(226, 190, 124, 0.22);
+  --line: rgba(28, 22, 18, 0.12);
+
+  /* Legacy variable aliases -> zero blue or green leak */
+  --navy: #1C1612;
+  --navy-2: #2A201A;
+  --navy-elevated: #2A201A;
+  --green: #3D2E24;
+  --green-elevated: #4A382C;
+  --white-warm: #FAF7F2;
+  --gold-dark-bg: #E2BE7C;
+  --gold-on-cream: #845F2A;
+  --muted-dark: #C2B4A3;
+
+  /* Locked 5-Typology Font Variables */
+  --font-display: 'Gambetta', Georgia, serif;
+  --font-serif: 'Gambetta', Georgia, serif;
+  --font-sans: 'Switzer', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Fragment Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-wordmark: 'Supreme', 'Switzer', sans-serif;
+}
+
+/* Horizonte Amanecer (Warm Espresso + Rising Solar Gold + Concentric Rings + Tactile Grain) */
+.hz-sunrise {
+  position: relative;
+  background:
+    radial-gradient(ellipse 68% 62% at 80% 106%, rgba(198, 151, 82, 0.44) 0%, rgba(198, 151, 82, 0.14) 44%, transparent 74%),
+    radial-gradient(ellipse 56% 54% at 8% 8%, rgba(61, 46, 36, 0.65) 0%, transparent 66%),
+    #1C1612 !important;
+  overflow: hidden;
+}
+
+.hz-sunrise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background:
+    radial-gradient(circle 460px at 82% 108%, transparent 99.3%, rgba(235, 214, 174, 0.24) 99.6%, transparent 100%),
+    radial-gradient(circle 680px at 82% 108%, transparent 99.4%, rgba(235, 214, 174, 0.16) 99.7%, transparent 100%),
+    radial-gradient(circle 920px at 82% 108%, transparent 99.5%, rgba(235, 214, 174, 0.10) 99.8%, transparent 100%);
+}
+
+/* Tactile organic grain texture overlay (Horizonte signature 8% on dark, 3.5% on light) */
+.hz-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+/* Refined Horizonte Grained Gold Marker / Pill (buttons, badges, tiers only) */
+.hz-marker {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.14'/%3E%3C/svg%3E"),
+    linear-gradient(135deg, #E2BE7C 0%, #C69752 58%, #AE7F3D 100%) !important;
+  color: #1C1612 !important;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  box-shadow: 0 10px 28px rgba(198, 151, 82, 0.30), inset 0 1px 0 rgba(255, 248, 232, 0.48);
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.hz-marker:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 34px rgba(198, 151, 82, 0.40), inset 0 1px 0 rgba(255, 248, 232, 0.62);
+}
+
+/* Logo lockup helper */
+.hz-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.hz-logo img {
+  height: 28px;
+  width: auto;
+  display: block;
+}
+
+/* Clean Top Audience Switcher / Divider Pill (B2C <-> B2B) */
+.hz-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid rgba(226, 190, 124, 0.32);
+  background: rgba(28, 22, 18, 0.45);
+  font-family: var(--font-sans);
+  font-size: 12px;
+}
+.hz-switch--light {
+  background: rgba(244, 239, 231, 0.85);
+  border-color: rgba(28, 22, 18, 0.16);
+}
+.hz-switch a {
+  padding: 5px 12px;
+  border-radius: 999px;
+  color: #C2B4A3;
+  font-weight: 500;
+  transition: .18s ease;
+  white-space: nowrap;
+}
+.hz-switch--light a {
+  color: #52473E;
+}
+.hz-switch a:hover {
+  color: #FAF7F2;
+}
+.hz-switch--light a:hover {
+  color: #1C1612;
+}
+.hz-switch a.active {
+  background: #C69752;
+  color: #1C1612;
+  font-weight: 600;
+}
+.hz-switch--light a.active {
+  background: #1C1612;
+  color: #F4EFE7;
+}
+
+/* Header B2B/B2C subtle crossover button on standalone launch pages */
+.hz-pro-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(226, 190, 124, 0.38);
+  background: rgba(198, 151, 82, 0.10);
+  color: #E2BE7C !important;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: .2s ease;
+}
+.hz-pro-link:hover {
+  background: rgba(198, 151, 82, 0.22);
+  border-color: #E2BE7C;
+  color: #FAF7F2 !important;
+}
+.hz-pro-link--light {
+  border-color: rgba(61, 46, 36, 0.26);
+  background: rgba(198, 151, 82, 0.14);
+  color: #3D2E24 !important;
+}
+.hz-pro-link--light:hover {
+  background: #1C1612;
+  color: #F4EFE7 !important;
+  border-color: #1C1612;
+}

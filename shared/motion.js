@@ -195,7 +195,7 @@
           const d = Math.hypot(n.x - m.x, n.y - m.y);
           if (d < 135) {
             const alpha = (1 - d / 135) * 0.22;
-            ctx.strokeStyle = n.sage ? `rgba(142,201,154,${alpha})` : `rgba(200,176,128,${alpha})`;
+            ctx.strokeStyle = n.sage ? `rgba(226, 190, 124,${alpha})` : `rgba(226, 190, 124,${alpha})`;
             ctx.lineWidth = 0.8;
             ctx.beginPath();
             ctx.moveTo(n.x, n.y);
@@ -206,8 +206,8 @@
 
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-        ctx.fillStyle = n.sage ? "rgba(142,201,154,0.68)" : "rgba(200,176,128,0.72)";
-        ctx.shadowColor = n.sage ? "rgba(142,201,154,0.8)" : "rgba(200,176,128,0.8)";
+        ctx.fillStyle = n.sage ? "rgba(226, 190, 124,0.68)" : "rgba(226, 190, 124,0.72)";
+        ctx.shadowColor = n.sage ? "rgba(226, 190, 124,0.8)" : "rgba(226, 190, 124,0.8)";
         ctx.shadowBlur = 8;
         ctx.fill();
         ctx.shadowBlur = 0;
@@ -246,9 +246,9 @@
       // Reference optimal band
       const bandTop = h * 0.34;
       const bandBot = h * 0.72;
-      ctx.fillStyle = "rgba(126,154,132,0.11)";
+      ctx.fillStyle = "rgba(198, 151, 82,0.11)";
       ctx.fillRect(0, bandTop, w, bandBot - bandTop);
-      ctx.strokeStyle = "rgba(142,201,154,0.28)";
+      ctx.strokeStyle = "rgba(226, 190, 124,0.28)";
       ctx.setLineDash([4, 4]);
       ctx.beginPath();
       ctx.moveTo(0, bandTop); ctx.lineTo(w, bandTop);
@@ -258,8 +258,8 @@
 
       // Primary flowing waveform
       const isSpike = mode === "spike";
-      const color = isSpike ? "#e6d2a4" : "#8ec99a";
-      const glow = isSpike ? "rgba(230,210,164,0.85)" : "rgba(142,201,154,0.85)";
+      const color = isSpike ? "#E2BE7C" : "#E2BE7C";
+      const glow = isSpike ? "rgba(230,210,164,0.85)" : "rgba(226, 190, 124,0.85)";
       const pts = [];
       const steps = 110;
       for (let i = 0; i <= steps; i++) {
@@ -280,8 +280,8 @@
 
       // Luminous area fill under wave
       const grad = ctx.createLinearGradient(0, 0, 0, h);
-      grad.addColorStop(0, isSpike ? "rgba(200,176,128,0.30)" : "rgba(126,154,132,0.28)");
-      grad.addColorStop(1, "rgba(8,29,48,0)");
+      grad.addColorStop(0, isSpike ? "rgba(226, 190, 124,0.30)" : "rgba(198, 151, 82,0.28)");
+      grad.addColorStop(1, "rgba(28, 22, 18,0)");
       ctx.beginPath();
       ctx.moveTo(pts[0][0], h);
       pts.forEach(([x, y]) => ctx.lineTo(x, y));
@@ -304,7 +304,7 @@
       const pulseR = 4.2 + Math.sin(phase * 3) * 1.4;
       ctx.beginPath();
       ctx.arc(lx, ly, pulseR + 4, 0, Math.PI * 2);
-      ctx.fillStyle = isSpike ? "rgba(230,210,164,0.22)" : "rgba(142,201,154,0.24)";
+      ctx.fillStyle = isSpike ? "rgba(230,210,164,0.22)" : "rgba(226, 190, 124,0.24)";
       ctx.fill();
       ctx.beginPath();
       ctx.arc(lx, ly, 4.2, 0, Math.PI * 2);

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-lp-variant="main_site_b2b_partners">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infinia Longevity · Infraestructura Clínica para Profesionales y Clínicas</title>
+  <link rel="stylesheet" href="../shared/horizonte.css" />
+  <link rel="stylesheet" href="../shared/motion.css" />
+  <link rel="stylesheet" href="../shared/ui.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body { background: var(--cream); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.6; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Audience Divider Bar */
+    .aud-bar { background: var(--espresso-deep); border-bottom: 1px solid rgba(226,190,124,.18); font-size: 12px; color: var(--muted); }
+    .aud-bar__in { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 44px; padding: 6px 0; flex-wrap: wrap; }
+    .aud-bar__left { display: flex; align-items: center; gap: 10px; }
+    .aud-bar__note { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .06em; color: var(--muted); }
+    .aud-bar__note strong { color: var(--gold-light); font-weight: 400; }
+
+    /* Sticky Header */
+    .header { position: sticky; top: 0; z-index: 40; background: rgba(28,22,18,.94); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line-dark); }
+    .header__in { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 18px; }
+    .nav { display: flex; gap: 24px; font-size: 13.5px; color: var(--muted); font-weight: 400; }
+    .nav a:hover { color: var(--cream); }
+    .header__right { display: flex; align-items: center; gap: 10px; }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 24px; border-radius: 999px; font-family: var(--font-sans); font-size: 14px; font-weight: 600; cursor: pointer; border: 1px solid transparent; transition: .2s ease; }
+    .btn--dark { background: var(--espresso); color: var(--cream); }
+    .btn--dark:hover { background: var(--cafe); transform: translateY(-1px); }
+    .btn--outline-dark { background: transparent; color: var(--cream); border-color: rgba(226,190,124,.45); }
+    .btn--outline-dark:hover { border-color: var(--gold-light); background: rgba(226,190,124,.10); }
+    .btn--outline-light { background: var(--cream); color: var(--espresso); border-color: var(--cafe); }
+    .btn--outline-light:hover { background: var(--espresso); color: var(--cream); }
+    .btn--sm { padding: 9px 18px; font-size: 12.5px; }
+
+    /* Typography helpers */
+    .kicker { font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 12px; display: inline-block; }
+    .kicker--dark { color: var(--gold-light); }
+    h1, h2, h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.02em; }
+    h1 em, h2 em, h3 em { font-style: italic; }
+
+    /* Hero */
+    .hero { color: var(--cream); padding: 72px 0 82px; }
+    .hero__grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 48px; align-items: center; }
+    .hero h1 { font-size: clamp(2.8rem, 4.9vw, 4.4rem); line-height: 1.01; margin-bottom: 20px; color: var(--cream); }
+    .hero h1 em { color: var(--gold-light); }
+    .hero__sub { font-size: 17px; color: #DDD3C6; max-width: 50ch; margin-bottom: 28px; line-height: 1.58; }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .hero__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .hero__chip { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .04em; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(226,190,124,.26); background: rgba(255,255,255,.04); color: #D8CCBC; }
+
+    /* Hero Glass Panel */
+    .hud-card { position: relative; z-index: 2; background: rgba(24,18,14,.84); backdrop-filter: blur(14px); border: 1px solid rgba(226,190,124,.30); border-radius: 16px; padding: 26px; box-shadow: 0 28px 68px rgba(0,0,0,.44); }
+    .hud-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; font-family: var(--font-mono); font-size: 10.5px; color: var(--gold-light); }
+    .live-pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; background: rgba(198,151,82,.16); border: 1px solid rgba(226,190,124,.36); color: var(--gold-light); font-size: 10px; }
+    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold-light); box-shadow: 0 0 8px var(--gold-light); }
+
+    /* Device strip */
+    .device-strip { background: var(--paper); border-bottom: 1px solid var(--line); padding: 18px 0; }
+    .device-strip__in { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .device-strip span { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--bronce); }
+    .device-logos { display: flex; flex-wrap: wrap; gap: 24px; font-family: var(--font-wordmark); font-weight: 500; font-size: 13.5px; letter-spacing: .08em; color: var(--cafe); }
+
+    /* Sections */
+    .sec { padding: 84px 0; position: relative; }
+    .sec--paper { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .sec--dark { background: var(--espresso); color: var(--cream); }
+    .sec--cafe { background: var(--cafe); color: var(--cream); }
+    .sec-head { max-width: 700px; margin-bottom: 42px; }
+    .sec-head h2 { font-size: clamp(2.1rem, 3.7vw, 3.2rem); line-height: 1.06; color: var(--espresso); margin-bottom: 12px; }
+    .sec-head h2 em { color: var(--gold-text); }
+    .sec-head p { font-size: 16px; color: var(--ink-soft); }
+    .sec--dark .sec-head h2, .sec--cafe .sec-head h2 { color: var(--cream); }
+    .sec--dark .sec-head h2 em, .sec--cafe .sec-head h2 em { color: var(--gold-light); }
+    .sec--dark .sec-head p, .sec--cafe .sec-head p { color: #D4C8B8; }
+
+    /* Cards & Grids */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 26px; transition: transform .22s ease, border-color .22s ease; }
+    .card:hover { transform: translateY(-2px); border-color: rgba(198,151,82,.55); }
+    .card--dark { background: rgba(42,32,26,.85); border-color: rgba(226,190,124,.24); color: var(--cream); }
+    .card h3 { font-size: 1.65rem; line-height: 1.12; margin-bottom: 10px; color: var(--espresso); }
+    .card--dark h3 { color: var(--cream); }
+    .card p { font-size: 14.5px; color: var(--ink-soft); }
+    .card--dark p { color: #CFC3B3; }
+
+    /* Interactive 6-System Map */
+    .sys-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .sys-tab { padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(226,190,124,.28); background: rgba(255,255,255,.04); color: #D8CCBC; font-family: var(--font-sans); font-size: 13px; font-weight: 500; cursor: pointer; transition: .18s; }
+    .sys-tab:hover { border-color: var(--gold-light); color: var(--cream); }
+    .sys-tab.active { background: var(--gold); color: var(--espresso); border-color: var(--gold); font-weight: 600; }
+    .sys-board { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 28px; align-items: stretch; background: rgba(42,32,26,.78); border: 1px solid rgba(226,190,124,.28); border-radius: 16px; padding: 30px; }
+    .bm-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 18px; }
+    .bm-pill { padding: 10px 14px; border-radius: 10px; background: rgba(28,22,18,.68); border: 1px solid rgba(226,190,124,.18); display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; }
+    .bm-pill strong { color: var(--cream); font-weight: 500; }
+    .bm-pill span { font-family: var(--font-mono); font-size: 10.5px; color: var(--gold-light); }
+
+    /* Solar Orb Offer Card (Horizonte signature) */
+    .offer-wrap { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 36px; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 38px; margin-bottom: 28px; }
+    .solar-orb { width: 320px; height: 320px; max-width: 100%; margin: 0 auto; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #E2BE7C 0%, #C69752 54%, #A6793B 100%); display: flex; flex-direction: column; justify-content: center; padding: 36px; color: var(--espresso); position: relative; box-shadow: 0 24px 54px rgba(198,151,82,.26); }
+    .solar-orb small { font-family: var(--font-sans); font-weight: 600; font-size: 14px; }
+    .solar-orb .price { font-family: var(--font-display); font-size: 5rem; line-height: .94; letter-spacing: -.03em; margin: 4px 0 8px; }
+    .solar-orb .price sup { font-family: var(--font-mono); font-size: 14px; vertical-align: super; margin-right: 4px; }
+    .solar-orb p { font-size: 12.5px; line-height: 1.45; color: #2B2017; }
+    .pill-cloud { display: flex; flex-wrap: wrap; gap: 9px; margin: 16px 0 22px; }
+    .inc-pill { padding: 8px 15px; border-radius: 999px; background: var(--cream); border: 1px solid var(--cafe); font-size: 13px; color: var(--espresso); font-weight: 500; }
+
+    /* Club Tier Cards */
+    .tier-card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 12px; }
+    .tier-card--featured { background: var(--espresso); color: var(--cream); border-color: rgba(226,190,124,.38); }
+    .tier-badge { align-self: flex-start; padding: 5px 12px; border-radius: 999px; font-family: var(--font-mono); font-size: 10.5px; background: var(--cream); color: var(--espresso); border: 1px solid var(--line); }
+    .tier-card--featured .tier-badge { background: var(--gold); color: var(--espresso); border-color: var(--gold); }
+    .tier-price { font-family: var(--font-display); font-size: 2.35rem; line-height: 1; color: var(--espresso); }
+    .tier-card--featured .tier-price { color: var(--gold-light); }
+    .tier-price span { font-family: var(--font-mono); font-size: 12px; color: var(--ink-soft); }
+    .tier-card--featured .tier-price span { color: var(--muted); }
+    .tier-list { list-style: none; display: grid; gap: 9px; font-size: 13.8px; color: var(--ink-soft); flex: 1; }
+    .tier-card--featured .tier-list { color: #DDD3C6; }
+    .tier-list li { padding-left: 18px; position: relative; }
+    .tier-list li::before { content: "•"; position: absolute; left: 2px; color: var(--gold); font-weight: 700; }
+
+    /* Waitlist Form */
+    .form-box { max-width: 680px; margin: 0 auto; background: rgba(42,32,26,.92); border: 1px solid rgba(226,190,124,.34); border-radius: 16px; padding: 34px; color: var(--cream); }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+    .form-grid input, .form-grid select { height: 46px; padding: 0 14px; border-radius: 8px; border: 1px solid rgba(226,190,124,.28); background: rgba(28,22,18,.78); color: var(--cream); font-family: var(--font-sans); font-size: 14px; outline: none; width: 100%; }
+    .form-grid input:focus, .form-grid select:focus { border-color: var(--gold-light); }
+    .form-grid .full { grid-column: 1 / -1; }
+    .consent { grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; font-size: 12.5px; color: var(--muted); cursor: pointer; }
+    .consent input { margin-top: 3px; width: auto; height: auto; accent-color: var(--gold); }
+    .ok-msg { margin-top: 16px; padding: 16px; border-radius: 10px; background: rgba(198,151,82,.16); border: 1px solid rgba(226,190,124,.42); color: var(--cream); font-size: 14px; }
+
+    /* Footer */
+    footer { background: var(--espresso-deep); color: var(--muted); border-top: 1px solid var(--line-dark); padding: 48px 0 60px; font-size: 13px; }
+    .foot__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px; margin-bottom: 32px; }
+    .foot__col h4 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 12px; }
+    .foot__col a { display: block; color: var(--muted); margin-bottom: 7px; font-size: 13px; }
+    .foot__col a:hover { color: var(--cream); }
+    .foot__bottom { padding-top: 22px; border-top: 1px solid rgba(226,190,124,.14); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 12px; }
+
+    @media (max-width: 960px) {
+      .hero__grid, .sys-board, .offer-wrap, .grid-4, .foot__grid { grid-template-columns: 1fr; }
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .nav { display: none; }
+      .form-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Specialized Architectural B2B Accents (Distinct from B2C Consumer Layout) */
+    .b2b-tabs { display: flex; gap: 6px; margin-bottom: 14px; flex-wrap: wrap; }
+    .b2b-tab { padding: 6px 12px; border-radius: 6px; border: 1px solid rgba(226,190,124,.28); background: rgba(255,255,255,.04); color: var(--muted); font-family: var(--font-mono); font-size: 10.5px; cursor: pointer; transition: .18s; }
+    .b2b-tab.active { background: var(--gold); color: var(--espresso); border-color: var(--gold); font-weight: 600; }
+    .b2b-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 8px; background: rgba(28,22,18,.68); border: 1px solid rgba(226,190,124,.15); margin-bottom: 8px; font-size: 12.5px; }
+    .b2b-row strong { color: var(--cream); font-weight: 500; }
+    .b2b-row span { font-family: var(--font-mono); font-size: 11px; color: var(--gold-light); }
+    .compare-table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+    .compare-table th, .compare-table td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .compare-table th { background: var(--espresso); color: var(--cream); font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+    .compare-table td:first-child { font-weight: 600; color: var(--espresso); }
+    .compare-table td:last-child { color: var(--espresso); background: rgba(198,151,82,.08); font-weight: 500; }
+    .legal-box { margin-top: 22px; padding: 18px 22px; border-radius: 12px; background: var(--cream); border: 1px solid rgba(198,151,82,.45); border-left: 4px solid var(--gold); font-size: 13px; color: var(--ink-soft); }
+  </style>
+</head>
+<body>
+  <!-- TOP AUDIENCE DIVIDER: PARTNERS ACTIVE -->
+  <div class="aud-bar">
+    <div class="container aud-bar__in">
+      <div class="aud-bar__left">
+        <div class="hz-switch" role="navigation" aria-label="Selector de audiencia">
+          <a href="index.html">Para tu salud</a>
+          <a href="partners.html" class="active">Profesionales y Clínicas</a>
+        </div>
+        <span class="aud-bar__note">DIVISIÓN B2B · <strong>INFRAESTRUCTURA CLÍNICA</strong></span>
+      </div>
+      <a href="../index.html" class="aud-bar__note" style="color:var(--gold-light);">&larr; Volver al Hub de Lanzamiento</a>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__in">
+      <a href="partners.html" class="hz-logo" aria-label="Infinia Longevity Partners">
+        <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+      </a>
+      <nav class="nav">
+        <a href="#arquitectura">Arquitectura clínica</a>
+        <a href="#circuito">Flujo de consulta</a>
+        <a href="#modelos">Modelos Partner</a>
+        <a href="#aplicar">Piloto profesional</a>
+      </nav>
+      <div class="header__right">
+        <a href="index.html" class="hz-pro-link">¿Buscás para vos? &rarr;</a>
+        <a href="#aplicar" class="btn hz-marker btn--sm">Sumarme como Partner</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- B2B ARCHITECTURAL HERO (COMPLETELY DIFFERENT FROM B2C) -->
+  <section class="hero hz-sunrise hz-grain">
+    <div class="container hero__grid">
+      <div>
+        <span class="kicker kicker--dark">RED CLÍNICA INFINIA · MÉDICOS Y CENTROS DE SALUD</span>
+        <h1>Medicina de longevidad en tu práctica. <em>Sin construir la infraestructura desde cero.</em></h1>
+        <p class="hero__sub">
+          Entregamos +100 biomarcadores, 14 días de glucosa continua (CGM), composición corporal y un briefing pre-consulta asistido por IA en un solo tablero clínico. Vos decidís la conducta médica; Infinia resuelve logística, integración y seguimiento.
+        </p>
+        <div class="hero__actions">
+          <a href="#aplicar" class="btn hz-marker">Solicitar acceso al Piloto B2B</a>
+          <a href="#modelos" class="btn btn--outline-dark">Ver modelos para clínicas</a>
+        </div>
+        <div class="hero__chips">
+          <span class="hero__chip">Cero carga operativa para tu recepción</span>
+          <span class="hero__chip">IA descriptiva · decisión 100% médica</span>
+          <span class="hero__chip">Marco legal Ley 17.132 art. 20</span>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE CLINICIAN WORKSPACE PREVIEW -->
+      <div class="hud-card">
+        <div class="hud-head">
+          <span>VISTA MÉDICA · BRIEFING PRE-CONSULTA</span>
+          <span class="live-pill"><span class="live-dot"></span> PACIENTE #042 · DÍA 14</span>
+        </div>
+        <div class="b2b-tabs">
+          <button class="b2b-tab active" data-b2b="brief">01 · Briefing IA</button>
+          <button class="b2b-tab" data-b2b="cgm">02 · CGM + Labs</button>
+          <button class="b2b-tab" data-b2b="ret">03 · Seguimiento</button>
+        </div>
+        <div id="b2b-preview"></div>
+        <p style="font-size:11px;color:var(--muted);margin-top:12px;padding-top:10px;border-top:1px solid rgba(226,190,124,.14);">
+          La herramienta sintetiza hallazgos y rangos de referencia; el criterio diagnóstico y terapéutico es exclusivo del profesional matriculado.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B VALUE COMPARISON TABLE (SPECIALIZED CLINICAL STRUCTURE) -->
+  <section class="sec" id="arquitectura">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">POR QUÉ UNA INFRAESTRUCTURA DEDICADA</span>
+        <h2>Lo que hoy te consume horas fuera de consulta, <em>resuelto en un solo flujo.</em></h2>
+        <p>Diseñamos el entorno profesional junto a médicos clínicos, deportólogos, reumatólogos y nutricionistas para eliminar la fricción operativa sin perder rigor científico.</p>
+      </div>
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Dimensión clínica</th>
+            <th>Práctica fragmentada actual</th>
+            <th>Con infraestructura Infinia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Preparación de consulta</td>
+            <td>4 a 6 PDFs sueltos de laboratorio, capturas de celular y carga manual.</td>
+            <td>Briefing estructurado por sistema + alertas priorizadas antes de la entrevista.</td>
+          </tr>
+          <tr>
+            <td>Visibilidad entre visitas</td>
+            <td>Sin datos reales de glucemia, sueño ni adherencia entre un turno y el siguiente.</td>
+            <td>14 días de CGM + wearables + seguimiento estructurado en portal compartido.</td>
+          </tr>
+          <tr>
+            <td>Logística de estudios y kits</td>
+            <td>El paciente abandona o posterga órdenes complejas; sobrecarga administrativa.</td>
+            <td>Infinia coordina envío de kit, sensor, extracción, InBody y recordatorios.</td>
+          </tr>
+          <tr>
+            <td>Retención y re-testeo</td>
+            <td>Pacientes que consultan una sola vez y no regresan a medir evolución.</td>
+            <td>Ciclos anuales/semestrales de re-testeo bajo protocolo comparable.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4-STEP OPERATIONAL WORKFLOW FOR PROFESSIONALS -->
+  <section class="sec sec--paper" id="circuito">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FLUJO OPERATIVO · 4 PASOS</span>
+        <h2>Cómo se integra a tu consultorio <em>sin sumar tareas administrativas.</em></h2>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <span class="kicker">PASO 01</span>
+          <h3>Alta simplificada</h3>
+          <p>El paciente ingresa al Test Infinia desde tu clínica o consultorio. Nuestro equipo gestiona kit, sensor y turno de extracción.</p>
+        </div>
+        <div class="card">
+          <span class="kicker">PASO 02</span>
+          <h3>Captura en 14 días</h3>
+          <p>Se consolidan +100 biomarcadores, curva de cortisol, InBody, CGM y datos de wearables sin intervención de tu equipo.</p>
+        </div>
+        <div class="card">
+          <span class="kicker">PASO 03</span>
+          <h3>Devolución clínica</h3>
+          <p>Recibís el tablero pre-armado con correlaciones e Índice Infinia descriptivo para conducir una devolución de alto valor.</p>
+        </div>
+        <div class="card">
+          <span class="kicker">PASO 04</span>
+          <h3>Protocolo y re-test</h3>
+          <p>El paciente sostiene hábitos con soporte continuo y regresa a tu consulta con re-testeo objetivo comparable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWO PARTNERSHIP MODELS (LEY 17.132 ART. 20 COMPLIANT) -->
+  <section class="sec" id="modelos">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">MODELOS DE COLABORACIÓN B2B</span>
+        <h2>Dos formas de trabajar con Infinia, <em>con marco profesional transparente.</em></h2>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="kicker">MODELO A · PROFESIONAL INDEPENDIENTE</span>
+          <h3 style="font-size:2rem;">Médicos y especialistas asociados</h3>
+          <p style="margin-bottom:16px;">Pensado para médicos clínicos, cardiólogos, deportólogos, endocrinólogos y nutricionistas que desean ofrecer longevidad basada en evidencia.</p>
+          <ul class="tier-list" style="margin-bottom:20px;">
+            <li>Honorario profesional fijo por devolución clínica realizada</li>
+            <li>Acceso completo al portal médico y briefing pre-consulta</li>
+            <li>Participación en rondas clínicas y Academia Infinia</li>
+            <li>Soporte logístico integral para el paciente (kit + laboratorio)</li>
+          </ul>
+          <a href="#aplicar" class="btn btn--dark btn--sm">Postularme como profesional</a>
+        </article>
+
+        <article class="card card--dark">
+          <span class="kicker kicker--dark">MODELO B · CLÍNICAS Y CENTROS MÉDICOS (B2B2C)</span>
+          <h3 style="font-size:2rem;">Alianza institucional para centros</h3>
+          <p style="margin-bottom:16px;">Pensado para clínicas privadas, centros de medicina deportiva y consultorios grupales que incorporan una unidad de longevidad llave en mano.</p>
+          <ul class="tier-list" style="color:#DDD3C6;margin-bottom:20px;">
+            <li>Licenciamiento y fee fijo de servicio de plataforma a persona jurídica</li>
+            <li>Onboarding dedicado para tu staff médico y coordinación de laboratorio</li>
+            <li>Reportes institucionales y métricas de retención longitudinal</li>
+            <li>Implementación rápida sin desarrollo de software propio</li>
+          </ul>
+          <a href="#aplicar" class="btn hz-marker btn--sm">Solicitar reunión institucional</a>
+        </article>
+      </div>
+
+      <div class="legal-box">
+        <strong>Cumplimiento normativo (Ley 17.132 art. 20 · Argentina):</strong> Las alianzas con clínicas y centros se estructuran exclusivamente como <em>contratos institucionales de prestación de servicios tecnológicos y logísticos con personas jurídicas</em> (fee fijo de servicio). Infinia no paga comisiones por derivación a médicos individuales ni interviene en la autonomía clínica del profesional.
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B PARTNER APPLICATION FORM -->
+  <section class="sec sec--dark hz-sunrise hz-grain" id="aplicar">
+    <div class="container" style="position:relative;z-index:2;">
+      <div class="form-box">
+        <span class="kicker kicker--dark">PILOTO PROFESIONAL &amp; ALIANZAS B2B</span>
+        <h2 style="font-size:2.35rem;color:var(--cream);line-height:1.06;margin-bottom:8px;">Coordinemos una <em>revisión clínica de la plataforma.</em></h2>
+        <p style="font-size:14.5px;color:#D8CCBC;">Te compartimos un reporte de ejemplo completo, la ficha técnica de biomarcadores y los detalles operativos del piloto para profesionales y clínicas.</p>
+        <form id="main-b2b-form" class="form-grid">
+          <input type="text" name="fullName" placeholder="Nombre y apellido" required />
+          <input type="email" name="email" placeholder="Email profesional" required />
+          <select name="role" required>
+            <option value="">Tu rol principal...</option>
+            <option value="medico_clinico">Médico clínico / Longevidad / Medicina interna</option>
+            <option value="especialista">Cardiólogo / Deportólogo / Endocrinólogo / Reumatólogo</option>
+            <option value="nutricionista">Lic. en Nutrición</option>
+            <option value="clinica">Director / Socio de clínica o centro médico</option>
+            <option value="corporativo">Salud corporativa / Wellness B2B</option>
+          </select>
+          <input type="text" name="city" placeholder="Ciudad / País (ej. Buenos Aires)" required />
+          <input type="text" name="org" placeholder="Institución / Consultorio (opcional)" class="full" />
+          <label class="consent"><input type="checkbox" name="consent" required /> <span>Acepto recibir la documentación técnica B2B y coordinar una llamada informativa con el equipo de Infinia.</span></label>
+          <button type="submit" class="btn hz-marker full">Solicitar dosier técnico y demo B2B</button>
+        </form>
+        <div id="main-b2b-ok" class="ok-msg" hidden>
+          <strong>Solicitud profesional registrada.</strong> Te enviaremos la ficha técnica, el reporte clínico de ejemplo y las opciones de horario para revisar la plataforma 1:1.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="foot__grid">
+        <div class="foot__col">
+          <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:26px;margin-bottom:12px;" />
+          <p style="font-size:13px;max-width:34ch;">Infraestructura clínica para medicina de precisión y longevidad. Con datos, no con promesas.</p>
+        </div>
+        <div class="foot__col">
+          <h4>Profesionales</h4>
+          <a href="#arquitectura">Arquitectura clínica</a>
+          <a href="#circuito">Flujo de consulta</a>
+          <a href="#modelos">Modelos Partner</a>
+          <a href="index.html">Ver sitio para Pacientes (B2C)</a>
+        </div>
+        <div class="foot__col">
+          <h4>Legal</h4>
+          <a href="../legal/terminos.html">Términos y condiciones</a>
+          <a href="../legal/privacidad.html">Política de privacidad</a>
+          <a href="../legal/aviso-medico.html">Aviso médico</a>
+        </div>
+        <div class="foot__col">
+          <h4>Contacto B2B</h4>
+          <a href="mailto:info@infinia-longevity.com">info@infinia-longevity.com</a>
+          <span style="display:block;font-size:12.5px;">Buenos Aires, Argentina</span>
+        </div>
+      </div>
+      <div class="foot__bottom">
+        <span>© 2026 Infinia Longevity · División Profesionales y Clínicas</span>
+        <span>Propuesta de rediseño · Horizonte Cálido + Evolution A</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../shared/motion.js"></script>
+  <script>
+    const B2B_VIEWS = {
+      brief: `
+        <div class="b2b-row"><strong>Prioridad #1 · Eje Cardiometabólico</strong><span>ApoB 108 · HOMA 2.9</span></div>
+        <div class="b2b-row"><strong>Prioridad #2 · Variabilidad Glucémica</strong><span>3 picos &gt;155 mg/dL</span></div>
+        <div class="b2b-row"><strong>Prioridad #3 · Recuperación / Cortisol</strong><span>HRV 44 ms · Cortisol PM alto</span></div>
+        <div class="b2b-row"><strong>Tiempo estimado ahorro pre-consulta</strong><span>-32 min / paciente</span></div>
+      `,
+      cgm: `
+        <div class="b2b-row"><strong>Glucosa promedio 14d (CGM)</strong><span>103 mg/dL · SD 22</span></div>
+        <div class="b2b-row"><strong>HbA1c (laboratorio)</strong><span>5.5% (rango «normal»)</span></div>
+        <div class="b2b-row"><strong>Correlación sueño &lt;6 h</strong><span>+19% pico postprandial</span></div>
+        <div class="b2b-row"><strong>InBody · Grasa visceral</strong><span>Nivel 11 · Alerta temprana</span></div>
+      `,
+      ret: `
+        <div class="b2b-row"><strong>Adherencia plan 30 días</strong><span>84% · Check-in semanal</span></div>
+        <div class="b2b-row"><strong>Próximo hito de re-testeo</strong><span>Mes 6 · Mismo protocolo</span></div>
+        <div class="b2b-row"><strong>Carga administrativa clínica</strong><span>0 hs (gestionado por Infinia)</span></div>
+        <div class="b2b-row"><strong>Marco legal de alianza</strong><span>Fee fijo institucional</span></div>
+      `
+    };
+    const pv = document.getElementById("b2b-preview");
+    pv.innerHTML = B2B_VIEWS.brief;
+    document.querySelectorAll(".b2b-tab").forEach((b) => {
+      b.addEventListener("click", () => {
+        document.querySelectorAll(".b2b-tab").forEach((x) => x.classList.remove("active"));
+        b.classList.add("active");
+        pv.innerHTML = B2B_VIEWS[b.dataset.b2b];
+      });
+    });
+    document.getElementById("main-b2b-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      e.target.hidden = true;
+      document.getElementById("main-b2b-ok").hidden = false;
+    });
+  </script>
+</body>
+</html>

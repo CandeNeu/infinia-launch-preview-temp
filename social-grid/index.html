@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infinia Longevity · Horizonte Cálido Social Media Grid &amp; Stories</title>
+  <link rel="stylesheet" href="../shared/horizonte.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--cream); color: var(--ink); font-family: var(--font-sans); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .topbar { background: var(--espresso); color: var(--cream); border-bottom: 1px solid var(--line-dark); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .topbar__right { display: flex; gap: 10px; align-items: center; }
+    .wrap { max-width: 1220px; margin: 0 auto; padding: 34px 24px 68px; }
+    .hero-mini { margin-bottom: 28px; display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+    .hero-mini h1 { font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 3rem); font-weight: 500; color: var(--espresso); line-height: 1.06; }
+    .hero-mini h1 em { font-style: italic; color: var(--gold-text); }
+    .kicker { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); display: block; margin-bottom: 6px; }
+    .split { display: grid; grid-template-columns: 440px 1fr; gap: 32px; align-items: start; }
+
+    /* Phone IG Mockup */
+    .phone { background: var(--white); border: 1px solid var(--line); border-radius: 26px; padding: 18px 16px 20px; box-shadow: 0 24px 56px rgba(28,22,18,.12); }
+    .ig-head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+    .ig-av { width: 58px; height: 58px; border-radius: 50%; background: var(--espresso); border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .ig-av img { width: 32px; height: 32px; }
+    .ig-bio { font-size: 12px; color: var(--ink-soft); margin-bottom: 14px; line-height: 1.45; }
+    .ig-bio strong { color: var(--espresso); display: block; font-size: 13px; }
+    .ig-bio a { color: var(--gold-text); font-weight: 600; }
+    .highlights { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 14px; text-align: center; }
+    .hl-dot { width: 46px; height: 46px; border-radius: 50%; margin: 0 auto 4px; background: var(--cream); border: 1.5px solid var(--gold); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; color: var(--espresso); }
+    .highlights span { font-size: 10px; color: var(--ink-soft); }
+
+    .ig-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+    .tile { position: relative; aspect-ratio: 4 / 5; border-radius: 4px; overflow: hidden; cursor: pointer; border: 2px solid transparent; transition: .18s; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; text-align: left; }
+    .tile:hover, .tile.active { border-color: var(--gold); transform: scale(0.985); }
+    .tile--espresso { background: radial-gradient(circle at 80% 106%, rgba(198,151,82,.45), transparent 65%), #1C1612; color: var(--cream); }
+    .tile--cream { background: radial-gradient(circle at 90% 10%, rgba(198,151,82,.26), transparent 46%), #F4EFE7; color: var(--espresso); }
+    .tile--photo { background: #1C1612; color: var(--cream); }
+    .tile--photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 22%; filter: brightness(.72) contrast(1.06) sepia(.18) saturate(.84); }
+    .tile--photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(28,22,18,.22) 0%, rgba(28,22,18,.18) 45%, rgba(28,22,18,.82) 100%); }
+    .tile > * { position: relative; z-index: 2; }
+    .tile__tag { font-family: var(--font-mono); font-size: 8px; letter-spacing: .1em; opacity: .82; text-transform: uppercase; }
+    .tile__h { font-family: var(--font-display); font-size: 13px; line-height: 1.08; font-weight: 500; }
+    .tile__h em { font-style: italic; color: var(--gold-light); }
+    .tile--cream .tile__h em { color: var(--gold-text); }
+    .tile__sub { font-size: 8.5px; opacity: .78; margin-top: 3px; }
+    .orb-dot { position: absolute; right: 8px; top: 8px; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #E2BE7C, #C69752); z-index: 2; }
+
+    /* Inspector Panel */
+    .inspector { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 28px; box-shadow: 0 16px 40px rgba(28,22,18,.06); }
+    .ins-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .ins-pill { font-family: var(--font-mono); font-size: 10.5px; padding: 5px 10px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); color: var(--espresso); }
+    .ins-pill--gold { background: var(--espresso); color: var(--gold-light); border-color: var(--espresso); }
+    .inspector h2 { font-family: var(--font-display); font-size: 2rem; color: var(--espresso); line-height: 1.1; margin-bottom: 12px; }
+    .caption-box { background: var(--cream); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 10px; padding: 16px 18px; font-size: 14px; color: var(--ink); white-space: pre-line; margin: 14px 0 18px; }
+    .mc-chip { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 10px; background: var(--espresso); color: var(--cream); font-size: 12.5px; }
+    .mc-chip strong { color: var(--gold-light); font-family: var(--font-mono); }
+
+    /* Stories Strip */
+    .stories-sec { margin-top: 34px; }
+    .stories-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 16px; }
+    .story { aspect-ratio: 9 / 15; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; box-shadow: 0 16px 36px rgba(28,22,18,.14); }
+    .story-bar { display: flex; gap: 4px; }
+    .story-bar i { flex: 1; height: 2.5px; border-radius: 99px; background: rgba(244,239,231,.35); }
+    .story-bar i.on { background: var(--gold-light); }
+    .sticker { background: var(--white); color: var(--espresso); border-radius: 12px; padding: 14px; text-align: center; box-shadow: 0 10px 24px rgba(0,0,0,.2); }
+    .sticker strong { display: block; font-size: 13px; margin-bottom: 8px; }
+    .poll-opt { display: block; padding: 8px 12px; border-radius: 8px; background: var(--cream); border: 1px solid var(--line); font-size: 12px; font-weight: 600; margin-top: 6px; }
+    .link-pill { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 999px; background: var(--gold); color: var(--espresso); font-weight: 600; font-size: 12px; margin: 0 auto; }
+
+    @media (max-width: 960px) { .split, .stories-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a href="../index.html" class="hz-logo">
+      <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:22px;" />
+      <span style="font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;color:var(--gold-light);border-left:1px solid rgba(226,190,124,.28);padding-left:10px;">SOCIAL GRID · HORIZONTE CÁLIDO</span>
+    </a>
+    <div class="topbar__right">
+      <a href="../manychat-flows/index.html" class="hz-pro-link">Ver Flujos ManyChat &rarr;</a>
+      <a href="../index.html" class="hz-pro-link" style="background:transparent;">&larr; Hub</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero-mini">
+      <div>
+        <span class="kicker">SISTEMA DE FEED INSTAGRAM · REEMPLAZA PLACAS LISAS AZULES</span>
+        <h1>Grilla 9-Post <em>Horizonte Cálido</em> + Stories</h1>
+      </div>
+      <p style="max-width:44ch;font-size:13.5px;color:var(--ink-soft);">Alternancia real de fotografía cálida a pantalla entera, amanecer Espresso + anillos del horizonte y crema piedra con orbe solar. Hacé clic en cualquier pieza para ver el copy y el trigger ManyChat.</p>
+    </div>
+
+    <div class="split">
+      <!-- PHONE IG GRID -->
+      <section class="phone">
+        <div class="ig-head">
+          <div class="ig-av"><img src="../shared/logo/infinia-mark-horizonte-on-dark.svg" alt="Infinia" /></div>
+          <div style="flex:1;">
+            <strong style="font-size:14px;color:var(--espresso);display:block;">infinialongevity</strong>
+            <span style="font-family:var(--font-mono);font-size:10.5px;color:var(--bronce);">52 publicaciones · 1.160+ comunidad</span>
+          </div>
+        </div>
+        <div class="ig-bio">
+          <strong>Infinia Longevity · Medicina de longevidad</strong>
+          Medir. Entender. Cambiar. Con datos, no con promesas.<br />
+          Summit de prelanzamiento · 17 dic · 19 h (gratis)<br />
+          <a href="../landing/index.html">infinia-longevity.com</a>
+        </div>
+        <div class="highlights">
+          <div><div class="hl-dot">01</div><span>Medir</span></div>
+          <div><div class="hl-dot">02</div><span>Entender</span></div>
+          <div><div class="hl-dot">03</div><span>Cambiar</span></div>
+          <div><div class="hl-dot">17D</div><span>Summit</span></div>
+          <div><div class="hl-dot">B2B</div><span>Médicos</span></div>
+        </div>
+        <div class="ig-grid" id="ig-grid"></div>
+      </section>
+
+      <!-- RIGHT SIDE: INSPECTOR + STORIES -->
+      <div>
+        <section class="inspector" id="inspector"></section>
+
+        <section class="stories-sec">
+          <span class="kicker">MOTOR MOFU · SECUENCIAS DE IG STORIES (4x/SEMANA CON LINK STICKER)</span>
+          <div class="stories-grid">
+            <div class="story hz-sunrise hz-grain">
+              <div class="story-bar"><i class="on"></i><i></i><i></i></div>
+              <div style="position:relative;z-index:2;">
+                <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--gold-light);letter-spacing:.1em;">TENSIÓN · LUNES</span>
+                <h3 style="font-family:var(--font-display);font-size:1.55rem;color:var(--cream);line-height:1.1;margin:8px 0 14px;">¿Te hiciste análisis este año y te dijeron <em>«está todo normal»?</em></h3>
+                <div class="sticker">
+                  <strong>Encuesta rápida</strong>
+                  <span class="poll-opt">Sí, y me quedé igual</span>
+                  <span class="poll-opt">Todavía no me medí</span>
+                </div>
+              </div>
+              <span class="link-pill" style="position:relative;z-index:2;">Respondé para recibir la guía</span>
+            </div>
+
+            <div class="story" style="background:radial-gradient(circle at 80% 12%, rgba(198,151,82,.35), transparent 48%), #F4EFE7; border:1px solid var(--line);">
+              <div class="story-bar"><i class="on" style="background:var(--gold);"></i><i class="on" style="background:var(--gold);"></i><i style="background:rgba(28,22,18,.16);"></i></div>
+              <div>
+                <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--gold-text);letter-spacing:.1em;">SUMMIT II · 17 DIC · 19H</span>
+                <div style="font-family:var(--font-display);font-size:3.2rem;color:var(--espresso);line-height:.95;margin:10px 0;">17/12</div>
+                <p style="font-size:12.5px;color:var(--ink-soft);">Encuentro virtual y gratuito con el equipo médico de Infinia.</p>
+              </div>
+              <a href="../landing/index.html" class="link-pill">Reservá tu lugar gratis &rarr;</a>
+            </div>
+
+            <div class="story" style="background:#1C1612;color:var(--cream);">
+              <img src="../assets/editorial/walk_photo.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.52;filter:sepia(.2) contrast(1.06);" />
+              <div class="story-bar" style="position:relative;z-index:2;"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+              <div style="position:relative;z-index:2;">
+                <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--gold-light);letter-spacing:.1em;">DR. MARCELO CAMPOS</span>
+                <h3 style="font-family:var(--font-display);font-size:1.5rem;color:var(--cream);line-height:1.12;margin-top:6px;">«Un dato suelto no alcanza. Importa cómo se <em>relacionan entre sí.</em>»</h3>
+              </div>
+              <a href="../landing-c-vsl/index.html" class="link-pill" style="position:relative;z-index:2;">Ver adelanto de 90s &rarr;</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const POSTS = [
+      { id: "01", date: "04/12 · 13:00", kind: "Carrusel Summit", style: "espresso", tag: "SUMMIT II · 17 DIC", h: "Summit de <em>Prelanzamiento</em>", sub: "17/12 · 19 h · Online y gratis", trigger: "SUMMIT",
+        caption: "El jueves 17 de diciembre abrimos las puertas del Summit de Prelanzamiento de Infinia (online y gratuito).
+
+Vas a entender qué biomarcadores importan de verdad, cómo se cruzan con 14 días de datos reales y qué cambia cuando un médico interpreta tu biología completa.
+
+Comentá SUMMIT y te mandamos el acceso directo por mensaje.
+
+#longevidad #InfiniaLongevity" },
+      { id: "02", date: "07/12 · 19:30", kind: "Reel · Dr. Pablo De Caso", style: "photo", img: "../assets/editorial/stressed_photo.jpg", tag: "REEL · SUEÑO", h: "Dormís mal, <em>te duele más</em>", sub: "Dr. Pablo De Caso", trigger: "SUMMIT",
+        caption: "El descanso fragmentado no solo te quita energía al día siguiente: amplifica la respuesta inflamatoria y la percepción del dolor.
+
+El Dr. Pablo De Caso explica por qué medir sueño y recuperación junto a tus análisis cambia las prioridades.
+
+Anotate al pre-lanzamiento → infinia-longevity.com
+
+#longevidad #InfiniaLongevity" },
+      { id: "03", date: "08/12 · 13:00", kind: "Carrusel Fotográfico", style: "photo", img: "../assets/editorial/walk_photo.jpg", tag: "CARRUSEL · C03", h: "No tenés una <em>sola edad.</em>", sub: "Tu biología cambia por sistema", trigger: "INFO",
+        caption: "Tu documento dice una edad, pero tu sistema cardiovascular, metabólico y muscular no evolucionan al mismo ritmo.
+
+El Índice Infinia es un indicador piloto descriptivo que orienta al médico para priorizar hábitos con evidencia.
+
+Comentá INFO para recibir el acceso al Summit del 17/12.
+
+#longevidad #InfiniaLongevity" },
+      { id: "04", date: "09/12 · 19:30", kind: "Reel · Lic. Sol Attie", style: "cream", orb: true, tag: "NUTRICIÓN · +100", h: "Normal no es <em>óptimo.</em>", sub: "Rangos de laboratorio vs. prevención", trigger: "SUMMIT",
+        caption: "Un análisis sin asteriscos no siempre significa que tu metabolismo esté en su mejor punto.
+
+Ver tu curva real de glucosa junto a HbA1c e insulina basal te muestra qué te suma energía y qué te la quita.
+
+Comentá SUMMIT y reservá tu lugar gratis para el 17/12.
+
+#longevidad #InfiniaLongevity" },
+      { id: "05", date: "10/12 · 13:00", kind: "Carrusel Panel Summit", style: "espresso", tag: "PANEL 17/12", h: "Quiénes <em>participan</em>", sub: "Especialistas + agenda", trigger: "SUMMIT",
+        caption: "Conocé los temas y especialistas del Summit de Prelanzamiento del jueves 17 de diciembre a las 19 h.
+
+Sin promesas milagrosas ni recetas genéricas: medicina preventiva basada en datos reales.
+
+Anotate al pre-lanzamiento → infinia-longevity.com
+
+#longevidad #InfiniaLongevity" },
+      { id: "06", date: "11/12 · 19:30", kind: "Reel · Dra. Flor Leinado", style: "photo", img: "../assets/editorial/floor_photo.jpg", tag: "REEL · FUERZA", h: "Levantarte <em>del piso</em>", sub: "Dra. Flor Leinado", trigger: "SUMMIT",
+        caption: "Antes de preocuparte por la rutina de moda, probá sentarte en el piso y levantarte sin usar las manos.
+
+Para la Dra. Flor Leinado, fuerza y equilibrio son seguros concretos de autonomía futura.
+
+Comentá SUMMIT para sumarte gratis al 17/12.
+
+#longevidad #InfiniaLongevity" },
+      { id: "07", date: "14/12 · 13:00", kind: "Carrusel Reporte", style: "cream", orb: true, tag: "01 / 05 · REPORTE", h: "+100 <em>biomarcadores</em>", sub: "Leídos en conjunto en 14 días", trigger: "TEST",
+        caption: "El problema no es hacerse pocos estudios: es leer cada papel por separado.
+
+El 17/12 mostramos cómo se integra un reporte multisistémico real y qué decide un médico a partir de esos datos.
+
+Comentá TEST si querés recibir el acceso prioritario.
+
+#longevidad #InfiniaLongevity" },
+      { id: "08", date: "15/12 · 19:30", kind: "Reel · Adelanto Summit", style: "photo", img: "../assets/editorial/doctor_desk.jpg", tag: "ADELANTO 17/12", h: "Con datos, <em>no promesas.</em>", sub: "Faltan 48 horas", trigger: "SUMMIT",
+        caption: "Faltan 48 horas para el Summit de Prelanzamiento de Infinia.
+
+Si venís buscando ordenar tus estudios, entender tus hábitos y tener criterio médico serio, este encuentro es para vos.
+
+Comentá SUMMIT y te mandamos el link directo.
+
+#longevidad #InfiniaLongevity" },
+      { id: "09", date: "17/12 · 13:00", kind: "Estático · Hoy 19 h", style: "espresso", tag: "HOY · 19:00 ART", h: "Hoy abre <em>Infinia.</em>", sub: "19 h · Acceso por email", trigger: "SUMMIT",
+        caption: "Hoy a las 19 h estrenamos el Summit de Prelanzamiento de Infinia Longevity.
+
+Revisá tu correo o comentá SUMMIT ahora mismo para recibir el acceso gratuito antes de empezar.
+
+Anotate al pre-lanzamiento → infinia-longevity.com
+
+#longevidad #InfiniaLongevity" }
+    ];
+
+    const grid = document.getElementById("ig-grid");
+    const ins = document.getElementById("inspector");
+
+    function renderInspector(p) {
+      ins.innerHTML = `
+        <div class="ins-meta">
+          <span class="ins-pill ins-pill--gold">PIEZA #${p.id} · ${p.date}</span>
+          <span class="ins-pill">${p.kind}</span>
+          <span class="ins-pill">Paleta: ${p.style === "espresso" ? "Espresso Amanecer" : p.style === "cream" ? "Crema Piedra + Orbe" : "Fotografía Cálida Full-Bleed"}</span>
+        </div>
+        <h2>${p.h}</h2>
+        <div class="caption-box">${p.caption}</div>
+        <div class="mc-chip">
+          <span>Trigger ManyChat activo:</span>
+          <strong>Comentá «${p.trigger}» &rarr; DM automático B2C / B2B</strong>
+        </div>
+      `;
+    }
+
+    POSTS.forEach((p, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `tile tile--${p.style} ${idx === 0 ? "active" : ""}`;
+      btn.innerHTML = `
+        ${p.img ? `<img src="${p.img}" alt="" />` : ""}
+        ${p.orb ? `<span class="orb-dot"></span>` : ""}
+        <span class="tile__tag">${p.tag}</span>
+        <div>
+          <div class="tile__h">${p.h}</div>
+          <div class="tile__sub">${p.sub}</div>
+        </div>
+      `;
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tile").forEach((t) => t.classList.remove("active"));
+        btn.classList.add("active");
+        renderInspector(p);
+      });
+      grid.appendChild(btn);
+    });
+    renderInspector(POSTS[0]);
+  </script>
+</body>
+</html>

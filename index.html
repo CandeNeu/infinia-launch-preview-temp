@@ -1,126 +1,189 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es-AR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Infinia Longevity · Dec 17 Launch Visual Review Hub</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <title>Infinia Longevity · Horizonte Cálido Launch &amp; Brand Review Hub</title>
+  <link rel="stylesheet" href="shared/horizonte.css" />
   <style>
-    :root { --navy:#081d30; --green:#24352f; --cream:#f5f0ea; --paper:#eee9df; --white:#fbf9f5; --ink:#16110d; --ink-soft:#4c453e; --gold:#c8b080; --gold-stroke:#a88850; --gold-text:#6e5228; --line:rgba(22,17,13,.12); }
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{background:var(--cream);color:var(--ink);font-family:"Montserrat",sans-serif;line-height:1.55}
-    .hero{background:var(--navy);color:var(--cream);padding:46px 28px 42px;border-bottom:2px solid var(--gold)}
-    .wrap{max-width:1120px;margin:0 auto}
-    .wm{font-size:12px;letter-spacing:.28em;color:var(--gold);margin-bottom:10px}
-    .wm b{color:var(--cream)}
-    h1{font-family:"Cormorant Garamond",serif;font-size:clamp(2.2rem,4vw,3.4rem);font-weight:600;line-height:1.06;margin-bottom:12px}
-    h1 em{font-style:italic;color:var(--gold)}
-    .hero p{color:#d8d0c4;max-width:72ch;font-size:14.5px}
-    .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-    .pill{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.08em;padding:5px 10px;border-radius:999px;border:1px solid rgba(200,176,128,.38);color:var(--gold);background:rgba(255,255,255,.04)}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;padding:34px 28px 36px;max-width:1176px;margin:0 auto}
-    .card{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 10px 28px rgba(22,17,13,.06);transition:.2s ease}
-    .card:hover{transform:translateY(-3px);border-color:var(--gold-stroke)}
-    .card--green{border-top-color:var(--green)}
-    .card--gold{border-top-color:var(--gold-stroke)}
-    .tag{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.12em;color:var(--gold-text);text-transform:uppercase}
-    .card h2{font-family:"Cormorant Garamond",serif;font-size:1.75rem;color:var(--navy);line-height:1.12}
-    .card p{font-size:13.5px;color:var(--ink-soft);flex:1}
-    .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
-    .btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:5px;background:var(--navy);color:var(--cream);text-decoration:none;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.04em}
-    .btn:hover{background:#11314d}
-    .btn--ghost{background:transparent;color:var(--gold-text);border:1px solid rgba(168,136,80,.45)}
-    .btn--ghost:hover{background:rgba(200,176,128,.14)}
-    .legal-strip{max-width:1120px;margin:0 auto 24px;padding:18px 22px;background:var(--white);border:1px solid var(--line);border-radius:10px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
-    .legal-strip strong{font-size:13px;color:var(--navy)}
-    .legal-links{display:flex;flex-wrap:wrap;gap:10px}
-    .legal-links a{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--navy);text-decoration:none;padding:6px 11px;border-radius:4px;background:var(--cream);border:1px solid var(--line)}
-    .legal-links a:hover{border-color:var(--gold-stroke)}
-    .note{max-width:1120px;margin:0 auto 48px;padding:18px 22px;background:var(--paper);border:1px dashed var(--gold-stroke);border-radius:8px;font-size:13px;color:var(--ink-soft)}
-    .note strong{color:var(--navy)}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--cream); color: var(--ink); font-family: var(--font-sans); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    .hero { color: var(--cream); padding: 52px 0 48px; border-bottom: 1px solid rgba(226,190,124,.28); }
+    .hero__top { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; position: relative; z-index: 2; }
+    .hero h1 { position: relative; z-index: 2; font-family: var(--font-display); font-size: clamp(2.3rem, 4.2vw, 3.6rem); font-weight: 500; line-height: 1.05; margin-bottom: 12px; color: var(--cream); }
+    .hero h1 em { font-style: italic; color: var(--gold-light); }
+    .hero p { position: relative; z-index: 2; color: #D8CCBC; max-width: 74ch; font-size: 14.8px; }
+    .pills { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .pill { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .06em; padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(226,190,124,.34); color: var(--gold-light); background: rgba(255,255,255,.04); }
+
+    .sec-title { padding: 34px 0 14px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+    .sec-title h2 { font-family: var(--font-display); font-size: 1.9rem; font-weight: 500; color: var(--espresso); }
+    .sec-title span { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--gold-text); text-transform: uppercase; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--espresso); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 10px 28px rgba(28,22,18,.05); transition: .2s ease; }
+    .card:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .card--gold { border-top-color: var(--gold); }
+    .card--cafe { border-top-color: var(--cafe); }
+    .tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: .11em; color: var(--gold-text); text-transform: uppercase; }
+    .card h3 { font-family: var(--font-display); font-size: 1.65rem; font-weight: 500; color: var(--espresso); line-height: 1.12; }
+    .card p { font-size: 13.5px; color: var(--ink-soft); flex: 1; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border-radius: 999px; background: var(--espresso); color: var(--cream); font-family: var(--font-sans); font-size: 12px; font-weight: 600; transition: .18s; }
+    .btn:hover { background: var(--cafe); }
+    .btn--gold { background: var(--gold); color: var(--espresso); }
+    .btn--gold:hover { background: var(--gold-light); }
+    .btn--ghost { background: transparent; color: var(--espresso); border: 1px solid rgba(61,46,36,.32); }
+    .btn--ghost:hover { background: var(--espresso); color: var(--cream); }
+
+    .legal-strip { margin: 34px 0 22px; padding: 18px 22px; background: var(--white); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+    .legal-strip strong { font-size: 13px; color: var(--espresso); }
+    .legal-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .legal-links a { font-family: var(--font-mono); font-size: 11px; color: var(--espresso); padding: 6px 12px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); }
+    .legal-links a:hover { border-color: var(--gold); }
+
+    .note { margin: 0 0 54px; padding: 18px 22px; background: var(--paper); border: 1px dashed var(--gold-stroke); border-radius: 10px; font-size: 13px; color: var(--ink-soft); }
+    .note strong { color: var(--espresso); }
   </style>
 </head>
 <body>
-  <header class="hero">
+  <header class="hero hz-sunrise hz-grain">
     <div class="wrap">
-      <div class="wm"><b>INFINIA</b> LONGEVITY &middot; DEC 17 LAUNCH VISUAL REVIEW HUB</div>
-      <h1>Launch Prototypes, Emails <em>&amp; Funnel Blueprint</em></h1>
-      <p>Interactive review hub for the December 17 Summit de Prelanzamiento. All 3 landing pages include 60fps living motion, transparent specialist cutouts with real Season 1 audio clips, B2C Consumer vs. B2B Partner segmentation, complete legal footers, and the live zero-PII Behavioral Event Inspector (bottom-right pill). Dec 17 hosts and speakers remain placeholders until approved.</p>
+      <div class="hero__top">
+        <img src="shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:28px;" />
+        <span class="pill">HORIZONTE CÁLIDO · EVOLUTION A · ZERO BLUE</span>
+      </div>
+      <h1>Sitio Principal, Landings B2C/B2B, <em>Social, Emails &amp; ManyChat</em></h1>
+      <p>
+        Hub completo de revisión visual bajo la nueva dirección bloqueada <strong>Horizonte Cálido</strong> (Espresso <code>#1C1612</code> · Café Tostado <code>#3D2E24</code> · Crema Piedra <code>#F4EFE7</code> · Oro Solar <code>#C69752</code>) y sistema tipográfico <strong>Evolution A</strong> (<code>Gambetta</code> + <code>Switzer</code> + <code>Fragment Mono</code> + <code>Supreme</code>). Incluye propuesta del sitio principal con separación Pacientes vs. Partners, 6 landings standalone (3 B2C + 3 B2B), grilla social, 14 emails y 5 flujos ManyChat.
+      </p>
       <div class="pills">
-        <span class="pill">B2C vs. B2B SEGMENTATION</span>
-        <span class="pill">CUTOUTS + REAL VOICE AUDIO</span>
-        <span class="pill">2-STEP WAITLIST FORM</span>
-        <span class="pill">ZERO EM DASHES</span>
-        <span class="pill">?review=1 ANNOTATIONS</span>
+        <span class="pill">SITIO PRINCIPAL B2C + B2B</span>
+        <span class="pill">3 B2C + 3 B2B STANDALONE LPs</span>
+        <span class="pill">GRILLA SOCIAL HORIZONTE</span>
+        <span class="pill">3-TRACK EMAILS (14)</span>
+        <span class="pill">MANYCHAT FLOWS + SIMULADOR</span>
       </div>
     </div>
   </header>
 
-  <main class="grid">
-    <article class="card">
-      <span class="tag">LP-A · SQUEEZE PAGE (#6) · WARM / IG TRAFFIC</span>
-      <h2>Summit Waitlist Squeeze Page</h2>
-      <p>Photo-backed hero, 60fps live biosignal waveform, 2-step form with Consumer vs. Health Professional/Partner tagging, 5-Systems explorer, transparent cutout testimonial cards with playable Season 1 audio, mobile sticky CTA, and legal footer.</p>
-      <div class="actions">
-        <a class="btn" href="landing/index.html?utm_source=instagram&utm_medium=story&utm_campaign=lanzamiento_20261217">Open Live View &rarr;</a>
-        <a class="btn btn--ghost" href="landing/index.html?review=1">Review Mode</a>
-      </div>
-    </article>
-
-    <article class="card card--green">
-      <span class="tag">LP-B · EDITORIAL ADVERTORIAL (#1) · COLD META ADS A/B</span>
-      <h2>“Normal” Lab Ranges Article LP</h2>
-      <p>Long-form clinical journal (Cuadernos de Longevidad) with zero premature product pitch, sticky chapter rail, interactive biomarker range simulator, live 2-person CGM waveform, transparent cutout cards with playable voice clips, calm 70% scroll invite, and legal footer.</p>
-      <div class="actions">
-        <a class="btn" href="landing-b-editorial/index.html?utm_source=meta&utm_medium=paid_social&utm_campaign=lanzamiento_20261217&utm_content=editorial_test">Open Live View &rarr;</a>
-        <a class="btn btn--ghost" href="landing-b-editorial/index.html?review=1">Review Mode</a>
-      </div>
-    </article>
-
-    <article class="card">
-      <span class="tag">LP-C · ANTI-HYPE VSL (#2) · WARM RETARGETING</span>
-      <h2>90s Clinical Walkthrough VSL LP</h2>
-      <p>Interactive VSL walkthrough frame with live biosignal HUD and chapters, B2C subscription waitlist vs. B2B partner list routing, interactive 3-tab “Peek Inside an Infinia Report” preview, cutout authority cards + audio, FAQ accordion, and legal footer.</p>
-      <div class="actions">
-        <a class="btn" href="landing-c-vsl/index.html?utm_source=meta&utm_medium=retargeting&utm_campaign=lanzamiento_20261217&utm_content=vsl_test">Open Live View &rarr;</a>
-        <a class="btn btn--ghost" href="landing-c-vsl/index.html?review=1">Review Mode</a>
-      </div>
-    </article>
-
-    <article class="card card--gold">
-      <span class="tag">BOFU · 3-TRACK EMAIL ARCHITECTURE (14 EMAILS)</span>
-      <h2>Consumers, Partners &amp; General Updates</h2>
-      <p>Clean editorial HTML headers (zero stock/video stills) across 3 dedicated flows: B2C Consumers (5), B2B Potential Partners (4), and Common General Updates &amp; Countdown (5). Hook-first, zero “Hola” openers, Desktop &amp; Mobile views.</p>
-      <div class="actions">
-        <a class="btn" href="email-flows/index.html?track=consumer">B2C Consumers &rarr;</a>
-        <a class="btn btn--ghost" href="email-flows/index.html?track=partner">B2B Partners</a>
-        <a class="btn btn--ghost" href="email-flows/index.html?track=common">Common Updates</a>
-      </div>
-    </article>
-
-    <article class="card card--gold">
-      <span class="tag">0-COST EXECUTIVE VISUALIZER · VERTICAL PNG</span>
-      <h2>Vertical Funnel &amp; Outputs Plan PNG</h2>
-      <p>Full top-to-bottom portrait PNG showing every funnel stage, live LP and Email thumbnails, behavioral tracking events, 15-day execution calendar, and approval gates.</p>
-      <div class="actions">
-        <a class="btn" href="LAUNCH-FUNNEL-VISUAL-PLAN-2026-12-17.png" target="_blank">Open Vertical PNG &rarr;</a>
-      </div>
-    </article>
-  </main>
-
-  <section class="legal-strip">
-    <strong>Legal Pages (linked in every LP footer):</strong>
-    <div class="legal-links">
-      <a href="legal/privacidad.html">Política de Privacidad</a>
-      <a href="legal/terminos.html">Términos y Condiciones</a>
-      <a href="legal/aviso-medico.html">Aviso Médico</a>
+  <main class="wrap">
+    <!-- 1. MAIN WEBSITE REDESIGN PROPOSAL -->
+    <div class="sec-title">
+      <h2>01 · Sitio Principal (Propuesta Rediseño <code>www.infinia-longevity.com</code>)</h2>
+      <span>Separación explícita Pacientes vs. Profesionales</span>
     </div>
-  </section>
+    <section class="grid">
+      <article class="card card--gold">
+        <span class="tag">SITIO PRINCIPAL · DEFAULT B2C (CONSUMIDORES)</span>
+        <h3>Infinia para Personas (B2C)</h3>
+        <p>Preserva la estructura aprobada del sitio actual (6 sistemas interactivos, integraciones wearables, Test Infinia + Club/Plus/Premium, pre-lanzamiento) en paleta Horizonte Cálido + Evolution A, con divisor superior hacia Profesionales.</p>
+        <div class="actions">
+          <a class="btn btn--gold" href="main-site/index.html">Abrir Sitio B2C &rarr;</a>
+        </div>
+      </article>
+      <article class="card card--cafe">
+        <span class="tag">SITIO PRINCIPAL · DIVISIÓN B2B (PARTNERS)</span>
+        <h3>Infinia para Profesionales y Clínicas</h3>
+        <p>Estructura y comunicación B2B completamente distinta: tablero médico pre-consulta interactivo, comparativa de flujo operativo, modelos Partner y Clínicas conformes a Ley 17.132 art. 20, y solicitud de demo técnica.</p>
+        <div class="actions">
+          <a class="btn" href="main-site/partners.html">Abrir Sitio Partners B2B &rarr;</a>
+        </div>
+      </article>
+    </section>
 
-  <div class="note">
-    <strong>Preview &amp; Approval Note:</strong> Temporary visual review preview only. Nothing is published on <code>www.infinia-longevity.com</code>, <code>app.infinia-longevity.com</code>, or official Infinia channels without explicit sign-off from Candela Neumann. Use <strong>Review Mode</strong> (<code>?review=1</code>) on any landing page to reveal internal placeholder notes.
-  </div>
+    <!-- 2. LAUNCH LANDING PAGES (3 B2C + 3 STANDALONE B2B) -->
+    <div class="sec-title">
+      <h2>02 · Landing Pages de Lanzamiento (3 B2C + 3 Standalone B2B)</h2>
+      <span>Botón «¿Sos profesional?» en menú B2C · Páginas B2B independientes</span>
+    </div>
+    <section class="grid">
+      <article class="card">
+        <span class="tag">LP-A · SQUEEZE PAGE (#6) · TRÁFICO IG / TIBIO</span>
+        <h3>Summit Waitlist Squeeze</h3>
+        <p>Versión B2C enfocada 100% en consumidores (con botón «¿Sos profesional?» en el menú) + versión B2B standalone con arquitectura clara para médicos y directores de clínica.</p>
+        <div class="actions">
+          <a class="btn btn--gold" href="landing/index.html?utm_source=instagram&utm_medium=story">LP-A · B2C &rarr;</a>
+          <a class="btn" href="landing-b2b/index.html">LP-A · B2B Standalone</a>
+          <a class="btn btn--ghost" href="landing/index.html?review=1">Review</a>
+        </div>
+      </article>
+
+      <article class="card card--cafe">
+        <span class="tag">LP-B · EDITORIAL (#1) · META ADS FRÍO A/B</span>
+        <h3>Artículo «Normal vs. Óptimo»</h3>
+        <p>Versión B2C (*Cuadernos de Longevidad*) con simulador de biomarcadores y CGM en vivo + versión B2B (*Monografía Clínica*) con calculadora interactiva de horas clínicas ahorradas.</p>
+        <div class="actions">
+          <a class="btn btn--gold" href="landing-b-editorial/index.html?utm_source=meta&utm_medium=paid_social">LP-B · B2C &rarr;</a>
+          <a class="btn" href="landing-b-editorial-b2b/index.html">LP-B · B2B Standalone</a>
+          <a class="btn btn--ghost" href="landing-b-editorial/index.html?review=1">Review</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">LP-C · ANTI-HYPE VSL (#2) · RETARGETING</span>
+        <h3>90s Clinical Walkthrough VSL</h3>
+        <p>Versión B2C con walkthrough de reporte y biosignal HUD + versión B2B standalone con demo interactiva del Portal Médico en 3 capítulos y matriz de encaje profesional.</p>
+        <div class="actions">
+          <a class="btn btn--gold" href="landing-c-vsl/index.html?utm_source=meta&utm_medium=retargeting">LP-C · B2C &rarr;</a>
+          <a class="btn" href="landing-c-vsl-b2b/index.html">LP-C · B2B Standalone</a>
+          <a class="btn btn--ghost" href="landing-c-vsl/index.html?review=1">Review</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- 3. SOCIAL GRID, EMAIL FLOWS & MANYCHAT -->
+    <div class="sec-title">
+      <h2>03 · Social Media Grid, Email Flows &amp; ManyChat Automation</h2>
+      <span>Sistema completo TOFU · MOFU · BOFU</span>
+    </div>
+    <section class="grid">
+      <article class="card card--gold">
+        <span class="tag">INSTAGRAM FEED + STORIES · HORIZONTE CÁLIDO</span>
+        <h3>Grilla Social 9-Post &amp; Stories</h3>
+        <p>Vista interactiva del perfil @infinialongevity con fotografía cálida full-bleed, placas Espresso Amanecer y Crema + Orbe Solar, copys listos, triggers ManyChat y 3 secuencias de Stories.</p>
+        <div class="actions">
+          <a class="btn btn--gold" href="social-grid/index.html">Abrir Social Grid &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card card--gold">
+        <span class="tag">AUTOMATIZACIÓN DM · 5 FLUJOS + SIMULADOR IG</span>
+        <h3>ManyChat Flows (B2C + B2B)</h3>
+        <p>5 flujos completos listos para cargar en ManyChat: Comment-to-DM (<code>SUMMIT</code>/<code>INFO</code>), Story Poll Reply, Keyword <code>TEST/PRECIO</code>, Recordatorios Show-Up 24h/1h y Fast-Track Profesional (<code>PARTNER</code>) con simulador interactivo.</p>
+        <div class="actions">
+          <a class="btn btn--gold" href="manychat-flows/index.html">Abrir ManyChat Flows &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card card--cafe">
+        <span class="tag">BOFU · 3 TRACKS DE EMAIL (14 CORREOS)</span>
+        <h3>Email Flows (Horizonte Cálido)</h3>
+        <p>Visualizador Desktop/Mobile actualizado a Espresso, Crema Piedra y Gambetta: Consumers B2C (5), Partners B2B (4) y Actualizaciones / Cuenta Regresiva (5).</p>
+        <div class="actions">
+          <a class="btn" href="email-flows/index.html?track=consumer">B2C Consumers &rarr;</a>
+          <a class="btn btn--ghost" href="email-flows/index.html?track=partner">B2B Partners</a>
+          <a class="btn btn--ghost" href="email-flows/index.html?track=common">Countdown</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="legal-strip">
+      <strong>Páginas Legales y Visual Plan (Horizonte Cálido):</strong>
+      <div class="legal-links">
+        <a href="legal/privacidad.html">Política de Privacidad</a>
+        <a href="legal/terminos.html">Términos y Condiciones</a>
+        <a href="legal/aviso-medico.html">Aviso Médico</a>
+        <a href="visual-plan/board-vertical.html">Funnel Board HTML</a>
+      </div>
+    </section>
+
+    <div class="note">
+      <strong>Nota de Revisión y Aprobación:</strong> Entorno temporal de propuesta visual (<code>Horizonte Cálido + Evolution A</code>). Ningún cambio se aplica sobre <code>www.infinia-longevity.com</code>, <code>app.infinia-longevity.com</code> ni canales oficiales sin aprobación explícita de <strong>Candela Neumann (COO)</strong>.
+    </div>
+  </main>
 </body>
 </html>
