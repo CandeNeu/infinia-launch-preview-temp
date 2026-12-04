@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es-AR" data-lp-variant="lp_a_squeeze">
 <head>
+  <script src="../shared/demo.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Infinia Longevity · Prelanzamiento 17 de diciembre</title>
@@ -152,7 +153,7 @@
     <div class="container launch-bar__in">
       <div class="launch-bar__meta">
         <span class="pulse" aria-hidden="true"></span>
-        <span>MÁS TIEMPO SIENDO VOS &middot; SUMMIT 17 DE DICIEMBRE &middot; +100 BIOMARCADORES · 14 DÍAS · UN MÉDICO</span>
+        <span>SUMMIT DE PRELANZAMIENTO &middot; 17 DE DICIEMBRE</span>
       </div>
       <div class="cd" aria-live="polite">
         <span><strong data-cd="days">--</strong>d</span> :
@@ -165,7 +166,7 @@
 
   <header class="header">
     <div class="container header__in">
-      <a href="../index.html" class="hz-logo"><img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:26px;" /></a>
+      <a href="../main-site/index.html" class="hz-logo"><img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:26px;" /></a>
       <nav class="nav">
         <a href="#problema">Por qué importa</a>
         <a href="#sistemas">Los 5 sistemas</a>
@@ -183,7 +184,7 @@
         <div>
           <h1>Tus análisis dicen &ldquo;normal&rdquo;.<br /><em>Tu biología cuenta otra historia.</em></h1>
           <p class="hero__sub">
-            El <strong>17 de diciembre</strong> abrimos Infinia con un encuentro virtual gratuito. Recibí antes nuestra serie breve por mail sobre protocolos personalizados y asegurá tu lugar primero.
+            El <strong>17 de diciembre</strong> es el Summit de prelanzamiento de Infinia. Es online, gratuito y va a tener una <strong>preventa exclusiva</strong>.
           </p>
 
           <div class="telemetry-strip spot-card">
@@ -206,19 +207,21 @@
               <img src="../assets/cutouts/sol-attie.png" alt="" />
               <img src="../assets/cutouts/pablo-de-caso.png" alt="" />
             </div>
-            <p>Online y sin costo · Anfitrión y panel del 17/12 anunciados próximamente.</p>
+            <p>Online y sin costo. En la primera edición participaron estos cuatro especialistas.</p>
           </div>
         </div>
 
         <aside class="card spot-card" data-no-tilt data-smart-form id="lista-espera" data-track-section="form">
           <h2>Reservá tu lugar gratis</h2>
-          <p>En 10 segundos. Elegí tu perfil para recibir la serie previa adecuada y el acceso del 17/12.</p>
+          <p>Te mandamos por mail el acceso al Summit del 17/12.</p>
 
-          <form class="form" novalidate>
+          <form class="form" novalidate data-endpoint="/api/prelaunch/register">
             <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" />
             <div class="field"><label for="a-name">Nombre</label><input id="a-name" name="firstName" type="text" placeholder="Tu nombre" required /></div>
+            <div class="field"><label for="a-last">Apellido</label><input id="a-last" name="lastName" type="text" placeholder="Tu apellido" autocomplete="family-name" required /></div>
             <div class="field"><label for="a-email">Email</label><input id="a-email" name="email" type="email" placeholder="nombre@ejemplo.com" required /></div>
-            <label class="check"><input type="checkbox" name="consent" required /><span>Acepto recibir por mail la serie previa y el acceso al 17/12 según la <a href="../legal/privacidad.html" style="color:var(--gold);text-decoration:underline;">Política de Privacidad</a>.</span></label>
+            <div class="field"><label for="a-phone">WhatsApp · opcional</label><input id="a-phone" name="phone" type="tel" placeholder="+54 9 11 ..." autocomplete="tel" /></div>
+            <label class="check"><input type="checkbox" name="consent" required /><span>Acepto recibir por mail el acceso al Summit, la preventa y novedades de Infinia, según la <a href="../legal/privacidad.html" style="color:var(--gold);text-decoration:underline;">Política de Privacidad</a>.</span></label>
             <p class="form-err" hidden></p>
             <button type="submit" class="btn btn--gold btn--full" data-track-cta="hero_form_submit">Reservar mi lugar gratis &rarr;</button>
             <p class="foot-note">Sin costo ni spam. Podés darte de baja cuando quieras.</p>
@@ -228,13 +231,9 @@
             <span class="step2-badge">LISTA DE ESPERA CONFIRMADA</span>
             <h3 style="font-family:'Gambetta',serif;font-size:1.9rem;color:#F4EFE7;">Ya estás adentro.</h3>
             <p class="step2-msg" style="font-size:13.5px;color:#dfd7cb;"></p>
-            <div class="step2-wa-row">
-              <input type="tel" name="step2Whatsapp" placeholder="WhatsApp opcional (aviso 30 min antes)" />
-              <button type="button" class="step2-btn step2-btn--gold" data-wa-save>Avisarme</button>
-            </div>
             <div class="step2-actions">
               <button type="button" class="step2-btn" data-ics-btn>Agendar 17/12 (.ics)</button>
-              <a class="step2-btn" href="https://wa.me/?text=Me%20anot%C3%A9%20al%20encuentro%20gratuito%20de%20Infinia%20Longevity%20del%2017%20de%20diciembre.%20Te%20paso%20el%20link%3A%20https%3A%2F%2Fwww.infinia-longevity.com" target="_blank" rel="noopener" data-track-cta="whatsapp_share_click">Invitar por WhatsApp</a>
+              <a class="step2-btn" href="https://wa.me/?text=Me%20anot%C3%A9%20al%20Summit%20de%20prelanzamiento%20de%20Infinia%20Longevity%20del%2017%20de%20diciembre.%20Te%20paso%20el%20link%3A%20https%3A%2F%2Fwww.infinia-longevity.com" target="_blank" rel="noopener" data-track-cta="whatsapp_share_click">Invitar por WhatsApp</a>
               <button type="button" class="step2-btn" data-reset-btn>Nuevo registro</button>
             </div>
           </div>
@@ -384,17 +383,39 @@
         </div>
 
         <div class="endcard-stamp reveal">
-          <div class="endcard-stamp__line">Con datos, no con promesas.</div>
-          <div class="endcard-stamp__meta">INFINIA LONGEVITY &middot; NUEVA EDICIÓN: JUEVES 17 DE DICIEMBRE (ELENCO ANUNCIADO PRÓXIMAMENTE)</div>
+          <div class="endcard-stamp__meta">INFINIA LONGEVITY &middot; NUEVA EDICIÓN: JUEVES 17 DE DICIEMBRE</div>
         </div>
-        <p class="review-only" style="margin-top:12px;font-family:'Fragment Mono',monospace;font-size:11px;color:#E2BE7C;">[REVIEW MODE: anfitrión/a y especialistas del 17/12 sin definir; conectar endpoint real antes de pautar.]</p>
+      </div>
+    </section>
+
+    <section class="sec sec--dark" id="profesionales" data-track-section="profesionales">
+      <div class="container" style="max-width:760px;">
+        <aside class="card" data-smart-form data-no-tilt>
+          <h2>¿Sos profesional de la salud?</h2>
+          <p>Si te interesa ofrecer Infinia a tus pacientes, dejanos tus datos y te contactamos. <a href="../main-site/profesionales.html" style="color:var(--gold);text-decoration:underline;">Conocé cómo ser partner Infinia</a></p>
+          <form class="form" novalidate data-endpoint="/api/prelaunch/register" data-ok-title="Recibimos tus datos." data-ok-msg="Te vamos a contactar para contarte cómo ofrecer Infinia a tus pacientes.">
+            <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" />
+            <div class="field"><label for="p-name">Nombre</label><input id="p-name" name="firstName" type="text" placeholder="Tu nombre" autocomplete="given-name" required /></div>
+            <div class="field"><label for="p-last">Apellido</label><input id="p-last" name="lastName" type="text" placeholder="Tu apellido" autocomplete="family-name" required /></div>
+            <div class="field"><label for="p-email">Email</label><input id="p-email" name="email" type="email" placeholder="nombre@ejemplo.com" autocomplete="email" required /></div>
+            <div class="field"><label for="p-phone">WhatsApp · opcional</label><input id="p-phone" name="phone" type="tel" placeholder="+54 9 11 ..." autocomplete="tel" /></div>
+            <div data-partner-picker></div>
+            <label class="check"><input type="checkbox" name="consent" required /><span>Acepto que Infinia me contacte, según la <a href="../legal/privacidad.html" style="color:var(--gold);text-decoration:underline;">Política de Privacidad</a>.</span></label>
+            <p class="form-err" hidden></p>
+            <button type="submit" class="btn btn--gold btn--full" data-track-cta="profesionales_form_submit">Quiero ser partner Infinia &rarr;</button>
+          </form>
+          <div class="step2-card" hidden>
+            <h3 style="font-family:'Gambetta',serif;font-size:1.9rem;color:#F4EFE7;"></h3>
+            <p class="step2-msg" style="font-size:13.5px;color:#dfd7cb;"></p>
+          </div>
+        </aside>
       </div>
     </section>
 
     <section class="sec sec--navy" id="final-cta" data-track-section="final_cta">
       <div class="container reveal">
         <h2 style="font-family:'Gambetta',serif;font-size:clamp(2.2rem,4vw,3.3rem);font-weight:500;line-height:1.06;">
-          Precisión para el resto de tu vida.<br /><em style="color:var(--gold);">Guardá tu lugar para el 17 de diciembre.</em>
+          Guardá tu lugar en el Summit y accedé a la <em style="color:var(--gold);">preventa exclusiva.</em>
         </h2>
         <div class="final-cd">
           <div class="fc"><strong data-cd="days">--</strong><span>Días</span></div>
@@ -429,6 +450,7 @@
 
   <script src="../shared/analytics.js"></script>
   <script src="../shared/motion.js"></script>
+  <script src="../shared/partner.js"></script>
   <script src="../shared/ui.js"></script>
   <script>
     const LAUNCH_TS = new Date("2026-12-17T19:00:00-03:00").getTime();

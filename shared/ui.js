@@ -93,13 +93,19 @@
     });
 
     if (form) {
-      form.addEventListener("submit", (e) => {
+      form.addEventListener("submit", async (e) => {
         e.preventDefault();
         if (errEl) errEl.hidden = true;
         const d = new FormData(form);
         const firstName = String(d.get("firstName") || "").trim();
         const email = String(d.get("email") || "").trim().toLowerCase();
         const consent = Boolean(d.get("consent"));
+        const endpoint = form.getAttribute("data-endpoint");
+        const lastName = String(d.get("lastName") || "").trim();
+        if (form.querySelector('[name="lastName"]') && !lastName) {
+          if (errEl) { errEl.textContent = "Completá tu apellido."; errEl.hidden = false; }
+          return;
+        }
         const partnerRole = segment === "b2b_partner" && roleSelect ? roleSelect.value : null;
 
         if (!firstName || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !consent) {
@@ -121,6 +127,37 @@
           consent: true,
           ...(window.InfiniaAnalytics ? window.InfiniaAnalytics.getAttribution() : {}),
         };
+        // Registro real: solo muestra la confirmación si el servidor guardó los datos.
+        if (endpoint) {
+          const btn = form.querySelector('[type="submit"]');
+          if (btn) btn.disabled = true;
+          try {
+            const at = window.InfiniaAnalytics ? window.InfiniaAnalytics.getAttribution() : {};
+            const res = await fetch(endpoint, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                firstName, lastName, email, consent: true,
+                phone: String(d.get("phone") || "").trim() || null,
+                company: String(d.get("company") || ""),
+                source: at.source || null, medium: at.medium || null, campaign: at.campaign || null,
+                content: form.getAttribute("data-content") || at.content || null, term: at.term || null, referrer: at.referrer || null,
+              }),
+            });
+            if (!res.ok) {
+              const out = await res.json().catch(() => ({}));
+              throw new Error(out.error || "");
+            }
+          } catch (err) {
+            if (errEl) {
+              errEl.textContent = (err && err.message && err.name === "Error" && err.message) || "No pudimos anotarte. Probá de nuevo en un momento.";
+              errEl.hidden = false;
+            }
+            return;
+          } finally {
+            if (btn) btn.disabled = false;
+          }
+        }
         try {
           sessionStorage.setItem("infinia_last_lead", JSON.stringify(payload));
         } catch (_) {}
@@ -144,12 +181,17 @@
           if (badge) {
             badge.textContent = segment === "b2b_partner"
               ? "LISTA PROFESIONAL / PARTNER CONFIRMADA"
-              : "LISTA DE ESPERA B2C CONFIRMADA";
+              : "LUGAR RESERVADO";
           }
-          if (msg) {
+          const okMsg = form.getAttribute("data-ok-msg");
+          const okTitle = step2.querySelector("h3");
+          if (okMsg && okTitle) okTitle.textContent = form.getAttribute("data-ok-title") || "Listo.";
+          if (msg && okMsg) {
+            msg.textContent = okMsg;
+          } else if (msg) {
             msg.innerHTML = segment === "b2b_partner"
               ? `Gracias, <strong>${firstName.replace(/[<>]/g, "")}</strong>. Reservamos tu lugar para el 17/12 y te etiquetamos en el carril de <strong>Profesionales y Partners</strong> (${email}).`
-              : `Gracias, <strong>${firstName.replace(/[<>]/g, "")}</strong>. Quedaste en la <strong>lista prioritaria de consumidores</strong> para el 17/12 y la apertura del programa (${email}).`;
+              : `Gracias, <strong>${firstName.replace(/[<>]/g, "")}</strong>. Reservamos tu lugar para el 17/12. Te escribimos a <strong>${email.replace(/[<>]/g, "")}</strong>.`;
           }
         }
       });

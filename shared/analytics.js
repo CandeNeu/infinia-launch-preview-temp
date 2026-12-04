@@ -66,6 +66,9 @@
   const attribution = getAttribution();
   const deviceCtx = getDeviceContext();
   const sessionEvents = [];
+  let drawerOpen = false;
+  let pillBtn = null;
+  let drawerEl = null;
 
   function track(eventName, props = {}) {
     const eventId = `ev_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
@@ -202,12 +205,9 @@
 
   // 7. Collapsible Live Event Inspector (hidden in headless screenshot mode via ?capture=1)
   const isCaptureMode = new URLSearchParams(window.location.search).get("capture") === "1";
-  let drawerOpen = false;
-  let pillBtn = null;
-  let drawerEl = null;
 
   function initDebugUI() {
-    if (isCaptureMode) return;
+    if (isCaptureMode || new URLSearchParams(window.location.search).get("debug") !== "1") return; // panel interno: solo con ?debug=1
     const style = document.createElement("style");
     style.textContent = `
       .inf-trk-pill{position:fixed;right:16px;bottom:16px;z-index:9999;background:#081d30;color:#f5f0ea;border:1px solid rgba(200,176,128,.55);border-radius:999px;padding:8px 14px;font:500 11.5px/1 "IBM Plex Mono",monospace;letter-spacing:.06em;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.28);display:flex;align-items:center;gap:8px}

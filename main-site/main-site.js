@@ -511,7 +511,7 @@
 
 
 
-/* Preview pre-launch form handler (local preview only — no external POST) */
+/* Pre-launch form: posts to the endpoint and only confirms when the server stored the data */
 (function () {
   var form = document.getElementById('prelaunchForm');
   var status = document.getElementById('prelaunchStatus');
@@ -537,12 +537,30 @@
       if (status) status.textContent = 'Marcá la casilla para aceptar recibir novedades del pre-lanzamiento.';
       return;
     }
+    var q = new URLSearchParams(location.search);
+    var btn = form.querySelector('[type="submit"]');
+    if (btn) btn.disabled = true;
     if (status) status.textContent = '';
-    form.hidden = true;
-    if (after) {
-      after.hidden = false;
-      after.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
+    fetch(form.getAttribute('data-endpoint'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        firstName: first, lastName: last, email: email, consent: true,
+        phone: (form.elements.phone && form.elements.phone.value || '').trim() || null,
+        company: form.elements.company ? form.elements.company.value : '',
+        source: q.get('utm_source'), medium: q.get('utm_medium'), campaign: q.get('utm_campaign'),
+        content: q.get('utm_content'), term: q.get('utm_term'), referrer: document.referrer.slice(0, 500) || null
+      })
+    }).then(function (res) {
+      if (!res.ok) throw new Error();
+      form.hidden = true;
+      if (after) {
+        after.hidden = false;
+        after.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }).catch(function () {
+      if (status) status.textContent = 'No pudimos anotarte. Probá de nuevo en un momento.';
+    }).then(function () { if (btn) btn.disabled = false; });
   });
 })();
 
