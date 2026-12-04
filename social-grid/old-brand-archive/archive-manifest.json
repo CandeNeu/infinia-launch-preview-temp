@@ -1,0 +1,2961 @@
+{
+  "generated_at": "2026-12-04",
+  "summary": {
+    "published_ig_thumbnails": 58,
+    "scheduled_contenido_reels": 18,
+    "scheduled_contenido_posts_carousels_li": 27,
+    "legacy_video_edits": 66,
+    "legacy_statics_carousels": 60,
+    "educational_3d_videos": 7,
+    "clean_speaker_portraits": 9,
+    "total_extracted_entries": 236
+  },
+  "published_ig": [
+    {
+      "id": "ig-DaT06xlDL15",
+      "fecha": "2026-07-02",
+      "hora": "20:58",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Cada día tu cuerpo cambia. La buena noticia es que gran parte se puede",
+      "url": "https://www.instagram.com/p/DaT06xlDL15/",
+      "metricas": {
+        "alcance": 152,
+        "likes": 3,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DaT06xlDL15-49fd39a4.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-02_image_ig-DaT06xlDL15.jpg"
+    },
+    {
+      "id": "ig-DaT0pL9iWKw",
+      "fecha": "2026-07-02",
+      "hora": "20:56",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Tu metabolismo, tu sueño, tu fuerza, tu recuperación... todo deja seña",
+      "url": "https://www.instagram.com/p/DaT0pL9iWKw/",
+      "metricas": {
+        "alcance": 142,
+        "likes": 3,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DaT0pL9iWKw-5a756ec7.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-02_image_ig-DaT0pL9iWKw.jpg"
+    },
+    {
+      "id": "ig-DaTxoJPFwqO",
+      "fecha": "2026-07-02",
+      "hora": "20:30",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "La mayoría toma decisiones de salud a ciegas. Nosotros las convertimos",
+      "url": "https://www.instagram.com/p/DaTxoJPFwqO/",
+      "metricas": {
+        "alcance": 133,
+        "likes": 4,
+        "comentarios": 0,
+        "guardados": 1,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DaTxoJPFwqO-bd1fab98.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-02_image_ig-DaTxoJPFwqO.jpg"
+    },
+    {
+      "id": "ig-DaTy78GjWSL",
+      "fecha": "2026-07-02",
+      "hora": "20:41",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "La mayoría de la gente sabe más de los números de su auto que de los d",
+      "url": "https://www.instagram.com/p/DaTy78GjWSL/",
+      "metricas": {
+        "alcance": 143,
+        "likes": 2,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DaTy78GjWSL-1e5c9154.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-02_image_ig-DaTy78GjWSL.jpg"
+    },
+    {
+      "id": "ig-DaTyF4plHjG",
+      "fecha": "2026-07-02",
+      "hora": "20:34",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Un dato que sorprende: la fuerza de tu agarre predice tu longevidad me",
+      "url": "https://www.instagram.com/p/DaTyF4plHjG/",
+      "metricas": {
+        "alcance": 147,
+        "likes": 3,
+        "comentarios": 0,
+        "guardados": 2,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DaTyF4plHjG-7e72c3ce.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-02_image_ig-DaTyF4plHjG.jpg"
+    },
+    {
+      "id": "ig-DaVWqXCEkbb",
+      "fecha": "2026-07-03",
+      "hora": "11:13",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "El 80% de las enfermedades crónicas se vinculan a factores de riesgo m",
+      "url": "https://www.instagram.com/p/DaVWqXCEkbb/",
+      "metricas": {
+        "alcance": 168,
+        "likes": 7,
+        "comentarios": 0,
+        "guardados": 1,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DaVWqXCEkbb-0de83c7c.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-03_image_ig-DaVWqXCEkbb.jpg"
+    },
+    {
+      "id": "ig-DadC3FaEV9y",
+      "fecha": "2026-07-06",
+      "hora": "10:53",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Sueño, glucosa, estrés, fuerza, oxígeno… y muchas más.",
+      "url": "https://www.instagram.com/p/DadC3FaEV9y/",
+      "metricas": {
+        "alcance": 183,
+        "likes": 5,
+        "comentarios": 0,
+        "guardados": 1,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DadC3FaEV9y-3366fa19.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-06_image_ig-DadC3FaEV9y.jpg"
+    },
+    {
+      "id": "ig-DadDAoMDbtr",
+      "fecha": "2026-07-06",
+      "hora": "10:55",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Cada comida mueve tu glucosa, tu energía y tu recuperación, pero le pr",
+      "url": "https://www.instagram.com/p/DadDAoMDbtr/",
+      "metricas": {
+        "alcance": 192,
+        "likes": 5,
+        "comentarios": 0,
+        "guardados": 1,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DadDAoMDbtr-24a9315c.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-06_image_ig-DadDAoMDbtr.jpg"
+    },
+    {
+      "id": "ig-DadDKIkG4qL",
+      "fecha": "2026-07-06",
+      "hora": "10:56",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Un número solo no dice nada. \"Normal\" en un análisis no siempre es ópt",
+      "url": "https://www.instagram.com/p/DadDKIkG4qL/",
+      "metricas": {
+        "alcance": 197,
+        "likes": 5,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DadDKIkG4qL-33eaccba.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-06_image_ig-DadDKIkG4qL.jpg"
+    },
+    {
+      "id": "ig-DadDfKeFapp",
+      "fecha": "2026-07-06",
+      "hora": "10:59",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Un valor suelto te asusta o te tranquiliza de más. El diagnóstico comp",
+      "url": "https://www.instagram.com/p/DadDfKeFapp/",
+      "metricas": {
+        "alcance": 194,
+        "likes": 6,
+        "comentarios": 0,
+        "guardados": 1,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DadDfKeFapp-70dc8071.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-06_image_ig-DadDfKeFapp.jpg"
+    },
+    {
+      "id": "ig-DadDta1j5he",
+      "fecha": "2026-07-06",
+      "hora": "11:01",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Solo 1 de cada 8 adultos tiene todos sus marcadores metabólicos en ran",
+      "url": "https://www.instagram.com/p/DadDta1j5he/",
+      "metricas": {
+        "alcance": 206,
+        "likes": 6,
+        "comentarios": 0,
+        "guardados": 2,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DadDta1j5he-dabeb6ce.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-06_image_ig-DadDta1j5he.jpg"
+    },
+    {
+      "id": "ig-DadEOnBGFD9",
+      "fecha": "2026-07-06",
+      "hora": "11:05",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "El calendario cuenta los años que pasaron. Tus marcadores cuentan cómo",
+      "url": "https://www.instagram.com/p/DadEOnBGFD9/",
+      "metricas": {
+        "alcance": 198,
+        "likes": 8,
+        "comentarios": 0,
+        "guardados": 6,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DadEOnBGFD9-fea505cc.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-07-06_image_ig-DadEOnBGFD9.jpg"
+    },
+    {
+      "id": "ig-DeKf3XBskx7",
+      "fecha": "2026-10-06",
+      "hora": "16:08",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Por lo menos 12 horas de ayuno.",
+      "url": "https://www.instagram.com/reel/DeKf3XBskx7/",
+      "metricas": {
+        "alcance": 4150,
+        "vistas": 5692,
+        "likes": 84,
+        "comentarios": 2,
+        "guardados": 18,
+        "compartidos": 6
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeKf3XBskx7-3b929ec5.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-06_reel_ig-DeKf3XBskx7.jpg"
+    },
+    {
+      "id": "ig-DeM2Ixvjb6K",
+      "fecha": "2026-10-07",
+      "hora": "14:00",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Dormir 8 horas no es lo mismo que dormir bien. La calidad también se l",
+      "url": "https://www.instagram.com/p/DeM2Ixvjb6K/",
+      "metricas": {
+        "alcance": 260,
+        "likes": 3,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeM2Ixvjb6K-c5a31cd8.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-07_image_ig-DeM2Ixvjb6K.jpg"
+    },
+    {
+      "id": "ig-DeNYgsfnCN1",
+      "fecha": "2026-10-07",
+      "hora": "19:01",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Un análisis es una foto. Un dispositivo inteligente, una película.",
+      "url": "https://www.instagram.com/reel/DeNYgsfnCN1/",
+      "metricas": {
+        "alcance": 483,
+        "vistas": 748,
+        "likes": 14,
+        "comentarios": 0,
+        "guardados": 3,
+        "compartidos": 2
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeNYgsfnCN1-28145350.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-07_reel_ig-DeNYgsfnCN1.jpg"
+    },
+    {
+      "id": "ig-DePLPkkHDIM",
+      "fecha": "2026-10-08",
+      "hora": "11:43",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "La medición dura 2 semanas intensivas. Después, un médico te explica l",
+      "url": "https://www.instagram.com/p/DePLPkkHDIM/",
+      "metricas": {
+        "alcance": 106,
+        "likes": 7,
+        "comentarios": 0,
+        "guardados": 1,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DePLPkkHDIM-fba52dc2.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-08_image_ig-DePLPkkHDIM.jpg"
+    },
+    {
+      "id": "ig-DePvgw3DB5_",
+      "fecha": "2026-10-08",
+      "hora": "17:00",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "La respuesta de glucosa es individual y depende del contexto. El mismo",
+      "url": "https://www.instagram.com/reel/DePvgw3DB5_/",
+      "metricas": {
+        "alcance": 15929,
+        "vistas": 25343,
+        "likes": 451,
+        "comentarios": 10,
+        "guardados": 109,
+        "compartidos": 153
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DePvgw3DB5_-e7f6ddbb.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-08_reel_ig-DePvgw3DB5_.jpg"
+    },
+    {
+      "id": "ig-DeR4ldIEdVW",
+      "fecha": "2026-10-09",
+      "hora": "12:58",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Después de las mediciones, un médico te explica los resultados y un he",
+      "url": "https://www.instagram.com/p/DeR4ldIEdVW/",
+      "metricas": {
+        "alcance": 154,
+        "likes": 6,
+        "comentarios": 0,
+        "guardados": 1,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeR4ldIEdVW-62577fa3.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-09_image_ig-DeR4ldIEdVW.jpg"
+    },
+    {
+      "id": "ig-DeSUWYlAeYs",
+      "fecha": "2026-10-09",
+      "hora": "17:01",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Para el Dr. Pablo De Caso, reumatólogo, cuidar el músculo es cuidar ta",
+      "url": "https://www.instagram.com/reel/DeSUWYlAeYs/",
+      "metricas": {
+        "alcance": 2971,
+        "vistas": 4750,
+        "likes": 251,
+        "comentarios": 21,
+        "guardados": 26,
+        "compartidos": 38
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeSUWYlAeYs-be4e7955.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-09_reel_ig-DeSUWYlAeYs.jpg"
+    },
+    {
+      "id": "ig-DeXIecuiIdn",
+      "fecha": "2026-10-11",
+      "hora": "13:53",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Un análisis de sangre en ayunas muestra un instante. Un monitor contin",
+      "url": "https://www.instagram.com/p/DeXIecuiIdn/",
+      "metricas": {
+        "alcance": 306,
+        "likes": 6,
+        "comentarios": 0,
+        "guardados": 1,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeXIecuiIdn-bae2e7fb.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-11_image_ig-DeXIecuiIdn.jpg"
+    },
+    {
+      "id": "ig-DeXyjYrAU-p",
+      "fecha": "2026-10-11",
+      "hora": "20:01",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "La genética no es un destino. Conocerla es importante, pero más import",
+      "url": "https://www.instagram.com/reel/DeXyjYrAU-p/",
+      "metricas": {
+        "alcance": 26247,
+        "vistas": 33361,
+        "likes": 556,
+        "comentarios": 9,
+        "guardados": 126,
+        "compartidos": 201
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeXyjYrAU-p-1606919c.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-11_reel_ig-DeXyjYrAU-p.jpg"
+    },
+    {
+      "id": "ig-DeZZfC6gbuY",
+      "fecha": "2026-10-12",
+      "hora": "11:00",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Un reloj inteligente, un medidor de glucosa y paneles de longevidad. D",
+      "url": "https://www.instagram.com/p/DeZZfC6gbuY/",
+      "metricas": {
+        "alcance": 118,
+        "likes": 2,
+        "comentarios": 1,
+        "guardados": 0,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeZZfC6gbuY-3e169413.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-12_image_ig-DeZZfC6gbuY.jpg"
+    },
+    {
+      "id": "ig-DeaeKBqCUyA",
+      "fecha": "2026-10-12",
+      "hora": "21:00",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "La pirámide nutricional que conocías ya no es la misma. Las nuevas guí",
+      "url": "https://www.instagram.com/reel/DeaeKBqCUyA/",
+      "metricas": {
+        "alcance": 2199,
+        "vistas": 2803,
+        "likes": 42,
+        "comentarios": 4,
+        "guardados": 5,
+        "compartidos": 8
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeaeKBqCUyA-97944d96.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-12_reel_ig-DeaeKBqCUyA.jpg"
+    },
+    {
+      "id": "ig-Dec4o7WCo9O",
+      "fecha": "2026-10-13",
+      "hora": "19:30",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Un número que cambia latido a latido y dice más de tu estrés de lo que",
+      "url": "https://www.instagram.com/reel/Dec4o7WCo9O/",
+      "metricas": {
+        "alcance": 1925,
+        "vistas": 2236,
+        "likes": 26,
+        "comentarios": 0,
+        "guardados": 3,
+        "compartidos": 3
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-Dec4o7WCo9O-ab73f2b8.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-13_reel_ig-Dec4o7WCo9O.jpg"
+    },
+    {
+      "id": "ig-DeckaQGlg3f",
+      "fecha": "2026-10-13",
+      "hora": "16:33",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "El VO2 máx mide cuánto oxígeno puede usar tu cuerpo cuando se esfuerza",
+      "url": "https://www.instagram.com/p/DeckaQGlg3f/",
+      "metricas": {
+        "alcance": 104,
+        "likes": 3,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeckaQGlg3f-1d64752d.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-13_image_ig-DeckaQGlg3f.jpg"
+    },
+    {
+      "id": "ig-DefB5-6FBX7",
+      "fecha": "2026-10-14",
+      "hora": "15:29",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Medirte es el primer paso. Lo que cambia tus hábitos es lo que viene d",
+      "url": "https://www.instagram.com/p/DefB5-6FBX7/",
+      "metricas": {
+        "alcance": 79,
+        "likes": 3,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DefB5-6FBX7-4660f83b.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-14_image_ig-DefB5-6FBX7.jpg"
+    },
+    {
+      "id": "ig-Defdcw8ktxg",
+      "fecha": "2026-10-14",
+      "hora": "19:31",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Los 40 y los 50 son los años del auge profesional. Y justo ahí es cuan",
+      "url": "https://www.instagram.com/reel/Defdcw8ktxg/",
+      "metricas": {
+        "alcance": 3019,
+        "vistas": 4548,
+        "likes": 213,
+        "comentarios": 7,
+        "guardados": 20,
+        "compartidos": 21
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-Defdcw8ktxg-16b1dbe9.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-14_reel_ig-Defdcw8ktxg.jpg"
+    },
+    {
+      "id": "ig-DehVmmEm7-Z",
+      "fecha": "2026-10-15",
+      "hora": "13:00",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Paneles de longevidad, un test cardiopulmonar para medir la capacidad ",
+      "url": "https://www.instagram.com/p/DehVmmEm7-Z/",
+      "metricas": {
+        "alcance": 128,
+        "likes": 4,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DehVmmEm7-Z-85700480.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-15_image_ig-DehVmmEm7-Z.jpg"
+    },
+    {
+      "id": "ig-DeiCQgHDEVZ",
+      "fecha": "2026-10-15",
+      "hora": "19:30",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Somos la única especie que cree que durmiendo menos llega más lejos.",
+      "url": "https://www.instagram.com/reel/DeiCQgHDEVZ/",
+      "metricas": {
+        "alcance": 12261,
+        "vistas": 16413,
+        "likes": 440,
+        "comentarios": 9,
+        "guardados": 66,
+        "compartidos": 142
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeiCQgHDEVZ-8342f62e.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-15_reel_ig-DeiCQgHDEVZ.jpg"
+    },
+    {
+      "id": "ig-Dej6ZrDoJCI",
+      "fecha": "2026-10-16",
+      "hora": "13:00",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Un solo valor no dice nada. Seis sistemas leídos juntos, sí.",
+      "url": "https://www.instagram.com/p/Dej6ZrDoJCI/",
+      "metricas": {
+        "alcance": 93,
+        "likes": 2,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-Dej6ZrDoJCI-7810d756.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-16_image_ig-Dej6ZrDoJCI.jpg"
+    },
+    {
+      "id": "ig-DeknCp-iuDd",
+      "fecha": "2026-10-16",
+      "hora": "19:30",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Fuerza sola no alcanza. Proteína sola, tampoco.",
+      "url": "https://www.instagram.com/reel/DeknCp-iuDd/",
+      "metricas": {
+        "alcance": 1872,
+        "vistas": 2434,
+        "likes": 34,
+        "comentarios": 0,
+        "guardados": 4,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeknCp-iuDd-ff383173.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-16_reel_ig-DeknCp-iuDd.jpg"
+    },
+    {
+      "id": "ig-DesRlq_iRts",
+      "fecha": "2026-10-19",
+      "hora": "18:57",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "La fuerza de agarre es uno de los mejores predictores de longevidad y ",
+      "url": "https://www.instagram.com/p/DesRlq_iRts/",
+      "metricas": {
+        "alcance": 123,
+        "likes": 2,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DesRlq_iRts-2f4d486c.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-19_image_ig-DesRlq_iRts.jpg"
+    },
+    {
+      "id": "ig-DesVazpFQro",
+      "fecha": "2026-10-19",
+      "hora": "19:30",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Te despertás sin haber comido nada y la glucosa igual sube.",
+      "url": "https://www.instagram.com/reel/DesVazpFQro/",
+      "metricas": {
+        "alcance": 2335,
+        "vistas": 2877,
+        "likes": 21,
+        "comentarios": 1,
+        "guardados": 5,
+        "compartidos": 2
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DesVazpFQro-967fa30e.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-19_reel_ig-DesVazpFQro.jpg"
+    },
+    {
+      "id": "ig-Deu6N9_iu9S",
+      "fecha": "2026-10-20",
+      "hora": "19:30",
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "No existe una píldora para combatir la inflamación. Existen tres cosas",
+      "url": "https://www.instagram.com/reel/Deu6N9_iu9S/",
+      "metricas": {
+        "alcance": 2900,
+        "vistas": 4876,
+        "likes": 166,
+        "comentarios": 4,
+        "guardados": 16,
+        "compartidos": 29
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-Deu6N9_iu9S-1c6dccd0.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-20_reel_ig-Deu6N9_iu9S.jpg"
+    },
+    {
+      "id": "ig-DeuNlIbkfiH",
+      "fecha": "2026-10-20",
+      "hora": "13:00",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Antes, un chequeo por año y resultados sueltos. Ahora, estudios comple",
+      "url": "https://www.instagram.com/p/DeuNlIbkfiH/",
+      "metricas": {
+        "alcance": 108,
+        "likes": 4,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DeuNlIbkfiH-7e3d486a.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-20_image_ig-DeuNlIbkfiH.jpg"
+    },
+    {
+      "id": "ig-DewyX-EGhE6",
+      "fecha": "2026-10-21",
+      "hora": "13:00",
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Cuatro cosas que se pueden medir y casi nunca se miden.",
+      "url": "https://www.instagram.com/p/DewyX-EGhE6/",
+      "metricas": {
+        "alcance": 169,
+        "likes": 6,
+        "comentarios": 0,
+        "guardados": 0,
+        "compartidos": 2
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/ig-DewyX-EGhE6-613e61fc.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-21_image_ig-DewyX-EGhE6.jpg"
+    },
+    {
+      "id": "in-DexfAaSDG-H",
+      "fecha": "2026-10-21",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Le preguntaron por dónde empezar a cuidar la longevidad. Dio",
+      "url": "https://www.instagram.com/reel/DexfAaSDG-H/",
+      "metricas": {
+        "vistas": 447,
+        "alcance": 326,
+        "guardados": 2,
+        "compartidos": 0,
+        "likes": 5,
+        "comentarios": 2
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DexfAaSDG-H-dfdace99.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-21_reel_in-DexfAaSDG-H.jpg"
+    },
+    {
+      "id": "in-De0DzYUAZjG",
+      "fecha": "2026-10-22",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Durante décadas nos dijeron que comer cada dos horas era lo ",
+      "url": "https://www.instagram.com/reel/De0DzYUAZjG/",
+      "metricas": {
+        "vistas": 521,
+        "alcance": 373,
+        "guardados": 1,
+        "compartidos": 1,
+        "likes": 5,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-De0DzYUAZjG-b3a3dbf4.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-22_reel_in-De0DzYUAZjG.jpg"
+    },
+    {
+      "id": "in-Dezr2ZZFCiB",
+      "fecha": "2026-10-22",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Tener los números no es lo mismo que entenderlos.",
+      "url": "https://www.instagram.com/p/Dezr2ZZFCiB/",
+      "metricas": {
+        "alcance": 79,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": 2,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-Dezr2ZZFCiB-b245df00.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-22_image_in-Dezr2ZZFCiB.jpg"
+    },
+    {
+      "id": "in-De1792Im6sP",
+      "fecha": "2026-10-23",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Lo básico no es aburrido: es la base.",
+      "url": "https://www.instagram.com/p/De1792Im6sP/",
+      "metricas": {
+        "alcance": 252,
+        "guardados": 1,
+        "compartidos": 1,
+        "likes": 2,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-De1792Im6sP-189f8d71.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-23_image_in-De1792Im6sP.jpg"
+    },
+    {
+      "id": "in-De2omafkavL",
+      "fecha": "2026-10-23",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Tus arterias también tienen edad. Y se puede medir.",
+      "url": "https://www.instagram.com/reel/De2omafkavL/",
+      "metricas": {
+        "vistas": 976,
+        "alcance": 753,
+        "guardados": 2,
+        "compartidos": 4,
+        "likes": 13,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-De2omafkavL-d75456dd.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-23_reel_in-De2omafkavL.jpg"
+    },
+    {
+      "id": "in-DfFjMXQEfT_",
+      "fecha": "2026-10-29",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "La genética explica un 20%.",
+      "url": "https://www.instagram.com/p/DfFjMXQEfT_/",
+      "metricas": {
+        "alcance": 121,
+        "guardados": 0,
+        "compartidos": 2,
+        "likes": 5,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfFjMXQEfT_-c1da9b8c.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-29_image_in-DfFjMXQEfT_.jpg"
+    },
+    {
+      "id": "in-DfIfcKsDhvp",
+      "fecha": "2026-10-30",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "A los 80 años se preparó para jugar dos torneos en México, l",
+      "url": "https://www.instagram.com/reel/DfIfcKsDhvp/",
+      "metricas": {
+        "vistas": 488,
+        "alcance": 395,
+        "guardados": 0,
+        "compartidos": 3,
+        "likes": 12,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfIfcKsDhvp-fe5e59fb.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-10-30_reel_in-DfIfcKsDhvp.jpg"
+    },
+    {
+      "id": "in-DfPr6j4kf5d",
+      "fecha": "2026-11-02",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Dormir bien es uno de los tres pilares, y el que más se pier",
+      "url": "https://www.instagram.com/p/DfPr6j4kf5d/",
+      "metricas": {
+        "alcance": 122,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": 4,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfPr6j4kf5d-91a5f1e8.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-02_image_in-DfPr6j4kf5d.jpg"
+    },
+    {
+      "id": "in-DfS9dSeCqrf",
+      "fecha": "2026-11-03",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Un congreso de anestesia en Chicago terminó siendo una clase",
+      "url": "https://www.instagram.com/reel/DfS9dSeCqrf/",
+      "metricas": {
+        "vistas": 8808,
+        "alcance": 6500,
+        "guardados": 26,
+        "compartidos": 19,
+        "likes": 90,
+        "comentarios": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfS9dSeCqrf-7fc99549.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-03_reel_in-DfS9dSeCqrf.jpg"
+    },
+    {
+      "id": "in-DfU1gNuFp8-",
+      "fecha": "2026-11-04",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Vivir más y vivir mejor también pasa por la gente que tenés ",
+      "url": "https://www.instagram.com/p/DfU1gNuFp8-/",
+      "metricas": {
+        "alcance": 105,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": 2,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfU1gNuFp8--9c241689.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-04_image_in-DfU1gNuFp8-.jpg"
+    },
+    {
+      "id": "in-DfYG8c5FdPj",
+      "fecha": "2026-11-05",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Antes de preocuparte por el gimnasio, la rutina o si es mejo",
+      "url": "https://www.instagram.com/reel/DfYG8c5FdPj/",
+      "metricas": {
+        "vistas": 1100,
+        "alcance": 869,
+        "guardados": 2,
+        "compartidos": 8,
+        "likes": 20,
+        "comentarios": 1
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfYG8c5FdPj-03548183.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-05_reel_in-DfYG8c5FdPj.jpg"
+    },
+    {
+      "id": "in-DfZ_P3xlu2F",
+      "fecha": "2026-11-06",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Inflammaging: la inflamación de bajo grado que empuja la may",
+      "url": "https://www.instagram.com/p/DfZ_P3xlu2F/",
+      "metricas": {
+        "alcance": 152,
+        "guardados": 3,
+        "compartidos": 2,
+        "likes": 10,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfZ_P3xlu2F-d5808a93.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-06_image_in-DfZ_P3xlu2F.jpg"
+    },
+    {
+      "id": "in-DfiaN3LgTqI",
+      "fecha": "2026-11-09",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Aunque sean 15 minutos. Pero todos los días.",
+      "url": "https://www.instagram.com/reel/DfiaN3LgTqI/",
+      "metricas": {
+        "vistas": 2058,
+        "alcance": 1664,
+        "guardados": 2,
+        "compartidos": 9,
+        "likes": 38,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfiaN3LgTqI-3ba0db15.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-09_reel_in-DfiaN3LgTqI.jpg"
+    },
+    {
+      "id": "in-DfkSapdGoxa",
+      "fecha": "2026-11-10",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "El ayuno intermitente tiene un mínimo, un para qué y una lis",
+      "url": "https://www.instagram.com/p/DfkSapdGoxa/",
+      "metricas": {
+        "alcance": 492,
+        "guardados": 1,
+        "compartidos": 2,
+        "likes": 9,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfkSapdGoxa-a9d01c92.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-10_image_in-DfkSapdGoxa.jpg"
+    },
+    {
+      "id": "in-DfnjzV0mTUj",
+      "fecha": "2026-11-11",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Algunas células de tu cuerpo dejan de funcionar, pero no se ",
+      "url": "https://www.instagram.com/reel/DfnjzV0mTUj/",
+      "metricas": {
+        "vistas": 1423,
+        "alcance": 993,
+        "guardados": 11,
+        "compartidos": 5,
+        "likes": 73,
+        "comentarios": 4
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfnjzV0mTUj-85ab0c10.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-11_reel_in-DfnjzV0mTUj.jpg"
+    },
+    {
+      "id": "in-Dfpb_JikRNq",
+      "fecha": "2026-11-12",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Vitamina C, vitamina D, fibra. Todo vendido como bueno para ",
+      "url": "https://www.instagram.com/p/Dfpb_JikRNq/",
+      "metricas": {
+        "alcance": 109,
+        "guardados": 0,
+        "compartidos": 1,
+        "likes": 4,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-Dfpb_JikRNq-2e5f5de4.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-12_image_in-Dfpb_JikRNq.jpg"
+    },
+    {
+      "id": "in-DfstTG9nNDe",
+      "fecha": "2026-11-13",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "Tu cuerpo puede usar dos combustibles: azúcar o grasa.",
+      "url": "https://www.instagram.com/reel/DfstTG9nNDe/",
+      "metricas": {
+        "vistas": 1234,
+        "alcance": 948,
+        "guardados": 6,
+        "compartidos": 7,
+        "likes": 27,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfstTG9nNDe-cef9cfe3.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-13_reel_in-DfstTG9nNDe.jpg"
+    },
+    {
+      "id": "in-DfzvC7OkXAJ",
+      "fecha": "2026-11-16",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "«Para mí propósito es llegar con lucidez, autoválido, poder ",
+      "url": "https://www.instagram.com/p/DfzvC7OkXAJ/",
+      "metricas": {
+        "alcance": 85,
+        "guardados": 0,
+        "compartidos": 0,
+        "likes": 3,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-DfzvC7OkXAJ-80c60ac9.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-16_image_in-DfzvC7OkXAJ.jpg"
+    },
+    {
+      "id": "in-Df3AejGGAxl",
+      "fecha": "2026-11-17",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "No se mueren, pero siguen fabricando inflamación. Y esa infl",
+      "url": "https://www.instagram.com/reel/Df3AejGGAxl/",
+      "metricas": {
+        "vistas": 648,
+        "alcance": 426,
+        "guardados": 3,
+        "compartidos": 2,
+        "likes": 29,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-Df3AejGGAxl-dbdebc2f.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-17_reel_in-Df3AejGGAxl.jpg"
+    },
+    {
+      "id": "in-Df6PF6UxJNd",
+      "fecha": "2026-11-19",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "instagram 2026-11-19",
+      "url": "https://www.instagram.com/reel/Df6PF6UxJNd/",
+      "metricas": {
+        "vistas": 182,
+        "alcance": 117,
+        "guardados": 1,
+        "compartidos": 0,
+        "likes": 4,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-Df6PF6UxJNd-ba28b1f7.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-19_reel_in-Df6PF6UxJNd.jpg"
+    },
+    {
+      "id": "in-Df8KFhQFcO7",
+      "fecha": "2026-11-19",
+      "hora": null,
+      "formato": "reel",
+      "estado": "publicado",
+      "titulo": "La longevidad no se empieza a pensar a los 60.",
+      "url": "https://www.instagram.com/reel/Df8KFhQFcO7/",
+      "metricas": {
+        "vistas": 641,
+        "alcance": 526,
+        "guardados": 1,
+        "compartidos": 2,
+        "likes": 8,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-Df8KFhQFcO7-4357c536.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-19_reel_in-Df8KFhQFcO7.jpg"
+    },
+    {
+      "id": "in-Df-FqfDFfz4",
+      "fecha": "2026-11-20",
+      "hora": null,
+      "formato": "image",
+      "estado": "publicado",
+      "titulo": "Tu glucosa sube y baja con cada comida, con el sueño, con el",
+      "url": "https://www.instagram.com/p/Df-FqfDFfz4/",
+      "metricas": {
+        "alcance": 251,
+        "guardados": 0,
+        "compartidos": 1,
+        "likes": 4,
+        "comentarios": 0
+      },
+      "source": "/Users/vincenzo/Documents/GitHub/infinia-gestion/gestion/public/miniaturas/in-Df-FqfDFfz4-43418f70.webp",
+      "thumb_rel": "old-brand-archive/01-published-ig/2026-11-20_image_in-Df-FqfDFfz4.jpg"
+    }
+  ],
+  "scheduled_contenido_reels": [
+    {
+      "id": "2027-01-14-longevidad-no-es-geriatria",
+      "week": "Semana 11 – 17 Ene",
+      "day_folder": "2027-01-14 jueves",
+      "title": "2027-01-14 Longevidad no es geriatría",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 11 – 17 Ene/2027-01-14 jueves/2027-01-14 Longevidad no es geriatría.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-14-longevidad-no-es-geriatria_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-14-longevidad-no-es-geriatria_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-14-longevidad-no-es-geriatria_old-endcard.jpg",
+      "caption_preview": "La longevidad no se empieza a pensar a los 60.\n\nFue lo primero que le preguntamos a la Dra. Flor Leinado, médica de familia y referente en medicina de longevidad: su propia definición. Vivir más y mejor, con un punto de ",
+      "duration_s": 35.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 31.85
+    },
+    {
+      "id": "2026-12-15-detectar-no-es-prevenir",
+      "week": "Semana 14 – 20 Dic",
+      "day_folder": "2026-12-15 martes",
+      "title": "2026-12-15 Detectar no es prevenir",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 14 – 20 Dic/2026-12-15 martes/2026-12-15 Detectar no es prevenir.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-15-detectar-no-es-prevenir_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-15-detectar-no-es-prevenir_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-15-detectar-no-es-prevenir_old-endcard.jpg",
+      "caption_preview": "Las campañas de \"prevención\" de cáncer de mama o de próstata en realidad detectan temprano. Para la Dra. Flor Leinado, prevenir son cosas activas: hábitos de vida que hacés antes de llegar al médico.\n\nEsa es la gran dife",
+      "duration_s": 26.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 23.05
+    },
+    {
+      "id": "2026-12-17-elegi-wearables-validados",
+      "week": "Semana 14 – 20 Dic",
+      "day_folder": "2026-12-17 jueves",
+      "title": "2026-12-17 Elegí wearables validados",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 14 – 20 Dic/2026-12-17 jueves/2026-12-17 Elegí wearables validados.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-17-elegi-wearables-validados_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-17-elegi-wearables-validados_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-17-elegi-wearables-validados_old-endcard.jpg",
+      "caption_preview": "Antes de creerle a tu reloj, fijate quién más lo validó.\n\nEl Dr. Marcelo Campos usa relojes y anillos para seguir el sueño, y dice que lo miden con bastante calidad, algunos más y otros menos. Al elegir uno, busca estudi",
+      "duration_s": 35.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 14.79
+    },
+    {
+      "id": "2026-12-21-hacele-caso-al-reloj",
+      "week": "Semana 21 – 27 Dic",
+      "day_folder": "2026-12-21 lunes",
+      "title": "2026-12-21 Hacele caso al reloj",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 21 – 27 Dic/2026-12-21 lunes/2026-12-21 Hacele caso al reloj.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-21-hacele-caso-al-reloj_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-21-hacele-caso-al-reloj_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-21-hacele-caso-al-reloj_old-endcard.jpg",
+      "caption_preview": "Ese aviso del reloj para respirar tiene una base científica.\n\nLa Dra. Flor Leinado, médica de familia y deportóloga, dice que esas pequeñas cosas después se ven en los análisis: cuando medís marcadores inflamatorios, baj",
+      "duration_s": 27.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 19.09
+    },
+    {
+      "id": "2026-12-23-entrena-tu-flexibilidad-metabolica",
+      "week": "Semana 21 – 27 Dic",
+      "day_folder": "2026-12-23 miércoles",
+      "title": "2026-12-23 Entrená tu flexibilidad metabólica",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 21 – 27 Dic/2026-12-23 miércoles/2026-12-23 Entrená tu flexibilidad metabólica.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-23-entrena-tu-flexibilidad-metabolica_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-23-entrena-tu-flexibilidad-metabolica_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-23-entrena-tu-flexibilidad-metabolica_old-endcard.jpg",
+      "caption_preview": "Tu cuerpo puede funcionar con azúcar o con grasa, y se puede entrenar para pasar de uno a otro.\n\nLa Lic. Sol Attie, nutricionista de la UBA, parte de la comida. Con una alimentación real la glucemia se mantiene pareja, n",
+      "duration_s": 50.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 27.22
+    },
+    {
+      "id": "2026-11-23-dolor-y-sueno",
+      "week": "Semana 23 – 29 Nov",
+      "day_folder": "2026-11-23 lunes",
+      "title": "2026-11-23 Dolor y sueño",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 23 – 29 Nov/2026-11-23 lunes/2026-11-23 Dolor y sueño.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-23-dolor-y-sueno_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-23-dolor-y-sueno_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-23-dolor-y-sueno_old-endcard.jpg",
+      "caption_preview": "El dolor te saca el sueño y dormir mal te hace sentir más dolor.\n\nEl Dr. Pablo De Caso, reumatólogo, dice que el dolor crónico es uno de los síntomas más frecuentes que ve en consulta. Y le suma un factor a ese círculo: ",
+      "duration_s": 36.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 19.9
+    },
+    {
+      "id": "2026-11-25-vestirte-sin-ayuda",
+      "week": "Semana 23 – 29 Nov",
+      "day_folder": "2026-11-25 miércoles",
+      "title": "2026-11-25 Vestirte sin ayuda",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 23 – 29 Nov/2026-11-25 miércoles/2026-11-25 Vestirte sin ayuda.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-25-vestirte-sin-ayuda_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-25-vestirte-sin-ayuda_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-25-vestirte-sin-ayuda_old-endcard.jpg",
+      "caption_preview": "Llegar a los 100 años cuenta poco si no podés vestirte sin ayuda.\n\nPara la Lic. Sol Attie, nutricionista de la UBA, vivir más tiene sentido si esos años se viven de manera óptima. Eso es seguir caminando, ocuparte de tu ",
+      "duration_s": 50.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 22.15
+    },
+    {
+      "id": "2026-11-27-lo-gratis-tambien-suma",
+      "week": "Semana 23 – 29 Nov",
+      "day_folder": "2026-11-27 viernes",
+      "title": "2026-11-27 Lo gratis también suma",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 23 – 29 Nov/2026-11-27 viernes/2026-11-27 Lo gratis también suma.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-27-lo-gratis-tambien-suma_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-27-lo-gratis-tambien-suma_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-11-27-lo-gratis-tambien-suma_old-endcard.jpg",
+      "caption_preview": "Antes de sumar otro suplemento, salí a ver el amanecer.\n\nLe preguntamos a la Dra. Flor Leinado, médica de familia y deportóloga, qué incorporar en cada etapa de la vida, de la infancia a la adultez. Habló de ancestralida",
+      "duration_s": 28.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 29.35
+    },
+    {
+      "id": "2026-12-28-siempre-llegamos-tarde",
+      "week": "Semana 28 Dic – 3 Ene",
+      "day_folder": "2026-12-28 lunes",
+      "title": "2026-12-28 Siempre llegamos tarde",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 28 Dic – 3 Ene/2026-12-28 lunes/2026-12-28 Siempre llegamos tarde.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-28-siempre-llegamos-tarde_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-28-siempre-llegamos-tarde_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-28-siempre-llegamos-tarde_old-endcard.jpg",
+      "caption_preview": "Cuando te diagnostican resistencia a la insulina, el problema empezó hace rato.\n\nEl Dr. Marcelo Campos, médico de longevidad, describe el caso típico: glucemia en ayunas por encima de 100 e insulina altísima. Para él, la",
+      "duration_s": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 14.53
+    },
+    {
+      "id": "2026-12-30-fibra-no-para-todos",
+      "week": "Semana 28 Dic – 3 Ene",
+      "day_folder": "2026-12-30 miércoles",
+      "title": "2026-12-30 Fibra, no para todos",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 28 Dic – 3 Ene/2026-12-30 miércoles/2026-12-30 Fibra, no para todos.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-30-fibra-no-para-todos_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-30-fibra-no-para-todos_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-30-fibra-no-para-todos_old-endcard.jpg",
+      "caption_preview": "La fibra no le cae bien a todo el mundo.\n\nLa Dra. Flor Leinado, médica de familia y deportóloga, explica que las bacterias del intestino transforman la fibra en butirato, lo que necesitamos para tener salud. Si esas bact",
+      "duration_s": 41.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 27.94
+    },
+    {
+      "id": "2026-12-01-integrativa-no-es-suplementos",
+      "week": "Semana 30 Nov – 6 Dic",
+      "day_folder": "2026-12-01 martes",
+      "title": "2026-12-01 Integrativa no es suplementos",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 30 Nov – 6 Dic/2026-12-01 martes/2026-12-01 Integrativa no es suplementos.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-01-integrativa-no-es-suplementos_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-01-integrativa-no-es-suplementos_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-01-integrativa-no-es-suplementos_old-endcard.jpg",
+      "caption_preview": "Llenar a un paciente de suplementos no lo convierte en medicina integrativa.\n\nPara el Dr. Pablo De Caso, médico clínico y reumatólogo, primero vienen la historia clínica y el fenotipo. Después elige terapias como el ozon",
+      "duration_s": 50.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 25.33
+    },
+    {
+      "id": "2026-12-03-somos-una-pila",
+      "week": "Semana 30 Nov – 6 Dic",
+      "day_folder": "2026-12-03 jueves",
+      "title": "2026-12-03 Somos una pila",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 30 Nov – 6 Dic/2026-12-03 jueves/2026-12-03 Somos una pila.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-03-somos-una-pila_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-03-somos-una-pila_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-03-somos-una-pila_old-endcard.jpg",
+      "caption_preview": "Pediatría, neurología o traumatología: para la Dra. Flor Leinado el problema siempre es energético.\n\nMédica de familia y referente en salud mitocondrial, Flor Leinado dice que cualquier enfermedad es una crisis energétic",
+      "duration_s": 42.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 47.02
+    },
+    {
+      "id": "2027-01-04-el-medico-del-futuro",
+      "week": "Semana 4 – 10 Ene",
+      "day_folder": "2027-01-04 lunes",
+      "title": "2027-01-04 El médico del futuro",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 4 – 10 Ene/2027-01-04 lunes/2027-01-04 El médico del futuro.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-04-el-medico-del-futuro_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-04-el-medico-del-futuro_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-04-el-medico-del-futuro_old-endcard.jpg",
+      "caption_preview": "Los pacientes ya llegan a la consulta pidiendo esta tecnología.\n\nEl Dr. Marcelo Campos, anestesiólogo desde 1981 y médico de longevidad, lo describe como un mecanismo de feedback: la información circula por las redes y e",
+      "duration_s": 39.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 20.47
+    },
+    {
+      "id": "2027-01-06-reparar-no-es-regenerar",
+      "week": "Semana 4 – 10 Ene",
+      "day_folder": "2027-01-06 miércoles",
+      "title": "2027-01-06 Reparar no es regenerar",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 4 – 10 Ene/2027-01-06 miércoles/2027-01-06 Reparar no es regenerar.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-06-reparar-no-es-regenerar_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-06-reparar-no-es-regenerar_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-06-reparar-no-es-regenerar_old-endcard.jpg",
+      "caption_preview": "Que un músculo se repare no quiere decir que se haya regenerado.\n\nEl Dr. Pablo De Caso es médico clínico y reumatólogo, formado en medicina integrativa y ortomolecular. Lo explica con algo que muchos conocen: la lesión q",
+      "duration_s": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 19.35
+    },
+    {
+      "id": "2027-01-08-la-ia-vio-mas",
+      "week": "Semana 4 – 10 Ene",
+      "day_folder": "2027-01-08 viernes",
+      "title": "2027-01-08 La IA vio más",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 4 – 10 Ene/2027-01-08 viernes/2027-01-08 La IA vio más.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-08-la-ia-vio-mas_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-08-la-ia-vio-mas_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2027-01-08-la-ia-vio-mas_old-endcard.jpg",
+      "caption_preview": "El Dr. Marcelo Campos analiza edad vascular hace años. Cuando armó un agente de IA para cruzar sus estudios, el primer informe encontró cosas que él no estaba viendo.\n\nNo hizo ninguna investigación rara: correlacionó dat",
+      "duration_s": 56.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 41.74
+    },
+    {
+      "id": "2026-12-07-y-si-sos-del-10",
+      "week": "Semana 7 – 13 Dic",
+      "day_folder": "2026-12-07 lunes",
+      "title": "2026-12-07 ¿Y si sos del 10%?",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 7 – 13 Dic/2026-12-07 lunes/2026-12-07 ¿Y si sos del 10%?.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-07-y-si-sos-del-10_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-07-y-si-sos-del-10_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-07-y-si-sos-del-10_old-endcard.jpg",
+      "caption_preview": "Un estudio dice que a 90 de cada 100 les fue bárbaro. ¿Y si sos de los otros 10?\n\nLa Dra. Flor Leinado, médica de familia, lo compara con la presión arterial: una toma alta en el consultorio puede ser el guardapolvo blan",
+      "duration_s": 34.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 22.94
+    },
+    {
+      "id": "2026-12-09-apple-watch-y-fibrilacion",
+      "week": "Semana 7 – 13 Dic",
+      "day_folder": "2026-12-09 miércoles",
+      "title": "2026-12-09 Apple Watch y fibrilación",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 7 – 13 Dic/2026-12-09 miércoles/2026-12-09 Apple Watch y fibrilación.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-09-apple-watch-y-fibrilacion_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-09-apple-watch-y-fibrilacion_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-09-apple-watch-y-fibrilacion_old-endcard.jpg",
+      "caption_preview": "La fibrilación auricular pasa desapercibida muchas veces y puede desencadenar un ACV.\n\nEl Dr. Marcelo Campos cuenta el caso de un paciente cuya arritmia fue detectada por su Apple Watch, el primer dispositivo inteligente",
+      "duration_s": 56.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 39.87
+    },
+    {
+      "id": "2026-12-11-el-estres-amplifica-el-dolor",
+      "week": "Semana 7 – 13 Dic",
+      "day_folder": "2026-12-11 viernes",
+      "title": "2026-12-11 El estrés amplifica el dolor",
+      "video_source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 7 – 13 Dic/2026-12-11 viernes/2026-12-11 El estrés amplifica el dolor.mp4",
+      "old_cover_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-11-el-estres-amplifica-el-dolor_old-cover.jpg",
+      "frame_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-11-el-estres-amplifica-el-dolor_frame.jpg",
+      "endcard_rel": "old-brand-archive/02-scheduled-contenido-reels/2026-12-11-el-estres-amplifica-el-dolor_old-endcard.jpg",
+      "caption_preview": "El estrés puede cambiar la forma en que tu cuerpo siente el dolor.\n\nEl Dr. Pablo De Caso, reumatólogo, lo explica con la fibromialgia, que hoy se llama dolor nociplástico. En la consulta, además de dónde duele, pregunta ",
+      "duration_s": 49.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 26.74
+    }
+  ],
+  "scheduled_contenido_posts": [
+    {
+      "id": "2027-01-11-moverse-a-los-40",
+      "week": "Semana 11 – 17 Ene",
+      "day_folder": "2027-01-11 lunes",
+      "title": "2027-01-11 Moverse a los 40",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 11 – 17 Ene/2027-01-11 lunes/2027-01-11 Moverse a los 40.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-11-moverse-a-los-40_static.jpg"
+    },
+    {
+      "id": "2027-01-13-sin-b6-sin-serotonina",
+      "week": "Semana 11 – 17 Ene",
+      "day_folder": "2027-01-13 miércoles",
+      "title": "2027-01-13 Sin B6, sin serotonina",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 11 – 17 Ene/2027-01-13 miércoles/2027-01-13 Sin B6, sin serotonina.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-13-sin-b6-sin-serotonina_static.jpg"
+    },
+    {
+      "id": "2027-01-15-su-ranking-de-intervenciones",
+      "week": "Semana 11 – 17 Ene",
+      "day_folder": "2027-01-15 viernes",
+      "title": "2027-01-15 Su ranking de intervenciones",
+      "kind": "carousel",
+      "slides": 8,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 11 – 17 Ene/2027-01-15 viernes/2027-01-15 Su ranking de intervenciones/c08-01.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-15-su-ranking-de-intervenciones_carousel-cover.jpg"
+    },
+    {
+      "id": "2026-12-14-lo-que-cambia-tu-salud",
+      "week": "Semana 14 – 20 Dic",
+      "day_folder": "2026-12-14 lunes",
+      "title": "2026-12-14 Lo que cambia tu salud",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 14 – 20 Dic/2026-12-14 lunes/2026-12-14 Lo que cambia tu salud.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-14-lo-que-cambia-tu-salud_static.jpg"
+    },
+    {
+      "id": "2026-12-16-proteina-1-a-2-g-kg",
+      "week": "Semana 14 – 20 Dic",
+      "day_folder": "2026-12-16 miércoles",
+      "title": "2026-12-16 Proteína, 1 a 2 g-kg",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 14 – 20 Dic/2026-12-16 miércoles/2026-12-16 Proteína, 1 a 2 g-kg.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-16-proteina-1-a-2-g-kg_static.jpg"
+    },
+    {
+      "id": "2026-12-18-el-programa-en-4-pasos",
+      "week": "Semana 14 – 20 Dic",
+      "day_folder": "2026-12-18 viernes",
+      "title": "2026-12-18 El programa en 4 pasos",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 14 – 20 Dic/2026-12-18 viernes/2026-12-18 El programa en 4 pasos/01.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-18-el-programa-en-4-pasos_carousel-cover.jpg"
+    },
+    {
+      "id": "2027-01-18-esto-es-medicina-4-0",
+      "week": "Semana 18 – 24 Ene",
+      "day_folder": "2027-01-18 lunes",
+      "title": "2027-01-18 Esto es medicina 4.0",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 18 – 24 Ene/2027-01-18 lunes/2027-01-18 Esto es medicina 4.0.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-18-esto-es-medicina-4-0_static.jpg"
+    },
+    {
+      "id": "2027-01-20-lo-que-comparten-las-dietas",
+      "week": "Semana 18 – 24 Ene",
+      "day_folder": "2027-01-20 miércoles",
+      "title": "2027-01-20 Lo que comparten las dietas",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 18 – 24 Ene/2027-01-20 miércoles/2027-01-20 Lo que comparten las dietas.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-20-lo-que-comparten-las-dietas_static.jpg"
+    },
+    {
+      "id": "2027-01-22-f1-sin-motor",
+      "week": "Semana 18 – 24 Ene",
+      "day_folder": "2027-01-22 viernes",
+      "title": "2027-01-22 F1 sin motor",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 18 – 24 Ene/2027-01-22 viernes/2027-01-22 F1 sin motor.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-22-f1-sin-motor_static.jpg"
+    },
+    {
+      "id": "2026-12-22-proteina-animal-mas-biodisponible",
+      "week": "Semana 21 – 27 Dic",
+      "day_folder": "2026-12-22 martes",
+      "title": "2026-12-22 Proteína animal, más biodisponible",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 21 – 27 Dic/2026-12-22 martes/2026-12-22 Proteína animal, más biodisponible.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-22-proteina-animal-mas-biodisponible_static.jpg"
+    },
+    {
+      "id": "li-2026-12-22-dos-semanas-para-una-linea-de-base",
+      "week": "Semana 21 – 27 Dic",
+      "day_folder": "2026-12-22 martes",
+      "title": "2026-12-22 Dos semanas para una línea de base",
+      "kind": "linkedin",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 21 – 27 Dic/2026-12-22 martes/LinkedIn/2026-12-22 Dos semanas para una línea de base.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/li-2026-12-22-dos-semanas-para-una-linea-de-base_linkedin.jpg"
+    },
+    {
+      "id": "2026-12-24-tu-colesterol-total-no-cuenta-toda-la-historia",
+      "week": "Semana 21 – 27 Dic",
+      "day_folder": "2026-12-24 jueves",
+      "title": "2026-12-24 Tu colesterol total no cuenta toda la historia",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 21 – 27 Dic/2026-12-24 jueves/2026-12-24 Tu colesterol total no cuenta toda la historia.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-24-tu-colesterol-total-no-cuenta-toda-la-historia_static.jpg"
+    },
+    {
+      "id": "2026-11-24-cinco-habitos-14-anos",
+      "week": "Semana 23 – 29 Nov",
+      "day_folder": "2026-11-24 martes",
+      "title": "2026-11-24 Cinco hábitos, 14 años",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 23 – 29 Nov/2026-11-24 martes/2026-11-24 Cinco hábitos, 14 años.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-11-24-cinco-habitos-14-anos_static.jpg"
+    },
+    {
+      "id": "li-2026-11-24-un-indice-no-es-un-diagnostico",
+      "week": "Semana 23 – 29 Nov",
+      "day_folder": "2026-11-24 martes",
+      "title": "2026-11-24 Un índice no es un diagnóstico",
+      "kind": "linkedin",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 23 – 29 Nov/2026-11-24 martes/LinkedIn/2026-11-24 Un índice no es un diagnóstico.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/li-2026-11-24-un-indice-no-es-un-diagnostico_linkedin.jpg"
+    },
+    {
+      "id": "li-2026-11-25-medir-otra-vez-de-la-misma-manera",
+      "week": "Semana 23 – 29 Nov",
+      "day_folder": "2026-11-25 miércoles",
+      "title": "2026-11-25 Medir otra vez, de la misma manera",
+      "kind": "linkedin",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 23 – 29 Nov/2026-11-25 miércoles/LinkedIn/2026-11-25 Medir otra vez, de la misma manera.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/li-2026-11-25-medir-otra-vez-de-la-misma-manera_linkedin.jpg"
+    },
+    {
+      "id": "2026-11-26-no-tenes-una-sola-edad",
+      "week": "Semana 23 – 29 Nov",
+      "day_folder": "2026-11-26 jueves",
+      "title": "2026-11-26 No tenés una sola edad",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 23 – 29 Nov/2026-11-26 jueves/2026-11-26 No tenés una sola edad/01.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-11-26-no-tenes-una-sola-edad_carousel-cover.jpg"
+    },
+    {
+      "id": "2027-01-25-hago-lo-que-digo",
+      "week": "Semana 25 – 31 Ene",
+      "day_folder": "2027-01-25 lunes",
+      "title": "2027-01-25 Hago lo que digo",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 25 – 31 Ene/2027-01-25 lunes/2027-01-25 Hago lo que digo.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-25-hago-lo-que-digo_static.jpg"
+    },
+    {
+      "id": "2027-01-27-miedo-a-las-grasas",
+      "week": "Semana 25 – 31 Ene",
+      "day_folder": "2027-01-27 miércoles",
+      "title": "2027-01-27 Miedo a las grasas",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 25 – 31 Ene/2027-01-27 miércoles/2027-01-27 Miedo a las grasas.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-27-miedo-a-las-grasas_static.jpg"
+    },
+    {
+      "id": "2026-12-29-un-habito-lleva-tiempo",
+      "week": "Semana 28 Dic – 3 Ene",
+      "day_folder": "2026-12-29 martes",
+      "title": "2026-12-29 Un hábito lleva tiempo",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 28 Dic – 3 Ene/2026-12-29 martes/2026-12-29 Un hábito lleva tiempo.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-29-un-habito-lleva-tiempo_static.jpg"
+    },
+    {
+      "id": "2026-12-31-desde-la-panza",
+      "week": "Semana 28 Dic – 3 Ene",
+      "day_folder": "2026-12-31 jueves",
+      "title": "2026-12-31 Desde la panza",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 28 Dic – 3 Ene/2026-12-31 jueves/2026-12-31 Desde la panza.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-31-desde-la-panza_static.jpg"
+    },
+    {
+      "id": "2026-11-30-un-dato-solo-dice-poco",
+      "week": "Semana 30 Nov – 6 Dic",
+      "day_folder": "2026-11-30 lunes",
+      "title": "2026-11-30 Un dato solo dice poco",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 30 Nov – 6 Dic/2026-11-30 lunes/2026-11-30 Un dato solo dice poco.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-11-30-un-dato-solo-dice-poco_static.jpg"
+    },
+    {
+      "id": "2026-12-02-que-es-el-hrv",
+      "week": "Semana 30 Nov – 6 Dic",
+      "day_folder": "2026-12-02 miércoles",
+      "title": "2026-12-02 Qué es el HRV",
+      "kind": "carousel",
+      "slides": 7,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 30 Nov – 6 Dic/2026-12-02 miércoles/2026-12-02 Qué es el HRV/c07-01.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-02-que-es-el-hrv_carousel-cover.jpg"
+    },
+    {
+      "id": "2026-12-04-fractura-es-perder-independencia",
+      "week": "Semana 30 Nov – 6 Dic",
+      "day_folder": "2026-12-04 viernes",
+      "title": "2026-12-04 Fractura es perder independencia",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 30 Nov – 6 Dic/2026-12-04 viernes/2026-12-04 Fractura es perder independencia.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-04-fractura-es-perder-independencia_static.jpg"
+    },
+    {
+      "id": "2027-01-05-lo-mas-nuevo-va-en-la-punta",
+      "week": "Semana 4 – 10 Ene",
+      "day_folder": "2027-01-05 martes",
+      "title": "2027-01-05 Lo más nuevo va en la punta",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 4 – 10 Ene/2027-01-05 martes/2027-01-05 Lo más nuevo va en la punta/c11-01.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-05-lo-mas-nuevo-va-en-la-punta_carousel-cover.jpg"
+    },
+    {
+      "id": "2027-01-07-15-minutos-suman",
+      "week": "Semana 4 – 10 Ene",
+      "day_folder": "2027-01-07 jueves",
+      "title": "2027-01-07 15 minutos suman",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 4 – 10 Ene/2027-01-07 jueves/2027-01-07 15 minutos suman.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2027-01-07-15-minutos-suman_static.jpg"
+    },
+    {
+      "id": "2026-12-08-no-vendemos-suplementos",
+      "week": "Semana 7 – 13 Dic",
+      "day_folder": "2026-12-08 martes",
+      "title": "2026-12-08 No vendemos suplementos",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 7 – 13 Dic/2026-12-08 martes/2026-12-08 No vendemos suplementos/c10-01.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-08-no-vendemos-suplementos_carousel-cover.jpg"
+    },
+    {
+      "id": "2026-12-10-el-cuadriceps-importa",
+      "week": "Semana 7 – 13 Dic",
+      "day_folder": "2026-12-10 jueves",
+      "title": "2026-12-10 El cuádriceps importa",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Contenido/Semana 7 – 13 Dic/2026-12-10 jueves/2026-12-10 El cuádriceps importa.png",
+      "thumb_rel": "old-brand-archive/03-scheduled-contenido-posts-carousels/2026-12-10-el-cuadriceps-importa_static.jpg"
+    }
+  ],
+  "legacy_video_edits": [
+    {
+      "id": "2026-10-11-summit-reels-v3-r01-un-agente-de-ia",
+      "batch": "2026-10-11-summit-reels-v3",
+      "name": "r01-un-agente-de-ia",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-11-summit-reels-v3/r01-un-agente-de-ia/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-11-summit-reels-v3-r01-un-agente-de-ia.jpg",
+      "duration_s": 56.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 33.12
+    },
+    {
+      "id": "2026-10-11-summit-reels-v3-r02-un-apple-watch-detecto",
+      "batch": "2026-10-11-summit-reels-v3",
+      "name": "r02-un-apple-watch-detecto",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-11-summit-reels-v3/r02-un-apple-watch-detecto/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-11-summit-reels-v3-r02-un-apple-watch-detecto.jpg",
+      "duration_s": 56.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 41.68
+    },
+    {
+      "id": "2026-10-11-summit-reels-v3-r03-no-estoy-estresado-tu",
+      "batch": "2026-10-11-summit-reels-v3",
+      "name": "r03-no-estoy-estresado-tu",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-11-summit-reels-v3/r03-no-estoy-estresado-tu/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-11-summit-reels-v3-r03-no-estoy-estresado-tu.jpg",
+      "duration_s": 58.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 42.23
+    },
+    {
+      "id": "2026-10-11-summit-reels-v3-r04-podes-levantarte-del-piso",
+      "batch": "2026-10-11-summit-reels-v3",
+      "name": "r04-podes-levantarte-del-piso",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-11-summit-reels-v3/r04-podes-levantarte-del-piso/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-11-summit-reels-v3-r04-podes-levantarte-del-piso.jpg",
+      "duration_s": 48.5,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 41.86
+    },
+    {
+      "id": "2026-10-11-summit-reels-v3-r05-detectar-temprano-no-es",
+      "batch": "2026-10-11-summit-reels-v3",
+      "name": "r05-detectar-temprano-no-es",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-11-summit-reels-v3/r05-detectar-temprano-no-es/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-11-summit-reels-v3-r05-detectar-temprano-no-es.jpg",
+      "duration_s": 26.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 20.24
+    },
+    {
+      "id": "2026-10-11-summit-reels-v3-r06-la-piramide-nutricional-se",
+      "batch": "2026-10-11-summit-reels-v3",
+      "name": "r06-la-piramide-nutricional-se",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-11-summit-reels-v3/r06-la-piramide-nutricional-se/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-11-summit-reels-v3-r06-la-piramide-nutricional-se.jpg",
+      "duration_s": 58.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 51.12
+    },
+    {
+      "id": "2026-10-11-summit-reels-v3-r07-80-anos-y-top",
+      "batch": "2026-10-11-summit-reels-v3",
+      "name": "r07-80-anos-y-top",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-11-summit-reels-v3/r07-80-anos-y-top/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-11-summit-reels-v3-r07-80-anos-y-top.jpg",
+      "duration_s": 51.5,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 33.27
+    },
+    {
+      "id": "2026-10-14-motion-proposals-infinia-p1-pulso",
+      "batch": "2026-10-14-motion-proposals",
+      "name": "infinia-p1-pulso",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-14-motion-proposals/infinia-p1-pulso.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-14-motion-proposals-infinia-p1-pulso.jpg",
+      "duration_s": 9.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 7.03
+    },
+    {
+      "id": "2026-10-14-motion-proposals-infinia-p2-numero",
+      "batch": "2026-10-14-motion-proposals",
+      "name": "infinia-p2-numero",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-14-motion-proposals/infinia-p2-numero.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-14-motion-proposals-infinia-p2-numero.jpg",
+      "duration_s": 9.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 7.85
+    },
+    {
+      "id": "2026-10-14-motion-proposals-infinia-p3-constelacion",
+      "batch": "2026-10-14-motion-proposals",
+      "name": "infinia-p3-constelacion",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-14-motion-proposals/infinia-p3-constelacion.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-14-motion-proposals-infinia-p3-constelacion.jpg",
+      "duration_s": 9.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 7.6
+    },
+    {
+      "id": "2026-10-14-motion-proposals-infinia-p4-latido",
+      "batch": "2026-10-14-motion-proposals",
+      "name": "infinia-p4-latido",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-14-motion-proposals/infinia-p4-latido.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-14-motion-proposals-infinia-p4-latido.jpg",
+      "duration_s": 9.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 7.5
+    },
+    {
+      "id": "2026-10-14-redo-decaso-r-el-peor-error",
+      "batch": "2026-10-14-redo-decaso",
+      "name": "r-el-peor-error",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-14-redo-decaso/r-el-peor-error/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-14-redo-decaso-r-el-peor-error.jpg",
+      "duration_s": 48.5,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 25.51
+    },
+    {
+      "id": "2026-10-15-experts-r06-tu-cuerpo-puede-ser",
+      "batch": "2026-10-15-experts",
+      "name": "r06-tu-cuerpo-puede-ser",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r06-tu-cuerpo-puede-ser/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r06-tu-cuerpo-puede-ser.jpg",
+      "duration_s": 50.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 43.61
+    },
+    {
+      "id": "2026-10-15-experts-r08-se-desperto-y-subio",
+      "batch": "2026-10-15-experts",
+      "name": "r08-se-desperto-y-subio",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r08-se-desperto-y-subio/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r08-se-desperto-y-subio.jpg",
+      "duration_s": 27.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 19.14
+    },
+    {
+      "id": "2026-10-15-experts-r11-longevidad-no-es-geriatria",
+      "batch": "2026-10-15-experts",
+      "name": "r11-longevidad-no-es-geriatria",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r11-longevidad-no-es-geriatria/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r11-longevidad-no-es-geriatria.jpg",
+      "duration_s": 35.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 30.92
+    },
+    {
+      "id": "2026-10-15-experts-r12-este-hombre-empezo-a",
+      "batch": "2026-10-15-experts",
+      "name": "r12-este-hombre-empezo-a",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r12-este-hombre-empezo-a/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r12-este-hombre-empezo-a.jpg",
+      "duration_s": 44.0,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 37.77
+    },
+    {
+      "id": "2026-10-15-experts-r13-lo-que-mas-ayuda",
+      "batch": "2026-10-15-experts",
+      "name": "r13-lo-que-mas-ayuda",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r13-lo-que-mas-ayuda/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r13-lo-que-mas-ayuda.jpg",
+      "duration_s": 28.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 31.11
+    },
+    {
+      "id": "2026-10-15-experts-r14-comer-cada-3-horas",
+      "batch": "2026-10-15-experts",
+      "name": "r14-comer-cada-3-horas",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r14-comer-cada-3-horas/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r14-comer-cada-3-horas.jpg",
+      "duration_s": 36.5,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 31.43
+    },
+    {
+      "id": "2026-10-15-experts-r15-toda-enfermedad-es-una",
+      "batch": "2026-10-15-experts",
+      "name": "r15-toda-enfermedad-es-una",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r15-toda-enfermedad-es-una/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r15-toda-enfermedad-es-una.jpg",
+      "duration_s": 42.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 43.76
+    },
+    {
+      "id": "2026-10-15-experts-r16-tus-arterias-nacen-de",
+      "batch": "2026-10-15-experts",
+      "name": "r16-tus-arterias-nacen-de",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r16-tus-arterias-nacen-de/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r16-tus-arterias-nacen-de.jpg",
+      "duration_s": 41.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 28.25
+    },
+    {
+      "id": "2026-10-15-experts-r17-no-todo-el-mundo",
+      "batch": "2026-10-15-experts",
+      "name": "r17-no-todo-el-mundo",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r17-no-todo-el-mundo/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r17-no-todo-el-mundo.jpg",
+      "duration_s": 29.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 30.24
+    },
+    {
+      "id": "2026-10-15-experts-r18-tenes-celulas-zombies-que",
+      "batch": "2026-10-15-experts",
+      "name": "r18-tenes-celulas-zombies-que",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r18-tenes-celulas-zombies-que/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r18-tenes-celulas-zombies-que.jpg",
+      "duration_s": 48.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 30.17
+    },
+    {
+      "id": "2026-10-15-experts-r19-a-90-de-100",
+      "batch": "2026-10-15-experts",
+      "name": "r19-a-90-de-100",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r19-a-90-de-100/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r19-a-90-de-100.jpg",
+      "duration_s": 34.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 28.74
+    },
+    {
+      "id": "2026-10-15-experts-r20-dieta-mediterranea-y-si",
+      "batch": "2026-10-15-experts",
+      "name": "r20-dieta-mediterranea-y-si",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r20-dieta-mediterranea-y-si/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r20-dieta-mediterranea-y-si.jpg",
+      "duration_s": 35.1,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 34.54
+    },
+    {
+      "id": "2026-10-15-experts-r21-primero-fue-el-corazon",
+      "batch": "2026-10-15-experts",
+      "name": "r21-primero-fue-el-corazon",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r21-primero-fue-el-corazon/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r21-primero-fue-el-corazon.jpg",
+      "duration_s": 28.1,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 20.42
+    },
+    {
+      "id": "2026-10-15-experts-r22-dormis-mal-te-duele",
+      "batch": "2026-10-15-experts",
+      "name": "r22-dormis-mal-te-duele",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r22-dormis-mal-te-duele/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r22-dormis-mal-te-duele.jpg",
+      "duration_s": 37.2,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 25.03
+    },
+    {
+      "id": "2026-10-15-experts-r23-tu-pico-de-azucar",
+      "batch": "2026-10-15-experts",
+      "name": "r23-tu-pico-de-azucar",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r23-tu-pico-de-azucar/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r23-tu-pico-de-azucar.jpg",
+      "duration_s": 36.0,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 35.92
+    },
+    {
+      "id": "2026-10-15-experts-r24-llegar-a-los-100",
+      "batch": "2026-10-15-experts",
+      "name": "r24-llegar-a-los-100",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r24-llegar-a-los-100/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r24-llegar-a-los-100.jpg",
+      "duration_s": 50.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 37.86
+    },
+    {
+      "id": "2026-10-15-experts-r25-que-tu-mama-diga",
+      "batch": "2026-10-15-experts",
+      "name": "r25-que-tu-mama-diga",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r25-que-tu-mama-diga/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r25-que-tu-mama-diga.jpg",
+      "duration_s": 35.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 24.73
+    },
+    {
+      "id": "2026-10-15-experts-r26-lo-que-a-otro",
+      "batch": "2026-10-15-experts",
+      "name": "r26-lo-que-a-otro",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r26-lo-que-a-otro/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r26-lo-que-a-otro.jpg",
+      "duration_s": 49.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 36.68
+    },
+    {
+      "id": "2026-10-15-experts-r27-tu-reloj-te-dice",
+      "batch": "2026-10-15-experts",
+      "name": "r27-tu-reloj-te-dice",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r27-tu-reloj-te-dice/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r27-tu-reloj-te-dice.jpg",
+      "duration_s": 27.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 24.9
+    },
+    {
+      "id": "2026-10-15-experts-r28-entrena-a-tu-cuerpo",
+      "batch": "2026-10-15-experts",
+      "name": "r28-entrena-a-tu-cuerpo",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r28-entrena-a-tu-cuerpo/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r28-entrena-a-tu-cuerpo.jpg",
+      "duration_s": 50.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 43.45
+    },
+    {
+      "id": "2026-10-15-experts-r29-cuando-la-insulina-ya",
+      "batch": "2026-10-15-experts",
+      "name": "r29-cuando-la-insulina-ya",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r29-cuando-la-insulina-ya/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r29-cuando-la-insulina-ya.jpg",
+      "duration_s": 33.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 22.09
+    },
+    {
+      "id": "2026-10-15-experts-r30-la-medicina-integrativa-no",
+      "batch": "2026-10-15-experts",
+      "name": "r30-la-medicina-integrativa-no",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r30-la-medicina-integrativa-no/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r30-la-medicina-integrativa-no.jpg",
+      "duration_s": 50.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 37.21
+    },
+    {
+      "id": "2026-10-15-experts-r31-comes-fibra-y-te",
+      "batch": "2026-10-15-experts",
+      "name": "r31-comes-fibra-y-te",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r31-comes-fibra-y-te/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r31-comes-fibra-y-te.jpg",
+      "duration_s": 41.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 40.33
+    },
+    {
+      "id": "2026-10-15-experts-r32-despues-de-los-35",
+      "batch": "2026-10-15-experts",
+      "name": "r32-despues-de-los-35",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r32-despues-de-los-35/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r32-despues-de-los-35.jpg",
+      "duration_s": 42.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 39.73
+    },
+    {
+      "id": "2026-10-15-experts-r33-el-medico-que-no",
+      "batch": "2026-10-15-experts",
+      "name": "r33-el-medico-que-no",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r33-el-medico-que-no/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r33-el-medico-que-no.jpg",
+      "duration_s": 39.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 26.97
+    },
+    {
+      "id": "2026-10-15-experts-r34-si-se-lesiona-en",
+      "batch": "2026-10-15-experts",
+      "name": "r34-si-se-lesiona-en",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r34-si-se-lesiona-en/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r34-si-se-lesiona-en.jpg",
+      "duration_s": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 23.4
+    },
+    {
+      "id": "2026-10-15-experts-r35-cuando-tenes-sueno-no",
+      "batch": "2026-10-15-experts",
+      "name": "r35-cuando-tenes-sueno-no",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r35-cuando-tenes-sueno-no/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r35-cuando-tenes-sueno-no.jpg",
+      "duration_s": 44.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 39.65
+    },
+    {
+      "id": "2026-10-15-experts-r36-una-o-dos-veces",
+      "batch": "2026-10-15-experts",
+      "name": "r36-una-o-dos-veces",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-15-experts/r36-una-o-dos-veces/reel.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/2026-10-15-experts-r36-una-o-dos-veces.jpg",
+      "duration_s": 57.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 55.74
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-c-prevencion-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-C-prevencion-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-C-prevencion-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-c-prevencion-full.jpg",
+      "duration_s": 23.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 16.76
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-r06-tu-cuerpo-auto-hibrido-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-r06-tu-cuerpo-auto-hibrido-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-r06-tu-cuerpo-auto-hibrido-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-r06-tu-cuerpo-auto-hibrido-full.jpg",
+      "duration_s": 50.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 25.73
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-r11-longevidad-no-es-geriatria-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-r11-longevidad-no-es-geriatria-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-r11-longevidad-no-es-geriatria-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-r11-longevidad-no-es-geriatria-full.jpg",
+      "duration_s": 35.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 31.85
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-r13-lo-gratis-suma-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-r13-lo-gratis-suma-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-r13-lo-gratis-suma-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-r13-lo-gratis-suma-full.jpg",
+      "duration_s": 28.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 29.35
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-r15-somos-una-pila-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-r15-somos-una-pila-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-r15-somos-una-pila-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-r15-somos-una-pila-full.jpg",
+      "duration_s": 42.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 47.02
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-r17-meditar-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-r17-meditar-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-r17-meditar-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-r17-meditar-full.jpg",
+      "duration_s": 29.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 29.49
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-r19-y-si-sos-del-10-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-r19-y-si-sos-del-10-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-r19-y-si-sos-del-10-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-r19-y-si-sos-del-10-full.jpg",
+      "duration_s": 34.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 22.94
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-r27-hacele-caso-al-reloj-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-r27-hacele-caso-al-reloj-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-r27-hacele-caso-al-reloj-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-r27-hacele-caso-al-reloj-full.jpg",
+      "duration_s": 27.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 19.09
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-r31-fibra-no-para-todos-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-r31-fibra-no-para-todos-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-r31-fibra-no-para-todos-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-r31-fibra-no-para-todos-full.jpg",
+      "duration_s": 41.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 27.94
+    },
+    {
+      "id": "contenido-2-piezas-reel-flor-v305-detectar-no-es-prevenir-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-flor-v305-detectar-no-es-prevenir-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-flor-v305-detectar-no-es-prevenir-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-flor-v305-detectar-no-es-prevenir-full.jpg",
+      "duration_s": 26.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 23.05
+    },
+    {
+      "id": "contenido-2-piezas-reel-marcelo-d-fibrilacion-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-marcelo-D-fibrilacion-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-marcelo-D-fibrilacion-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-marcelo-d-fibrilacion-full.jpg",
+      "duration_s": 28.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 15.95
+    },
+    {
+      "id": "contenido-2-piezas-reel-marcelo-r21-musculocentrica-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-marcelo-r21-musculocentrica-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-marcelo-r21-musculocentrica-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-marcelo-r21-musculocentrica-full.jpg",
+      "duration_s": 28.1,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 23.6
+    },
+    {
+      "id": "contenido-2-piezas-reel-marcelo-r25-elegi-wearables-validados-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-marcelo-r25-elegi-wearables-validados-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-marcelo-r25-elegi-wearables-validados-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-marcelo-r25-elegi-wearables-validados-full.jpg",
+      "duration_s": 35.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 14.79
+    },
+    {
+      "id": "contenido-2-piezas-reel-marcelo-r29-siempre-llegamos-tarde-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-marcelo-r29-siempre-llegamos-tarde-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-marcelo-r29-siempre-llegamos-tarde-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-marcelo-r29-siempre-llegamos-tarde-full.jpg",
+      "duration_s": 33.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 14.53
+    },
+    {
+      "id": "contenido-2-piezas-reel-marcelo-r33-el-medico-del-futuro-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-marcelo-r33-el-medico-del-futuro-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-marcelo-r33-el-medico-del-futuro-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-marcelo-r33-el-medico-del-futuro-full.jpg",
+      "duration_s": 39.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 20.47
+    },
+    {
+      "id": "contenido-2-piezas-reel-marcelo-v301-la-ia-vio-mas-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-marcelo-v301-la-ia-vio-mas-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-marcelo-v301-la-ia-vio-mas-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-marcelo-v301-la-ia-vio-mas-full.jpg",
+      "duration_s": 56.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 41.74
+    },
+    {
+      "id": "contenido-2-piezas-reel-marcelo-v302-apple-watch-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-marcelo-v302-apple-watch-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-marcelo-v302-apple-watch-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-marcelo-v302-apple-watch-full.jpg",
+      "duration_s": 56.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 39.87
+    },
+    {
+      "id": "contenido-2-piezas-reel-pablo-d-celulas-zombi-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-pablo-D-celulas-zombi-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-pablo-D-celulas-zombi-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-pablo-d-celulas-zombi-full.jpg",
+      "duration_s": 15.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 8.71
+    },
+    {
+      "id": "contenido-2-piezas-reel-pablo-r18-celulas-zombies-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-pablo-r18-celulas-zombies-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-pablo-r18-celulas-zombies-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-pablo-r18-celulas-zombies-full.jpg",
+      "duration_s": 48.4,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 30.71
+    },
+    {
+      "id": "contenido-2-piezas-reel-pablo-r22-dolor-y-sueno-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-pablo-r22-dolor-y-sueno-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-pablo-r22-dolor-y-sueno-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-pablo-r22-dolor-y-sueno-full.jpg",
+      "duration_s": 36.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 19.9
+    },
+    {
+      "id": "contenido-2-piezas-reel-pablo-r26-el-estres-amplifica-el-dolor-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-pablo-r26-el-estres-amplifica-el-dolor-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-pablo-r26-el-estres-amplifica-el-dolor-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-pablo-r26-el-estres-amplifica-el-dolor-full.jpg",
+      "duration_s": 49.7,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 26.74
+    },
+    {
+      "id": "contenido-2-piezas-reel-pablo-r30-integrativa-no-es-suplementos-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-pablo-r30-integrativa-no-es-suplementos-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-pablo-r30-integrativa-no-es-suplementos-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-pablo-r30-integrativa-no-es-suplementos-full.jpg",
+      "duration_s": 50.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 25.33
+    },
+    {
+      "id": "contenido-2-piezas-reel-pablo-r34-reparar-no-es-regenerar-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-pablo-r34-reparar-no-es-regenerar-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-pablo-r34-reparar-no-es-regenerar-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-pablo-r34-reparar-no-es-regenerar-full.jpg",
+      "duration_s": 33.5,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 19.35
+    },
+    {
+      "id": "contenido-2-piezas-reel-sol-r20-lejos-del-mar-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-sol-r20-lejos-del-mar-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-sol-r20-lejos-del-mar-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-sol-r20-lejos-del-mar-full.jpg",
+      "duration_s": 35.1,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 30.58
+    },
+    {
+      "id": "contenido-2-piezas-reel-sol-r24-vestirte-sin-ayuda-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-sol-r24-vestirte-sin-ayuda-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-sol-r24-vestirte-sin-ayuda-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-sol-r24-vestirte-sin-ayuda-full.jpg",
+      "duration_s": 50.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 22.15
+    },
+    {
+      "id": "contenido-2-piezas-reel-sol-r28-entrena-tu-flexibilidad-metabolica-full",
+      "batch": "contenido-2-piezas",
+      "name": "reel-sol-r28-entrena-tu-flexibilidad-metabolica-full",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/reels/reel-sol-r28-entrena-tu-flexibilidad-metabolica-full.mp4",
+      "thumb_rel": "old-brand-archive/04-legacy-video-edits/contenido-2-piezas-reel-sol-r28-entrena-tu-flexibilidad-metabolica-full.jpg",
+      "duration_s": 50.8,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 27.22
+    }
+  ],
+  "legacy_statics_carousels": [
+    {
+      "id": "ad-chequeo-anual-crema",
+      "kind": "ad",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/ad-chequeo-anual-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/ad-chequeo-anual-crema.jpg"
+    },
+    {
+      "id": "ad-no-se-mide-azul",
+      "kind": "ad",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/ad-no-se-mide-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/ad-no-se-mide-azul.jpg"
+    },
+    {
+      "id": "ad-profesionales-azul",
+      "kind": "ad",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/ad-profesionales-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/ad-profesionales-azul.jpg"
+    },
+    {
+      "id": "ad-resultados-crema",
+      "kind": "ad",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/ad-resultados-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/ad-resultados-crema.jpg"
+    },
+    {
+      "id": "basico-checklist-crema",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/basico-checklist-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/basico-checklist-crema.jpg"
+    },
+    {
+      "id": "basico-lo-basico-verde",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/basico-lo-basico-verde.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/basico-lo-basico-verde.jpg"
+    },
+    {
+      "id": "e01-un-dato-solo-crema",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/e01-un-dato-solo-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/e01-un-dato-solo-crema.jpg"
+    },
+    {
+      "id": "e02-colesterol-total-azul",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/e02-colesterol-total-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/e02-colesterol-total-azul.jpg"
+    },
+    {
+      "id": "e03-glucosa-todo-el-dia-crema",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/e03-glucosa-todo-el-dia-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/e03-glucosa-todo-el-dia-crema.jpg"
+    },
+    {
+      "id": "e04-grasa-visceral-verde",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/e04-grasa-visceral-verde.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/e04-grasa-visceral-verde.jpg"
+    },
+    {
+      "id": "s01-proposito-es-llegar-lucido-azul",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s01-proposito-es-llegar-lucido-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s01-proposito-es-llegar-lucido-azul.jpg"
+    },
+    {
+      "id": "s03-cuadriceps-azul",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s03-cuadriceps-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s03-cuadriceps-azul.jpg"
+    },
+    {
+      "id": "s04-autonomia-verde",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s04-autonomia-verde.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s04-autonomia-verde.jpg"
+    },
+    {
+      "id": "s05-proteina-animal-mas-biodisponible-crema",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s05-proteina-animal-mas-biodisponible-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s05-proteina-animal-mas-biodisponible-crema.jpg"
+    },
+    {
+      "id": "s07-moverse-a-los-40-azul",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s07-moverse-a-los-40-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s07-moverse-a-los-40-azul.jpg"
+    },
+    {
+      "id": "s08-proteina-1-a-2-g-kg-verde",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s08-proteina-1-a-2-g-kg-verde.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s08-proteina-1-a-2-g-kg-verde.jpg"
+    },
+    {
+      "id": "s09-desde-la-panza-crema",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s09-desde-la-panza-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s09-desde-la-panza-crema.jpg"
+    },
+    {
+      "id": "s11-sin-b6-sin-serotonina-crema",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s11-sin-b6-sin-serotonina-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s11-sin-b6-sin-serotonina-crema.jpg"
+    },
+    {
+      "id": "s12-15-minutos-suman-verde",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s12-15-minutos-suman-verde.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s12-15-minutos-suman-verde.jpg"
+    },
+    {
+      "id": "s13-esto-es-medicina-4-0-verde",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s13-esto-es-medicina-4-0-verde.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s13-esto-es-medicina-4-0-verde.jpg"
+    },
+    {
+      "id": "s14-f1-sin-motor-crema",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s14-f1-sin-motor-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s14-f1-sin-motor-crema.jpg"
+    },
+    {
+      "id": "s15-miedo-a-las-grasas-verde",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s15-miedo-a-las-grasas-verde.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s15-miedo-a-las-grasas-verde.jpg"
+    },
+    {
+      "id": "s18-lo-que-comparten-las-dietas-azul",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s18-lo-que-comparten-las-dietas-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s18-lo-que-comparten-las-dietas-azul.jpg"
+    },
+    {
+      "id": "s19-hago-lo-que-digo-azul",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s19-hago-lo-que-digo-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s19-hago-lo-que-digo-azul.jpg"
+    },
+    {
+      "id": "s20-cinco-habitos-14-anos-azul",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s20-cinco-habitos-14-anos-azul.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s20-cinco-habitos-14-anos-azul.jpg"
+    },
+    {
+      "id": "s21-un-habito-lleva-tiempo-verde",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s21-un-habito-lleva-tiempo-verde.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s21-un-habito-lleva-tiempo-verde.jpg"
+    },
+    {
+      "id": "s22-lo-que-cambia-tu-salud-crema",
+      "kind": "static",
+      "slides": 1,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/s22-lo-que-cambia-tu-salud-crema.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/s22-lo-que-cambia-tu-salud-crema.jpg"
+    },
+    {
+      "id": "c02-el-programa-en-4-pasos-azul",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/c02-el-programa-en-4-pasos-azul/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/c02-el-programa-en-4-pasos-azul_cover.jpg"
+    },
+    {
+      "id": "c03-una-sola-edad-verde",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/c03-una-sola-edad-verde/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/c03-una-sola-edad-verde_cover.jpg"
+    },
+    {
+      "id": "c04-lo-que-te-sirve",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/c04-lo-que-te-sirve/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/c04-lo-que-te-sirve_cover.jpg"
+    },
+    {
+      "id": "c07-hrv-azul",
+      "kind": "carousel",
+      "slides": 7,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/c07-hrv-azul/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/c07-hrv-azul_cover.jpg"
+    },
+    {
+      "id": "c08-su-ranking-de-intervenciones-azul",
+      "kind": "carousel",
+      "slides": 8,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/c08-su-ranking-de-intervenciones-azul/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/c08-su-ranking-de-intervenciones-azul_cover.jpg"
+    },
+    {
+      "id": "c10-no-vendemos-suplementos-crema",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/c10-no-vendemos-suplementos-crema/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/c10-no-vendemos-suplementos-crema_cover.jpg"
+    },
+    {
+      "id": "c11-lo-mas-nuevo-va-en-la-punta-azul",
+      "kind": "carousel",
+      "slides": 6,
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/contenido/2-piezas/posts/c11-lo-mas-nuevo-va-en-la-punta-azul/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/c11-lo-mas-nuevo-va-en-la-punta-azul_cover.jpg"
+    },
+    {
+      "id": "2026-10-26-c02-el-programa-en-4",
+      "kind": "carousel",
+      "slides": 6,
+      "batch": "2026-10-26-stills-v2",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-26-stills-v2/c02-el-programa-en-4/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-10-26-c02-el-programa-en-4.jpg"
+    },
+    {
+      "id": "2026-10-26-c03-no-tenes-una-sola",
+      "kind": "carousel",
+      "slides": 6,
+      "batch": "2026-10-26-stills-v2",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-26-stills-v2/c03-no-tenes-una-sola/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-10-26-c03-no-tenes-una-sola.jpg"
+    },
+    {
+      "id": "2026-10-26-s04-sin-autonomia-no-hay",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-10-26-stills-v2",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-26-stills-v2/s04-sin-autonomia-no-hay/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-10-26-s04-sin-autonomia-no-hay.jpg"
+    },
+    {
+      "id": "2026-10-29-s16-nos-nutre-el-contacto",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-10-29-tiles",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-29-tiles/s16-nos-nutre-el-contacto/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-10-29-s16-nos-nutre-el-contacto.jpg"
+    },
+    {
+      "id": "2026-10-29-s17-tres-pilares-definen-la",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-10-29-tiles",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-29-tiles/s17-tres-pilares-definen-la/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-10-29-s17-tres-pilares-definen-la.jpg"
+    },
+    {
+      "id": "2026-10-29-s18-las-dietas-de-la",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-10-29-tiles",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-29-tiles/s18-las-dietas-de-la/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-10-29-s18-las-dietas-de-la.jpg"
+    },
+    {
+      "id": "2026-10-29-s19-hago-lo-que-digo",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-10-29-tiles",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-10-29-tiles/s19-hago-lo-que-digo/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-10-29-s19-hago-lo-que-digo.jpg"
+    },
+    {
+      "id": "2026-11-11-c10-no-vendemos-suplementos",
+      "kind": "carousel",
+      "slides": 6,
+      "batch": "2026-11-11-habitos",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-11-habitos/c10-no-vendemos-suplementos/c10-01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-11-c10-no-vendemos-suplementos.jpg"
+    },
+    {
+      "id": "2026-11-11-c11-lo-mas-nuevo-va",
+      "kind": "carousel",
+      "slides": 6,
+      "batch": "2026-11-11-habitos",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-11-habitos/c11-lo-mas-nuevo-va/c11-01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-11-c11-lo-mas-nuevo-va.jpg"
+    },
+    {
+      "id": "2026-11-11-s20-cinco-habitos-14-anos",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-11-habitos",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-11-habitos/s20-cinco-habitos-14-anos/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-11-s20-cinco-habitos-14-anos.jpg"
+    },
+    {
+      "id": "2026-11-11-s21-un-habito-lleva-tiempo",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-11-habitos",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-11-habitos/s21-un-habito-lleva-tiempo/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-11-s21-un-habito-lleva-tiempo.jpg"
+    },
+    {
+      "id": "2026-11-11-s22-lo-que-cambia-tu",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-11-habitos",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-11-habitos/s22-lo-que-cambia-tu/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-11-s22-lo-que-cambia-tu.jpg"
+    },
+    {
+      "id": "2026-11-12-s03-el-organo-de-la",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-12-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-12-posts/s03-el-organo-de-la/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-12-s03-el-organo-de-la.jpg"
+    },
+    {
+      "id": "2026-11-12-s04-sin-autonomia-no-hay",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-12-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-12-posts/s04-sin-autonomia-no-hay/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-12-s04-sin-autonomia-no-hay.jpg"
+    },
+    {
+      "id": "2026-11-12-s08-proteina-por-kilo-de",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-12-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-12-posts/s08-proteina-por-kilo-de/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-12-s08-proteina-por-kilo-de.jpg"
+    },
+    {
+      "id": "2026-11-12-s20-cinco-habitos-14-anos",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-12-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-12-posts/s20-cinco-habitos-14-anos/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-12-s20-cinco-habitos-14-anos.jpg"
+    },
+    {
+      "id": "2026-11-12-s22-lo-que-cambia-tu",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-12-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-12-posts/s22-lo-que-cambia-tu/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-12-s22-lo-que-cambia-tu.jpg"
+    },
+    {
+      "id": "2026-11-12-s23-un-dato-solo",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-12-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-12-posts/s23-un-dato-solo/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-12-s23-un-dato-solo.jpg"
+    },
+    {
+      "id": "2026-11-12-s24-tu-colesterol-total",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-12-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-12-posts/s24-tu-colesterol-total/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-12-s24-tu-colesterol-total.jpg"
+    },
+    {
+      "id": "2026-11-12-s25-tu-glucosa-cambia",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-12-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-12-posts/s25-tu-glucosa-cambia/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-12-s25-tu-glucosa-cambia.jpg"
+    },
+    {
+      "id": "2026-11-13-s26-tu-peso-no-dice",
+      "kind": "static",
+      "slides": 1,
+      "batch": "2026-11-13-posts",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-13-posts/s26-tu-peso-no-dice/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-13-s26-tu-peso-no-dice.jpg"
+    },
+    {
+      "id": "2026-11-13-li11-medir-otra-vez",
+      "kind": "linkedin",
+      "slides": 1,
+      "batch": "2026-11-13-linkedin",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-13-linkedin/li11-medir-otra-vez/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-13-li11-medir-otra-vez.jpg"
+    },
+    {
+      "id": "2026-11-13-li12-cuatro-meses-entre",
+      "kind": "carousel",
+      "slides": 7,
+      "batch": "2026-11-13-linkedin",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-13-linkedin/li12-cuatro-meses-entre/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-13-li12-cuatro-meses-entre.jpg"
+    },
+    {
+      "id": "2026-11-13-li13-un-indice-no-es",
+      "kind": "linkedin",
+      "slides": 1,
+      "batch": "2026-11-13-linkedin",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-13-linkedin/li13-un-indice-no-es/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-13-li13-un-indice-no-es.jpg"
+    },
+    {
+      "id": "2026-11-13-li14-seis-sistemas",
+      "kind": "carousel",
+      "slides": 8,
+      "batch": "2026-11-13-linkedin",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-13-linkedin/li14-seis-sistemas/01.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-13-li14-seis-sistemas.jpg"
+    },
+    {
+      "id": "2026-11-13-li15-dos-semanas-para",
+      "kind": "linkedin",
+      "slides": 1,
+      "batch": "2026-11-13-linkedin",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/deliveries/2026-11-13-linkedin/li15-dos-semanas-para/static.png",
+      "thumb_rel": "old-brand-archive/05-legacy-statics-carousels/2026-11-13-li15-dos-semanas-para.jpg"
+    }
+  ],
+  "educational_3d_videos": [
+    {
+      "id": "e01-tu-sangre-guarda-memoria",
+      "code": "E01",
+      "title": "e01-tu-sangre-guarda-memoria",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-01-videos-lanzamiento/entrega/e01-tu-sangre-guarda-memoria/e01-tu-sangre-guarda-memoria.mp4",
+      "frame_rel": "old-brand-archive/06-educational-3d-videos/e01-tu-sangre-guarda-memoria_3d-frame.jpg",
+      "endcard_rel": "old-brand-archive/06-educational-3d-videos/e01-tu-sangre-guarda-memoria_endcard.jpg",
+      "caption": "Tu sangre guarda memoria. La glucosa se pega a la hemoglobina de tus glóbulos rojos y, como cada uno vive unos 120 días, la HbA1c muestra el promedio de tus últimos dos a tres meses.\n\nUna glucosa en ayunas es la foto de una mañana. La HbA1c es el resumen de la temporada. En Infinia la medimos junto con 14 días de glucosa continua. El 17 de diciembre lanzamos.\n\nAnotate al pre-lanzamiento → infinia-longevity.com\n\n#InfiniaLongevity #Longevidad #glucosa",
+      "duration_s": 44.5,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 16.41
+    },
+    {
+      "id": "e02-apreta-la-mano",
+      "code": "E02",
+      "title": "e02-apreta-la-mano",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-01-videos-lanzamiento/entrega/e02-apreta-la-mano/e02-apreta-la-mano.mp4",
+      "frame_rel": "old-brand-archive/06-educational-3d-videos/e02-apreta-la-mano_3d-frame.jpg",
+      "endcard_rel": "old-brand-archive/06-educational-3d-videos/e02-apreta-la-mano_endcard.jpg",
+      "caption": "Apretar la mano parece poca cosa. En el estudio PURE, con casi 140.000 personas de 17 países, cada 5 kilos menos de fuerza de agarre se asociaron a un 16% más de riesgo de mortalidad, y la fuerza predijo la mortalidad cardiovascular mejor que la presión sistólica.\n\nEs una asociación, no un diagnóstico: la fuerza de agarre es una ventana a la fuerza de todo el cuerpo. En Infinia la medimos con dinamómetro calibrado en las dos manos. El 17 de diciembre lanzamos: seguí a @infinialongevity para no perdértelo.\n\n#InfiniaLongevity #Longevidad #fuerza",
+      "duration_s": 39.6,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 14.88
+    },
+    {
+      "id": "e03-la-vitamina-que-no-es-vitamina",
+      "code": "E03",
+      "title": "e03-la-vitamina-que-no-es-vitamina",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-educativos/entrega/e03-la-vitamina-que-no-es-vitamina/e03-la-vitamina-que-no-es-vitamina.mp4",
+      "frame_rel": "old-brand-archive/06-educational-3d-videos/e03-la-vitamina-que-no-es-vitamina_3d-frame.jpg",
+      "endcard_rel": "old-brand-archive/06-educational-3d-videos/e03-la-vitamina-que-no-es-vitamina_endcard.jpg",
+      "caption": "La vitamina D no se parece a las otras vitaminas: tu piel la fabrica con el sol, el hígado y el riñón la activan, y después funciona como una hormona. Casi todos los tejidos del cuerpo tienen receptores para ella.\n\nEn Infinia la medimos en el panel nutricional. El 17 de diciembre lanzamos: seguí a @infinialongevity para no perdértelo.\n\n#InfiniaLongevity #Longevidad #vitaminaD",
+      "duration_s": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 10.64
+    },
+    {
+      "id": "e04-el-azucar-del-amanecer",
+      "code": "E04",
+      "title": "e04-el-azucar-del-amanecer",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-educativos/entrega/e04-el-azucar-del-amanecer/e04-el-azucar-del-amanecer.mp4",
+      "frame_rel": "old-brand-archive/06-educational-3d-videos/e04-el-azucar-del-amanecer_3d-frame.jpg",
+      "endcard_rel": "old-brand-archive/06-educational-3d-videos/e04-el-azucar-del-amanecer_endcard.jpg",
+      "caption": "Aunque no hayas comido nada, tu glucosa sube a la mañana. En las últimas horas de la noche el cortisol y otras hormonas le piden al hígado que suelte glucosa para que te despiertes con energía: se llama fenómeno del alba. En la mayoría de las personas la insulina lo compensa.\n\nUn análisis de un día ve un momento; un sensor continuo durante 14 días ve la curva. El 17 de diciembre lanzamos: seguí a @infinialongevity para no perdértelo.\n\n#InfiniaLongevity #Longevidad #glucosa",
+      "duration_s": 40.3,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 13.01
+    },
+    {
+      "id": "e05-el-colesterol-que-heredaste",
+      "code": "E05",
+      "title": "e05-el-colesterol-que-heredaste",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-educativos/entrega/e05-el-colesterol-que-heredaste/e05-el-colesterol-que-heredaste.mp4",
+      "frame_rel": "old-brand-archive/06-educational-3d-videos/e05-el-colesterol-que-heredaste_3d-frame.jpg",
+      "endcard_rel": "old-brand-archive/06-educational-3d-videos/e05-el-colesterol-que-heredaste_endcard.jpg",
+      "caption": "Hay un colesterol que no baja con dieta ni con ejercicio: la lipoproteína (a), o Lp(a). Su nivel lo definen casi por completo tus genes, y los valores altos se asocian a más riesgo de infarto y de estenosis aórtica.\n\nComo casi no cambia en la vida, el consenso europeo recomienda medirla al menos una vez. En Infinia la medimos en el panel cardiovascular. El 17 de diciembre lanzamos: seguí a @infinialongevity para no perdértelo.\n\n#InfiniaLongevity #Longevidad #colesterol",
+      "duration_s": 34.2,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 11.71
+    },
+    {
+      "id": "e06-la-grasa-que-no-ves",
+      "code": "E06",
+      "title": "e06-la-grasa-que-no-ves",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-educativos/entrega/e06-la-grasa-que-no-ves/e06-la-grasa-que-no-ves.mp4",
+      "frame_rel": "old-brand-archive/06-educational-3d-videos/e06-la-grasa-que-no-ves_3d-frame.jpg",
+      "endcard_rel": "old-brand-archive/06-educational-3d-videos/e06-la-grasa-que-no-ves_endcard.jpg",
+      "caption": "La grasa más peligrosa no se ve en el espejo. La grasa visceral está adentro del abdomen, alrededor del hígado y de los intestinos, y dos personas con el mismo peso llegan a tener cantidades muy distintas.\n\nLibera sustancias inflamatorias y se asocia a más riesgo de diabetes tipo 2 y de enfermedad cardiovascular, más allá del peso. En Infinia medimos tu composición corporal, no sólo tu peso. El 17 de diciembre lanzamos: seguí a @infinialongevity para no perdértelo.\n\n#InfiniaLongevity #Longevidad #grasavisceral",
+      "duration_s": 33.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 11.02
+    },
+    {
+      "id": "e07-el-numero-que-mas-se-asocia-a-cuanto-vivis",
+      "code": "E07",
+      "title": "e07-el-numero-que-mas-se-asocia-a-cuanto-vivis",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-educativos/entrega/e07-el-numero-que-mas-se-asocia-a-cuanto-vivis/e07-el-numero-que-mas-se-asocia-a-cuanto-vivis.mp4",
+      "frame_rel": "old-brand-archive/06-educational-3d-videos/e07-el-numero-que-mas-se-asocia-a-cuanto-vivis_3d-frame.jpg",
+      "endcard_rel": "old-brand-archive/06-educational-3d-videos/e07-el-numero-que-mas-se-asocia-a-cuanto-vivis_endcard.jpg",
+      "caption": "Un estudio siguió a 122.007 personas que hicieron una prueba de esfuerzo: la baja capacidad aeróbica se asoció a un riesgo de muerte igual o mayor que el del tabaquismo o la diabetes.\n\nEsa capacidad se mide con el VO₂ máx, que depende de tus pulmones, tu corazón y las mitocondrias de tus músculos. En Infinia lo medimos y vale el 25% del índice. El 17 de diciembre lanzamos: seguí a @infinialongevity para no perdértelo.\n\n#InfiniaLongevity #Longevidad #VO2max",
+      "duration_s": 39.9,
+      "width": 1080,
+      "height": 1920,
+      "size_mb": 14.06
+    }
+  ],
+  "clean_speaker_portraits": [
+    {
+      "id": "anahi-timo",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/anahi-timo.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/anahi-timo.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "flor-leinado",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/flor-leinado.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/flor-leinado.jpg",
+      "width": 415,
+      "height": 739
+    },
+    {
+      "id": "marcelo-campos",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/marcelo-campos.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/marcelo-campos.jpg",
+      "width": 447,
+      "height": 447
+    },
+    {
+      "id": "pablo-de-caso",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/pablo-de-caso.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/pablo-de-caso.jpg",
+      "width": 920,
+      "height": 920
+    },
+    {
+      "id": "sol-attie",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/sol-attie.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/sol-attie.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": "summit-flor",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/summit-flor.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/summit-flor.jpg",
+      "width": 1200,
+      "height": 674
+    },
+    {
+      "id": "summit-marcelo",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/summit-marcelo.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/summit-marcelo.jpg",
+      "width": 1200,
+      "height": 674
+    },
+    {
+      "id": "summit-pablo",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/summit-pablo.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/summit-pablo.jpg",
+      "width": 1200,
+      "height": 674
+    },
+    {
+      "id": "summit-sol",
+      "source": "/Users/vincenzo/Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/landing/assets/summit/summit-sol.jpg",
+      "thumb_rel": "old-brand-archive/07-clean-speaker-portraits/summit-sol.jpg",
+      "width": 1200,
+      "height": 674
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "version": "2026-12-04-horizonte-proposal",
+  "status": "propuesta_para_aprobacion_candela",
+  "brand_system": "Horizonte Cálido + Evolution A (Gambetta / Switzer / Fragment Mono / Supreme)",
+  "video_character_rule": "Zero film grain and zero muddy sepia wash over human speakers; grain/horizon arcs live strictly on graphic surfaces and 2.6s end-cards.",
+  "positioning_default": {
+    "architecture": "Option A (Master Layered)",
+    "tier1_master_claim": "Precisión para el resto de tu vida.",
+    "tier2_consumer_line": "Más tiempo siendo vos.",
+    "tier3_stance": "Con datos, no con promesas.",
+    "tier4_spec_bar": "+100 BIOMARCADORES · 14 DÍAS DE MEDICIÓN REAL · UN MÉDICO",
+    "retired": [
+      "Medí. Entendé. Cambiá. (como claim maestro)",
+      "Vivir más y mejor"
+    ]
+  },
+  "weekly_minimum_cadence": {
+    "ig_reels_videos": "2–3 por semana (mínimo 1 especialista a cámara sin grano + 1 educativo 3D / producto)",
+    "ig_carousels": "1–2 por semana (fotografía editorial cálida / Crema Piedra / Amanecer Espresso; cero placas lisas azul/verde)",
+    "ig_stories": "3–4 secuencias por semana (3–4 placas c/u: Lun/Mar Tensión+Encuesta · Mié/Jue Especialista · Vie Caja Preguntas · Dom Countdown) — diario 9–16/12 y 4× el 17/12, siempre con Link Sticker",
+    "tiktok_yt_shorts": "Espejo de cada Reel + 1 educativo 3D diario en ventana de prelanzamiento (3–5×/sem en enero)",
+    "linkedin_b2b": "Martes nota editorial (13:00) + Jueves carrusel PDF B2B (13:00) cerrando en info@infinia-longevity.com",
+    "email": "Secuencia 7 envíos lanzamiento (E0–E6B) + newsletter semanal en enero 2027"
+  },
+  "sources_reconciled": [
+    "infinia-gestion/content/calendar.json",
+    "Desktop/Infinia/Empresa/Comercial/2026-11-19 Plan de lanzamiento Infinia.pdf",
+    "Desktop/Infinia/Empresa/Presentaciones/Plan de lanzamiento de la plataforma.pdf",
+    "infinia-gestion/marketing/lanzamiento/BRIEF-FINAL-LANZAMIENTO-2026-12-17.md",
+    "Desktop/Infinia/Trabajo/salidas/2026-12-02-lanzamiento/visual-plan/board-vertical.html",
+    "Desktop/Infinia/Trabajo/salidas/2026-11-28-propuesta-integral-lunes/infinia_growth_strategy.md"
+  ],
+  "weeks": [
+    {
+      "week_id": "W1-DEC-04-06",
+      "phase": "prelanzamiento",
+      "label": "Semana 1 (cierre) · Vie 04 – Dom 06 Dic",
+      "goal": "Abrir convocatoria oficial Summit II (17/12) con carrusel Horizonte Cálido + primer educativo 3D + Stories con Link Sticker.",
+      "counts": {
+        "videos": 3,
+        "carousels": 1,
+        "stories": 2,
+        "linkedin_email": 2
+      },
+      "items": [
+        {
+          "date": "2026-12-04 Vie",
+          "time": "13:00",
+          "channel": "IG Feed + FB",
+          "format": "Carrusel",
+          "asset_id": "summit-anuncio",
+          "title": "Anuncio oficial Summit de Prelanzamiento (17/12)",
+          "treatment": "Amanecer Espresso + retratos limpios (espera confirmación de nombres Summit II)",
+          "positioning": "Precisión para el resto de tu vida.",
+          "trigger": "SUMMIT",
+          "status": "pendiente_nombres_candela"
+        },
+        {
+          "date": "2026-12-04 Vie",
+          "time": "19:30",
+          "channel": "IG Reel + TT + Shorts",
+          "format": "Video 3D",
+          "asset_id": "e01-tu-sangre-guarda-memoria",
+          "title": "E01 · Tu sangre guarda memoria (HbA1c)",
+          "treatment": "3D existente -> subtítulo Oro Luz (#E2BE7C) + placa final Horizonte 2.6 s",
+          "positioning": "Con datos, no con promesas.",
+          "trigger": "SUMMIT",
+          "status": "pendiente_ok_candela"
+        },
+        {
+          "date": "2026-12-04 Vie",
+          "time": "15:00",
+          "channel": "IG Stories",
+          "format": "Stories (4 placas)",
+          "asset_id": "st-w1-vie",
+          "title": "Presentación Summit 17/12 + Caja de preguntas + Link Sticker",
+          "treatment": "Amanecer Espresso + Crema Piedra",
+          "positioning": "Más tiempo siendo vos.",
+          "trigger": "Link Sticker",
+          "status": "propuesta"
+        },
+        {
+          "date": "2026-12-05 Sáb",
+          "time": "19:30",
+          "channel": "TikTok + YT Shorts",
+          "format": "Video 3D",
+          "asset_id": "e02-apreta-la-mano",
+          "title": "E02 · Apretá la mano (fuerza de agarre · PURE)",
+          "treatment": "3D + acento Oro Luz + placa Horizonte",
+          "positioning": "Más tiempo siendo vos.",
+          "trigger": "Link Bio",
+          "status": "pendiente_ok_candela"
+        },
+        {
+          "date": "2026-12-06 Dom",
+          "time": "18:00",
+          "channel": "IG Stories + TT/Shorts",
+          "format": "Stories + Video 3D",
+          "asset_id": "st-w1-dom / e03",
+          "title": "Recap + Countdown 17/12 + Link Sticker · E03 Vitamina D (TT/Shorts)",
+          "treatment": "Amanecer Espresso + sticker cuenta regresiva",
+          "positioning": "Tu salud, en continuo.",
+          "trigger": "Link Sticker",
+          "status": "propuesta"
+        }
+      ]
+    },
+    {
+      "week_id": "W2-DEC-07-13",
+      "phase": "prelanzamiento",
+      "label": "Semana 2 · Lun 07 – Dom 13 Dic (Cuenta Regresiva)",
+      "goal": "Mantener piezas ya aprobadas en cola (07, 08, 09, 11/12) con portadas sin grano + activar Cuenta Regresiva diaria en Stories + carrusel panel 10/12 + Email 4.",
+      "counts": {
+        "videos": 5,
+        "carousels": 2,
+        "stories": 6,
+        "linkedin_email": 3
+      },
+      "items": [
+        {
+          "date": "2026-12-07 Lun",
+          "time": "19:30",
+          "channel": "IG Reel + FB + TT + Shorts",
+          "format": "Video Especialista",
+          "asset_id": "r22-dormis-mal-te-duele",
+          "title": "Dormís mal, te duele más · Dr. Pablo De Caso",
+          "treatment": "Aprobado en cola · Portada rostro 100% limpio sin grano + Gambetta",
+          "positioning": "Más tiempo siendo vos.",
+          "trigger": "SUMMIT",
+          "status": "aprobado_en_cola"
+        },
+        {
+          "date": "2026-12-07 Lun",
+          "time": "14:00",
+          "channel": "IG Stories",
+          "format": "Stories (3 placas)",
+          "asset_id": "st-w2-lun",
+          "title": "Tensión + Encuesta («¿Te dijeron está todo normal?») + Link Sticker",
+          "treatment": "Amanecer Espresso + Encuesta + Link",
+          "positioning": "Normal no es óptimo.",
+          "trigger": "ManyChat Story",
+          "status": "propuesta"
+        },
+        {
+          "date": "2026-12-08 Mar",
+          "time": "13:00",
+          "channel": "IG Feed + FB",
+          "format": "Carrusel",
+          "asset_id": "c03-no-tenes-una-sola",
+          "title": "No tenés una sola edad (6 láminas con foto)",
+          "treatment": "Aprobado en cola (ya con fotografía) · Evolucionar lámina cierre a Horizonte",
+          "positioning": "Precisión para el resto de tu vida.",
+          "trigger": "INFO",
+          "status": "aprobado_en_cola"
+        },
+        {
+          "date": "2026-12-09 Mié",
+          "time": "19:30",
+          "channel": "IG Reel + FB + TT + Shorts",
+          "format": "Video Especialista",
+          "asset_id": "r24-llegar-a-los-100",
+          "title": "Vestirte sin ayuda / Llegar a los 100 no alcanza · Lic. Sol Attie",
+          "treatment": "Aprobado en cola · Portada rostro limpio sin grano + cierre Summit 17/12",
+          "positioning": "Más tiempo siendo vos.",
+          "trigger": "SUMMIT",
+          "status": "aprobado_en_cola"
+        },
+        {
+          "date": "2026-12-09 Mié",
+          "time": "13:00",
+          "channel": "LinkedIn + IG Stories",
+          "format": "Nota B2B + Stories",
+          "asset_id": "li-w2-datos / st-w2-mie",
+          "title": "LI: Qué datos llegan a la consulta · Stories: Inicio cuenta regresiva diaria + E07 VO₂ máx (TT/Shorts)",
+          "treatment": "Horizonte Crema Piedra + Orbe Solar + Story especialista sin grano",
+          "positioning": "Ciencia profunda. Criterio humano.",
+          "trigger": "Link Sticker",
+          "status": "propuesta"
+        },
+        {
+          "date": "2026-12-10 Jue",
+          "time": "13:00",
+          "channel": "IG Feed + LinkedIn + Email",
+          "format": "Carrusel + PDF LI + Email",
+          "asset_id": "summit-quienes-participan",
+          "title": "Carrusel Foto: Quiénes participan el 17/12 · LI Carrusel PDF B2B · Email 4 (Falta 1 semana)",
+          "treatment": "Retratos editoriales limpios sin grano + Fragment Mono + Amanecer Espresso",
+          "positioning": "Precisión para el resto de tu vida.",
+          "trigger": "SUMMIT",
+          "status": "pendiente_nombres_candela"
+        },
+        {
+          "date": "2026-12-11 Vie",
+          "time": "19:30",
+          "channel": "IG Reel + FB + TT + Shorts",
+          "format": "Video Especialista",
+          "asset_id": "r13-lo-que-mas-ayuda",
+          "title": "Lo gratis también suma · Dra. Flor Leinado",
+          "treatment": "Aprobado en cola · Portada limpia sin grano + Story Caja de Preguntas (insumo carrusel 15/12)",
+          "positioning": "Más tiempo siendo vos.",
+          "trigger": "SUMMIT",
+          "status": "aprobado_en_cola"
+        },
+        {
+          "date": "2026-12-12/13 Finde",
+          "time": "18:00",
+          "channel": "IG Stories + TT/Shorts",
+          "format": "Stories diarias + Videos 3D",
+          "asset_id": "st-w2-finde / e05-e06",
+          "title": "Stories diarias Cuenta Regresiva (Faltan 5 y 4 días) + E05 Lp(a) & E06 Grasa Visceral (TT/Shorts)",
+          "treatment": "Amanecer Espresso + Countdown Sticker + Link",
+          "positioning": "La medicina que llega antes.",
+          "trigger": "Link Sticker",
+          "status": "propuesta"
+        }
+      ]
+    },
+    {
+      "week_id": "W3-DEC-14-20",
+      "phase": "lanzamiento",
+      "label": "Semana 3 · Lun 14 – Dom 20 Dic (SEMANA SUMMIT 17/12 + APERTURA)",
+      "goal": "Máxima tracción de registros y show-up para el jueves 17/12 19:00 ART + conversión inicial hacia Test Infinia (post-evento con ok Candela).",
+      "counts": {
+        "videos": 5,
+        "carousels": 3,
+        "stories": 7,
+        "linkedin_email": 5
+      },
+      "items": [
+        {
+          "date": "2026-12-14 Lun",
+          "time": "13:00 / 19:30",
+          "channel": "IG Feed + Reel + Stories",
+          "format": "Carrusel + Video",
+          "asset_id": "summit-que-vas-a-ver + adelanto-1",
+          "title": "13:00 Carrusel Foto: Qué vas a ver el jueves (+100 biomarcadores) · 19:30 Reel Adelanto 1 · Story T-3d",
+          "treatment": "Carrusel Crema Piedra + Foto editorial · Adelanto rostro limpio sin grano",
+          "positioning": "Tu salud no es una foto. Es una historia.",
+          "trigger": "TEST",
+          "status": "por_producir"
+        },
+        {
+          "date": "2026-12-15 Mar",
+          "time": "13:00 / 19:30",
+          "channel": "IG Feed + Reel + LI + Stories",
+          "format": "Carrusel + Video + LI",
+          "asset_id": "lo-que-nos-preguntaron + adelanto-2",
+          "title": "13:00 Carrusel Foto: Lo que nos preguntaron · 19:30 Reel Adelanto 2 · LI Nota B2B · Story T-2d",
+          "treatment": "Respuestas reales de caja de preguntas en Crema Piedra + Gambetta",
+          "positioning": "Con datos, no con promesas.",
+          "trigger": "SUMMIT",
+          "status": "por_producir"
+        },
+        {
+          "date": "2026-12-16 Mié",
+          "time": "13:00 / 19:30",
+          "channel": "IG + TT + Shorts + Email",
+          "format": "Carrusel/Estático + Video 3D",
+          "asset_id": "summit-manana + e14-normal-no-es-optimo",
+          "title": "13:00 Estático Foto Mañana 19 h · 19:30 E14 Normal ≠ óptimo / Adelanto 3 · Email 5 (Falta 1 día)",
+          "treatment": "Amanecer Espresso + Oro Luz + Story Countdown 24 h",
+          "positioning": "La medicina que llega antes.",
+          "trigger": "SUMMIT",
+          "status": "por_producir"
+        },
+        {
+          "date": "2026-12-17 Jue",
+          "time": "09 / 13 / 18:30 / 19:30",
+          "channel": "Todos los canales",
+          "format": "HITO · Video + 4 Stories + Email 6A/6B",
+          "asset_id": "summit-hoy + video-abrimos",
+          "title": "SUMMIT 19:00 ART · 4 Stories (09h, 13h, 18:30h, 20:30h) · Video «Hoy abre Infinia» · LI 16:9 · Emails T-3h y T-30m",
+          "treatment": "Amanecer Espresso + Anillos del Horizonte + Nuevo Claim Maestro",
+          "positioning": "Precisión para el resto de tu vida.",
+          "trigger": "SUMMIT / TEST",
+          "status": "pendiente_ok_candela"
+        },
+        {
+          "date": "2026-12-18 Vie",
+          "time": "13:00",
+          "channel": "IG Feed + Email + Stories",
+          "format": "Carrusel + Email Recap",
+          "asset_id": "carrusel-como-funciona-infinia",
+          "title": "Carrusel 6 lám.: Cómo funciona tu recorrido en Infinia (Lectura 360° · Devolución · Acompañamiento) · Email Recap",
+          "treatment": "Crema Piedra + Orbe Solar (precios solo con ok Candela + Alex)",
+          "positioning": "Precisión para el resto de tu vida.",
+          "trigger": "TEST",
+          "status": "propuesta"
+        }
+      ]
+    },
+    {
+      "week_id": "W4-DEC-21-27",
+      "phase": "postlanzamiento",
+      "label": "Semana 4 · Lun 21 – Dom 27 Dic (Producto + Evidencia)",
+      "goal": "Mostrar el producto por dentro (glucosa continua, devolución médica, hábitos reales) con el nuevo sistema Horizonte Cálido mientras corre el inventario migrado.",
+      "counts": {
+        "videos": 3,
+        "carousels": 2,
+        "stories": 3,
+        "linkedin_email": 2
+      },
+      "items": [
+        {
+          "date": "2026-12-21 Lun",
+          "time": "19:30",
+          "channel": "IG Reel + TT + Shorts",
+          "format": "Video Especialista",
+          "asset_id": "r27-hacele-caso-al-reloj",
+          "title": "Hacele caso al reloj · Dr. Marcelo Campos (portada migrada sin grano)",
+          "treatment": "Video existente + nueva portada ungrained + nueva placa final Horizonte 2.6 s",
+          "positioning": "Tu salud, en continuo.",
+          "trigger": "TEST",
+          "status": "en_archivo_migrar_portada"
+        },
+        {
+          "date": "2026-12-22 Mar",
+          "time": "13:00",
+          "channel": "IG Feed + LinkedIn + Stories",
+          "format": "Carrusel + LI Nota + Stories",
+          "asset_id": "c-glucosa-14-dias / li-base",
+          "title": "Carrusel Foto: 14 días de glucosa continua (datos de ejemplo) · LI: Dos semanas para una línea de base · Story Encuesta",
+          "treatment": "Foto editorial cálida + gráfico Data Ring Oro Solar",
+          "positioning": "Con datos, no con promesas.",
+          "trigger": "INFO",
+          "status": "propuesta"
+        },
+        {
+          "date": "2026-12-23 Mié",
+          "time": "19:30",
+          "channel": "IG Reel + TT + Shorts",
+          "format": "Video Especialista / 3D",
+          "asset_id": "r28-flexibilidad-metabolica + e04",
+          "title": "Entrená tu flexibilidad metabólica · Lic. Sol Attie (IG) · E04 Azúcar del amanecer (TT/Shorts)",
+          "treatment": "Rostro limpio sin grano + Story cita especialista",
+          "positioning": "Más tiempo siendo vos.",
+          "trigger": "INFO",
+          "status": "en_archivo_migrar_portada"
+        },
+        {
+          "date": "2026-12-24 Jue",
+          "time": "13:00",
+          "channel": "IG Feed + LinkedIn + Stories",
+          "format": "Carrusel + LI PDF + Stories",
+          "asset_id": "s24-colesterol-carrusel",
+          "title": "Carrusel Foto: Tu colesterol total no cuenta toda la historia (ApoB) · LI Carrusel PDF · Story saludo/recap",
+          "treatment": "Migrar de estático liso a carrusel 4 láminas Crema Piedra + Foto",
+          "positioning": "La medicina que llega antes.",
+          "trigger": "Link Sticker",
+          "status": "migrar_de_estatico"
+        }
+      ]
+    },
+    {
+      "week_id": "W5-DEC-28-JAN-03",
+      "phase": "postlanzamiento",
+      "label": "Semana 5 · Lun 28 Dic – Dom 03 Ene (Cierre de Año & Propósito 2027)",
+      "goal": "Convertir el pico de intención de fin de año («empezar 2027 con claridad, no con promesas») con 2 Reels + 2 Carruseles + 3 Stories.",
+      "counts": {
+        "videos": 3,
+        "carousels": 2,
+        "stories": 3,
+        "linkedin_email": 2
+      },
+      "items": [
+        {
+          "date": "2026-12-28 Lun",
+          "time": "19:30",
+          "channel": "IG Reel + TT + Shorts",
+          "format": "Video Especialista",
+          "asset_id": "r-siempre-llegamos-tarde",
+          "title": "Siempre llegamos tarde · Dr. Marcelo Campos",
+          "treatment": "Rostro limpio sin grano + nueva placa Horizonte + Story Encuesta 2027",
+          "positioning": "La medicina que llega antes.",
+          "trigger": "TEST",
+          "status": "en_archivo_migrar_portada"
+        },
+        {
+          "date": "2026-12-29 Mar",
+          "time": "13:00",
+          "channel": "IG Feed + LinkedIn + Email",
+          "format": "Carrusel + LI + Email",
+          "asset_id": "c-proposito-lucidez",
+          "title": "Carrusel Foto: Propósito es llegar lúcido y autoválido (Dr. Pablo De Caso) · LI: 2027 con profesionales · Email 6",
+          "treatment": "Foto cálida intergeneracional + Crema Piedra + Gambetta",
+          "positioning": "Más tiempo siendo vos.",
+          "trigger": "INFO",
+          "status": "migrar_de_estatico"
+        },
+        {
+          "date": "2026-12-30 Mié",
+          "time": "19:30",
+          "channel": "IG Reel + TT + Shorts",
+          "format": "Video Especialista + 3D",
+          "asset_id": "r31-fibra-no-para-todos + e06",
+          "title": "Fibra: no para todos · Lic. Sol Attie (IG) · E06 Grasa visceral (TT/Shorts)",
+          "treatment": "Rostro limpio sin grano + Story especialista + Link Sticker",
+          "positioning": "Con datos, no con promesas.",
+          "trigger": "INFO",
+          "status": "en_archivo_migrar_portada"
+        },
+        {
+          "date": "2026-12-31 Jue",
+          "time": "13:00",
+          "channel": "IG Feed + Stories",
+          "format": "Carrusel + Stories",
+          "asset_id": "c-2027-precision",
+          "title": "Carrusel Manifiesto 2027: «Precisión para el resto de tu vida.» (cero humo anti-age) + Stories cierre año",
+          "treatment": "Amanecer Espresso + Anillos del Horizonte + Orbe Solar",
+          "positioning": "Precisión para el resto de tu vida.",
+          "trigger": "Link Sticker",
+          "status": "propuesta_nueva"
+        }
+      ]
+    },
+    {
+      "week_id": "W6-JAN-04-31",
+      "phase": "evergreen_2027",
+      "label": "Enero 2027 (Semanas 6–9) · Sistema Repetible de Crecimiento",
+      "goal": "Sostener la cadencia mínima fija cada semana (3 Videos + 2 Carruseles + 4 Secuencias de Stories + 2 LinkedIn) migrando todo el inventario de enero + activando el motor de creadores y clínicas B2B2C.",
+      "counts": {
+        "videos": 12,
+        "carousels": 8,
+        "stories": 16,
+        "linkedin_email": 8
+      },
+      "items": [
+        {
+          "date": "Sem 04–10 Ene",
+          "time": "Lun/Mié/Vie · Mar/Jue",
+          "channel": "IG + TT + Shorts + LI",
+          "format": "3 Videos · 2 Carruseles · 4 Stories",
+          "asset_id": "r33, r34, v3-01, c11, s12",
+          "title": "Reels: El médico del futuro · Reparar no es regenerar · La IA vio más | Carruseles: Lo más nuevo va en la punta (c11) + 15 minutos suman | 4 secuencias Stories",
+          "treatment": "100% Horizonte Cálido: rostros sin grano en 3 Reels + carruseles foto/Crema",
+          "positioning": "Ciencia profunda. Criterio humano.",
+          "trigger": "TEST / INFO",
+          "status": "en_archivo_migrar"
+        },
+        {
+          "date": "Sem 11–17 Ene",
+          "time": "Lun/Mié/Vie · Mar/Jue",
+          "channel": "IG + TT + Shorts + LI",
+          "format": "3 Videos · 2 Carruseles · 4 Stories",
+          "asset_id": "r11, r15, e07, c08, c10",
+          "title": "Reels: Longevidad no es geriatría (Flor) · Somos una pila · E07 VO₂ máx | Carruseles: Su ranking de intervenciones (c08) + No vendemos suplementos (c10) | 4 Stories",
+          "treatment": "Migración completa de portadas y láminas a Horizonte Cálido",
+          "positioning": "Más tiempo siendo vos.",
+          "trigger": "TEST / PARTNER",
+          "status": "en_archivo_migrar"
+        },
+        {
+          "date": "Sem 18–24 Ene",
+          "time": "Lun/Mié/Vie · Mar/Jue",
+          "channel": "IG + TT + Shorts + LI",
+          "format": "3 Videos · 2 Carruseles · 4 Stories",
+          "asset_id": "v3-02, r19, e08, c-med40, c-dietas",
+          "title": "Reels: Apple Watch y fibrilación (Marcelo) · ¿Y si sos del 10%? (Flor) · E08 ApoB | Carruseles: Medicina 4.0 + Lo que comparten las dietas | 4 Stories + 1 Reel callejero Test del Piso",
+          "treatment": "Arranque del motor Growth 2027 (Test del Piso + micro-creadores PPV)",
+          "positioning": "Precisión para el resto de tu vida.",
+          "trigger": "RADAR / TEST",
+          "status": "planificado_growth"
+        },
+        {
+          "date": "Sem 25–31 Ene",
+          "time": "Lun/Mié/Vie · Mar/Jue",
+          "channel": "IG + TT + Shorts + LI",
+          "format": "3 Videos · 2 Carruseles · 4 Stories",
+          "asset_id": "r26, r30, e09, c-hrv, c-grasas",
+          "title": "Reels: Estrés amplifica el dolor (Pablo) · Integrativa no es suplementos · E09 HRV | Carruseles: Qué es el HRV (c07) + Miedo a las grasas | 4 Stories + 1 Reel co-creado Clínica AMBA",
+          "treatment": "Caballo de Troya B2B2C (Reels con directores médicos) + Whitelisting",
+          "positioning": "Tu salud, en continuo.",
+          "trigger": "TEST / PARTNER",
+          "status": "planificado_growth"
+        }
+      ]
+    }
+  ]
+}
