@@ -545,3 +545,27 @@
     }
   });
 })();
+
+
+/* 3D Perspective Tilt + Specular Spotlight on .spot-card (speaker-card style) */
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+  if (reduce || !fine) return;
+  document.querySelectorAll('.spot-card').forEach(function (card) {
+    var tilt = 5.2;
+    card.addEventListener('pointermove', function (e) {
+      var r = card.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width;
+      var y = (e.clientY - r.top) / r.height;
+      card.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+      card.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+      var rx = (0.5 - y) * tilt;
+      var ry = (x - 0.5) * tilt;
+      card.style.transform = 'perspective(900px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translateY(-4px)';
+    });
+    card.addEventListener('pointerleave', function () {
+      card.style.transform = '';
+    });
+  });
+})();
