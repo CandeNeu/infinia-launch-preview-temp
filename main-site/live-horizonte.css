@@ -279,15 +279,52 @@ body {
 }
 
 .hero-trustbar {
-  background: rgba(19, 15, 12, 0.58) !important;
-  border-top: 1px solid rgba(226, 190, 124, 0.16) !important;
+  background: transparent !important;
+  border-top: none !important;
+  max-width: min(1060px, 94vw) !important;
+  flex-wrap: nowrap !important;
+  gap: 28px !important;
+  padding: 0 24px !important;
+  bottom: 36px !important;
 }
 
-/* Strip marquee */
+.hero-trust-item span {
+  font-size: 11.5px !important;
+  letter-spacing: 0.14em !important;
+  color: rgba(244, 239, 231, 0.90) !important;
+}
+
+.hero-trust-div {
+  background: rgba(226, 190, 124, 0.32) !important;
+  height: 18px !important;
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  .hero-trustbar {
+    flex-wrap: wrap !important;
+    gap: 10px 18px !important;
+    bottom: 20px !important;
+  }
+  .hero-trust-div {
+    display: none !important;
+  }
+}
+
+/* Strip marquee — clean light Crema Piedra bar matching original site */
 .fusion-strip {
-  background: #241C16 !important;
-  border-top: 1px solid rgba(226, 190, 124, 0.14) !important;
-  border-bottom: 1px solid rgba(226, 190, 124, 0.14) !important;
+  background: #F4EFE7 !important;
+  border-top: 1px solid rgba(28, 22, 18, 0.08) !important;
+  border-bottom: 1px solid rgba(28, 22, 18, 0.08) !important;
+}
+
+.fusion-strip-lab {
+  color: #7D6C5D !important;
+}
+
+.fusion-marquee-track span {
+  color: #3D2E24 !important;
+  opacity: 0.72 !important;
 }
 
 /* Statement & 76s Video Section */
@@ -428,6 +465,10 @@ body {
 .how-grid .step.feat .n,
 .how-grid .step.feat .dur {
   color: #E2BE7C !important;
+}
+
+.how-grid .step.feat h3 {
+  color: #FAF7F2 !important;
 }
 
 .how-grid .step.feat p {
