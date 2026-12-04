@@ -15,44 +15,48 @@
     h1 { font-family: var(--font-display); font-size: clamp(2rem, 3.8vw, 3.1rem); font-weight: 500; color: var(--espresso); line-height: 1.05; margin-bottom: 10px; }
     h1 em { font-style: italic; color: var(--gold-text); }
 
-    /* Flow Tabs */
     .flow-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 26px; }
     .f-tab { padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--white); color: var(--ink-soft); font-family: var(--font-sans); font-size: 13px; font-weight: 600; cursor: pointer; transition: .18s; display: inline-flex; align-items: center; gap: 7px; }
     .f-tab small { font-family: var(--font-mono); font-size: 10px; color: var(--gold-text); }
     .f-tab.active { background: var(--espresso); color: var(--cream); border-color: var(--espresso); }
     .f-tab.active small { color: var(--gold-light); }
 
-    .workspace { display: grid; grid-template-columns: 380px 1fr; gap: 30px; align-items: start; }
+    .workspace { display: grid; grid-template-columns: 396px 1fr; gap: 30px; align-items: start; }
 
-    /* iPhone IG DM Simulator */
+    /* Interactive iPhone IG DM Simulator */
     .phone { background: #14100D; color: var(--cream); border-radius: 30px; padding: 14px; border: 3px solid #2F251E; box-shadow: 0 26px 60px rgba(28,22,18,.22); position: sticky; top: 20px; }
-    .dm-head { display: flex; align-items: center; gap: 10px; padding: 10px 10px 12px; border-bottom: 1px solid rgba(226,190,124,.16); }
+    .dm-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 10px 12px; border-bottom: 1px solid rgba(226,190,124,.16); }
+    .dm-head__l { display: flex; align-items: center; gap: 10px; }
     .dm-av { width: 34px; height: 34px; border-radius: 50%; background: var(--espresso); border: 1.5px solid var(--gold); display: flex; align-items: center; justify-content: center; }
     .dm-av img { width: 18px; height: 18px; }
-    .dm-body { height: 470px; overflow-y: auto; padding: 14px 8px; display: flex; flex-direction: column; gap: 10px; }
-    .msg { max-width: 86%; padding: 10px 13px; border-radius: 16px; font-size: 12.8px; line-height: 1.45; white-space: pre-line; }
+    .dm-body { height: 430px; overflow-y: auto; padding: 14px 8px; display: flex; flex-direction: column; gap: 10px; }
+    .msg { max-width: 88%; padding: 10px 13px; border-radius: 16px; font-size: 12.6px; line-height: 1.46; white-space: pre-line; word-break: break-word; }
     .msg--bot { align-self: flex-start; background: #2A201A; border: 1px solid rgba(226,190,124,.22); color: var(--cream); border-bottom-left-radius: 4px; }
-    .msg--user { align-self: flex-end; background: var(--gold); color: var(--espresso); font-weight: 500; border-bottom-right-radius: 4px; }
-    .msg--sys { align-self: center; font-family: var(--font-mono); font-size: 9.5px; color: var(--gold-light); background: rgba(198,151,82,.12); padding: 4px 10px; border-radius: 99px; }
-    .qr-wrap { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 6px 4px; border-top: 1px solid rgba(226,190,124,.14); }
-    .qr-btn { padding: 8px 12px; border-radius: 999px; border: 1px solid var(--gold); background: rgba(198,151,82,.14); color: var(--gold-light); font-family: var(--font-sans); font-size: 11.5px; font-weight: 600; cursor: pointer; transition: .15s; }
+    .msg--user { align-self: flex-end; background: var(--gold); color: var(--espresso); font-weight: 600; border-bottom-right-radius: 4px; }
+    .msg--sys { align-self: center; font-family: var(--font-mono); font-size: 9.5px; color: var(--gold-light); background: rgba(198,151,82,.14); padding: 4px 10px; border-radius: 99px; text-align: center; }
+    .msg a { color: var(--gold-light); text-decoration: underline; }
+    .qr-wrap { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 6px 6px; border-top: 1px solid rgba(226,190,124,.14); min-height: 44px; align-items: center; }
+    .qr-btn { padding: 8px 12px; border-radius: 999px; border: 1px solid var(--gold); background: rgba(198,151,82,.16); color: var(--gold-light); font-family: var(--font-sans); font-size: 11.5px; font-weight: 600; cursor: pointer; transition: .15s; }
     .qr-btn:hover { background: var(--gold); color: var(--espresso); }
-    .dm-reset { width: 100%; margin-top: 8px; padding: 8px; border-radius: 10px; border: 1px solid rgba(226,190,124,.22); background: transparent; color: var(--muted); font-family: var(--font-mono); font-size: 10.5px; cursor: pointer; }
-    .dm-reset:hover { color: var(--cream); border-color: var(--gold); }
+    .dm-input-row { display: flex; gap: 6px; margin-top: 6px; }
+    .dm-input-row input { flex: 1; height: 36px; border-radius: 999px; border: 1px solid rgba(226,190,124,.28); background: #221A15; color: var(--cream); padding: 0 13px; font-family: var(--font-sans); font-size: 12px; outline: none; }
+    .dm-input-row input:focus { border-color: var(--gold); }
+    .dm-input-row button { padding: 0 14px; border-radius: 999px; border: none; background: var(--gold); color: var(--espresso); font-weight: 600; font-size: 11.5px; cursor: pointer; }
+    .dm-reset { background: transparent; border: 1px solid rgba(226,190,124,.28); color: var(--gold-light); border-radius: 999px; padding: 4px 10px; font-family: var(--font-mono); font-size: 10px; cursor: pointer; }
+    .dm-reset:hover { background: rgba(198,151,82,.16); }
 
-    /* Blueprint Spec Panel */
     .spec-card { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 28px; box-shadow: 0 14px 36px rgba(28,22,18,.06); }
     .spec-card h2 { font-family: var(--font-display); font-size: 2rem; color: var(--espresso); line-height: 1.1; margin-bottom: 8px; }
     .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0 22px; }
     .meta-box { background: var(--cream); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
     .meta-box small { display: block; font-family: var(--font-mono); font-size: 9.5px; color: var(--gold-text); margin-bottom: 4px; }
     .meta-box strong { font-size: 13px; color: var(--espresso); }
-    .step-list { display: grid; gap: 14px; margin-top: 14px; }
-    .node { background: var(--cream); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 10px; padding: 15px 18px; }
+    .step-list { display: grid; gap: 12px; margin-top: 14px; }
+    .node { background: var(--cream); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 10px; padding: 14px 16px; }
     .node__head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; flex-wrap: wrap; }
     .node__id { font-family: var(--font-mono); font-size: 10.5px; color: var(--gold-text); font-weight: 600; }
     .node__tag { font-family: var(--font-mono); font-size: 10px; padding: 2px 8px; border-radius: 99px; background: var(--espresso); color: var(--gold-light); }
-    .node p { font-size: 13.8px; color: var(--ink); white-space: pre-line; }
+    .node p { font-size: 13.5px; color: var(--ink); white-space: pre-line; word-break: break-word; }
 
     .arch-table { width: 100%; border-collapse: collapse; margin-top: 28px; background: var(--white); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
     .arch-table th, .arch-table td { padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: 13px; }
@@ -75,34 +79,37 @@
   </header>
 
   <main class="wrap">
-    <span class="kicker">CAPTURA DM INSTAGRAM · META 24H COMPLIANT · B2C + B2B ROUTING</span>
+    <span class="kicker">CAPTURA DM INSTAGRAM · POSICIONAMIENTO B2C Y B2B · META 24H COMPLIANT</span>
     <h1>Flujos ManyChat <em>+ Simulador DM en Vivo</em></h1>
-    <p style="max-width:74ch;font-size:14.5px;color:var(--ink-soft);">
-      5 automatizaciones listas para cargar en ManyChat y conectar con Reels, Carruseles, Stories y DMs orgánicos. Probá cada flujo en vivo en el simulador de la izquierda haciendo clic en los botones de respuesta rápida.
+    <p style="max-width:76ch;font-size:14.5px;color:var(--ink-soft);">
+      Probá cualquier flujo tocando los botones de respuesta rápida o escribiendo una palabra clave real en el simulador (<code>SUMMIT</code>, <code>INFO</code>, <code>TEST</code>, <code>PRECIO</code>, <code>PARTNER</code>, <code>CLINICA</code>).
     </p>
 
     <div class="flow-tabs" id="flow-tabs"></div>
 
     <div class="workspace">
-      <!-- LIVE IG DM SIMULATOR -->
       <section class="phone">
         <div class="dm-head">
-          <div class="dm-av"><img src="../shared/logo/infinia-mark-horizonte-on-dark.svg" alt="Infinia" /></div>
-          <div>
-            <strong style="font-size:13px;display:block;color:var(--cream);">infinialongevity</strong>
-            <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--gold-light);">SIMULADOR MANYCHAT · ACTIVO</span>
+          <div class="dm-head__l">
+            <div class="dm-av"><img src="../shared/logo/infinia-mark-horizonte-on-dark.svg" alt="Infinia" /></div>
+            <div>
+              <strong style="font-size:13px;display:block;color:var(--cream);">infinialongevity</strong>
+              <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--gold-light);">SIMULADOR ACTIVO</span>
+            </div>
           </div>
+          <button type="button" class="dm-reset" id="dm-reset">↻ Reiniciar</button>
         </div>
         <div class="dm-body" id="dm-body"></div>
         <div class="qr-wrap" id="qr-wrap"></div>
-        <button type="button" class="dm-reset" id="dm-reset">↻ Reiniciar simulación de este flujo</button>
+        <form class="dm-input-row" id="dm-form">
+          <input type="text" id="dm-input" placeholder="Escribí SUMMIT, TEST, PARTNER..." autocomplete="off" />
+          <button type="submit">Enviar</button>
+        </form>
       </section>
 
-      <!-- SPEC BLUEPRINT -->
       <section class="spec-card" id="spec-panel"></section>
     </div>
 
-    <!-- TAGS & WEBHOOK ARCHITECTURE TABLE -->
     <table class="arch-table">
       <thead>
         <tr>
@@ -112,251 +119,34 @@
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td><code>mc_b2c_summit_interest</code></td>
-          <td>El usuario elige «Para mi salud» en Flow 01, 02 o 03.</td>
-          <td>LP-A B2C (<code>?utm_medium=manychat</code>) + secuencia Email Consumers.</td>
-        </tr>
-        <tr>
-          <td><code>mc_b2b_partner_interest</code></td>
-          <td>El usuario elige «Soy profesional / clínica» o escribe <code>PARTNER</code>.</td>
-          <td>LP-A B2B Standalone (<code>landing-b2b/</code>) + Email Partners + aviso CRM.</td>
-        </tr>
-        <tr>
-          <td><code>mc_high_intent_test</code></td>
-          <td>Escribe <code>TEST</code>, <code>PRECIO</code> o <code>PLANES</code> por DM.</td>
-          <td>Lista prioritaria apertura post-17/12 (sin vender antes de fecha oficial).</td>
-        </tr>
-        <tr>
-          <td><code>mc_optin_summit_reminder</code></td>
-          <td>Toca «Avisame 1 hora antes» dentro de ventana 24 h (Meta OTN / Recurring).</td>
-          <td>Dispara recordatorio 16/12 y 17/12 18:00 ART + backup por email.</td>
-        </tr>
-        <tr>
-          <td><code>cf_email</code> · <code>cf_b2b_role</code> · <code>cf_city</code></td>
-          <td>Campos capturados en DM opcional antes del link.</td>
-          <td>Webhook Make/Zapier → lista de espera (cero datos clínicos en Meta/ManyChat).</td>
-        </tr>
+        <tr><td><code>mc_b2c_summit_interest</code></td><td>Elige «Es para mi salud (B2C)» en Flow 01, 02 o 03.</td><td>LP-A B2C (<code>?utm_medium=manychat</code>) + secuencia Email Consumers.</td></tr>
+        <tr><td><code>mc_b2b_partner_interest</code></td><td>Elige «Soy profesional / clínica» o escribe <code>PARTNER</code>/<code>CLINICA</code>.</td><td>LP-A / LP-C B2B Standalone + Email Partners + aviso CRM.</td></tr>
+        <tr><td><code>mc_high_intent_test</code></td><td>Escribe <code>TEST</code>, <code>PRECIO</code> o <code>PLANES</code> por DM.</td><td>Lista prioritaria apertura post-17/12 (sin vender antes del ok).</td></tr>
+        <tr><td><code>mc_optin_summit_reminder</code></td><td>Toca «Avisame 1 hora antes» dentro de ventana 24 h (Meta OTN).</td><td>Dispara recordatorio 16/12 y 17/12 18:00 ART + backup email.</td></tr>
+        <tr><td><code>cf_email</code> · <code>cf_b2b_role</code> · <code>cf_city</code></td><td>Campos opcionales capturados en DM antes del link.</td><td>Webhook Make/Zapier → lista de espera (cero datos clínicos en Meta).</td></tr>
       </tbody>
     </table>
   </main>
 
   <script>
-    const FLOWS = [
-      {
-        id: "f1",
-        code: "FLOW 01",
-        title: "Comment-to-DM (Reels & Posts)",
-        trigger: "Comentario con «SUMMIT», «INFO» o «LONGEVIDAD»",
-        goal: "Capturar leads desde el feed sin pedir link en bio y rutear B2C vs. B2B",
-        compliance: "3 respuestas públicas rotativas + DM inmediato dentro de 24h",
-        publicReplies: [
-          "¡Te lo mandamos por mensaje directo! Revisá tu bandeja.",
-          "Listo, ahí tenés el acceso en tus mensajes.",
-          "¡Genial! Te escribimos por privado con el link."
-        ],
-        startNode: "n1",
-        nodes: {
-          n1: {
-            sys: "Trigger: Comentó «SUMMIT» en Reel",
-            text: "¡Gracias por comentar! El jueves 17 de diciembre a las 19 h abrimos el Summit de Prelanzamiento de Infinia (online y gratuito).
-
-Para pasarte el link exacto, contame:",
-            tag: "mc_comment_summit",
-            replies: [
-              { label: "Es para mi salud", next: "b2c" },
-              { label: "Soy profesional / clínica", next: "b2b" }
-            ]
-          },
-          b2c: {
-            text: "Perfecto. En este encuentro el equipo médico explica cómo leemos +100 biomarcadores y 14 días de datos reales en conjunto — con datos, no con promesas.
-
-Reservá tu lugar gratis acá (tarda 20 segundos):
-👉 infinia-longevity.com/landing/?utm_source=instagram&utm_medium=manychat&utm_content=comment_summit",
-            tag: "mc_b2c_summit_interest",
-            replies: [
-              { label: "Avisame 1 hora antes", next: "rem" },
-              { label: "Quiero ver el adelanto 90s", next: "vsl" }
-            ]
-          },
-          b2b: {
-            text: "Excelente, tenemos un espacio separado para médicos, especialistas y directores de clínica con el reporte clínico de ejemplo y el modelo operativo B2B (Ley 17.132).
-
-Podés pedir la ficha técnica y el acceso profesional acá:
-👉 infinia-longevity.com/landing-b2b/?utm_source=instagram&utm_medium=manychat&utm_content=b2b_router",
-            tag: "mc_b2b_partner_interest",
-            replies: [
-              { label: "Soy médico independiente", next: "b2b_ok" },
-              { label: "Represento una clínica", next: "b2b_ok" }
-            ]
-          },
-          rem: {
-            text: "Anotado. Te enviamos un recordatorio por acá el 17/12 antes de empezar (y el enlace definitivo llega a tu correo apenas te registres).",
-            tag: "mc_optin_summit_reminder",
-            replies: []
-          },
-          vsl: {
-            text: "Acá tenés el adelanto clínico de 90 segundos mostrando cómo se lee un reporte integrado:
-👉 infinia-longevity.com/landing-c-vsl/?utm_source=instagram&utm_medium=manychat",
-            tag: "mc_vsl_clicked",
-            replies: []
-          },
-          b2b_ok: {
-            text: "Perfecto, dejamos etiquetado tu perfil profesional para enviarte también el walkthrough del portal médico apenas completes el formulario B2B.",
-            tag: "cf_b2b_role_captured",
-            replies: []
-          }
-        }
-      },
-      {
-        id: "f2",
-        code: "FLOW 02",
-        title: "Story Poll & Reply Trigger",
-        trigger: "Respuesta o reacción a IG Stories (4x/semana)",
-        goal: "Convertir espectadores tibios de Stories en registros confirmados",
-        compliance: "100% opt-in por interacción directa en Historia",
-        startNode: "s1",
-        nodes: {
-          s1: {
-            sys: "Trigger: Respondió encuesta «¿Te dijeron está todo normal?»",
-            text: "Pasa muchísimo: el rango «normal» de laboratorio compara contra el promedio poblacional, no contra tu mejor versión preventiva.
-
-El 17/12 mostramos en detalle qué marcadores miramos juntos. ¿Te paso el acceso gratis?",
-            tag: "mc_story_engaged",
-            replies: [
-              { label: "Sí, pasame el acceso", next: "s_yes" },
-              { label: "Prefiero leer primero", next: "s_read" }
-            ]
-          },
-          s_yes: {
-            text: "Acá tenés el registro directo (online y gratuito, 17/12 · 19 h):
-👉 infinia-longevity.com/landing/?utm_source=instagram&utm_medium=story_dm",
-            tag: "mc_b2c_summit_interest",
-            replies: []
-          },
-          s_read: {
-            text: "Genial, te dejo el informe editorial breve (*Por qué tus análisis dicen normal y tu biología cuenta otra historia*):
-👉 infinia-longevity.com/landing-b-editorial/?utm_source=instagram&utm_medium=story_dm",
-            tag: "mc_editorial_reader",
-            replies: []
-          }
-        }
-      },
-      {
-        id: "f3",
-        code: "FLOW 03",
-        title: "DM Keyword (TEST / PRECIO / PLANES)",
-        trigger: "Usuario escribe «TEST», «PRECIO», «VALOR» o «PLANES»",
-        goal: "Educar sin hard-sell prematuro pre-17/12 y capturar alta intención",
-        compliance: "Respeta regla editorial: sin publicar precios definitivos ni descuentos antes del ok oficial",
-        startNode: "t1",
-        nodes: {
-          t1: {
-            sys: "Trigger: Envió DM «Hola, cuánto sale el Test?»",
-            text: "Todavía estamos cerrando el piloto clínico y abrimos los primeros lugares el jueves 17 de diciembre en el Summit de Prelanzamiento.
-
-El programa arranca con el Test Infinia (+100 biomarcadores, 14 días de glucosa continua, InBody y devolución 1:1 con médico) y sigue con membresías del Club.",
-            tag: "mc_high_intent_test",
-            replies: [
-              { label: "Quiero prioridad al abrir", next: "t_wl" },
-              { label: "Consulto como médico/clínica", next: "t_b2b" }
-            ]
-          },
-          t_wl: {
-            text: "Anotate sin compromiso acá para entrar al Summit del 17/12 y recibir primero el aviso de apertura (incluye el beneficio de bienvenida para los asistentes):
-👉 infinia-longevity.com/landing/?utm_source=instagram&utm_medium=dm_keyword_test",
-            tag: "mc_b2c_summit_interest",
-            replies: []
-          },
-          t_b2b: {
-            text: "Para profesionales y clínicas manejamos condiciones y ficha técnica aparte. Te paso el acceso directo B2B:
-👉 infinia-longevity.com/main-site/partners.html?utm_source=instagram&utm_medium=dm_b2b",
-            tag: "mc_b2b_partner_interest",
-            replies: []
-          }
-        }
-      },
-      {
-        id: "f4",
-        code: "FLOW 04",
-        title: "Show-Up & Countdown Reminders",
-        trigger: "Etiqueta mc_optin_summit_reminder (16/12 y 17/12)",
-        goal: "Subir asistencia real del 17/12 19:00 ART junto al email",
-        compliance: "Requiere opt-in previo (Meta Recurring Notification) + backup por email",
-        startNode: "r1",
-        nodes: {
-          r1: {
-            sys: "Disparo programado · Mié 16/12 19:00 ART",
-            text: "Mañana a las 19 h estrenamos el Summit de Prelanzamiento de Infinia.
-
-¿Ya te llegó el mail de confirmación a tu casilla?",
-            tag: "mc_rem_24h_sent",
-            replies: [
-              { label: "Sí, todo listo", next: "r_ok" },
-              { label: "No lo encuentro", next: "r_fix" }
-            ]
-          },
-          r_ok: {
-            text: "Excelente. Mañana 18:30 te dejamos el enlace a mano por acá también para que entres en un toque.",
-            tag: "mc_confirmed_attendee",
-            replies: []
-          },
-          r_fix: {
-            text: "Revisá Promociones o Spam buscando «Infinia Longevity», o volvé a dejar tu mail en 10 segundos acá para reenviarte el acceso:
-👉 infinia-longevity.com/landing/?utm_source=instagram&utm_medium=manychat_recovery",
-            tag: "mc_email_recovery",
-            replies: []
-          }
-        }
-      },
-      {
-        id: "f5",
-        code: "FLOW 05",
-        title: "B2B Partner Fast-Track",
-        trigger: "Comentario o DM «PARTNER», «MEDICO» o «CLINICA»",
-        goal: "Calificar profesionales y clínicas y enviarlos al recorrido B2B standalone",
-        compliance: "Enmarca Ley 17.132 art. 20 desde el primer contacto (fee fijo institucional)",
-        startNode: "p1",
-        nodes: {
-          p1: {
-            sys: "Trigger: Escribió «PARTNER» por DM",
-            text: "Gracias por escribirnos. En Infinia ofrecemos infraestructura clínica llave en mano (+100 biomarcadores, CGM 14 días, briefing IA pre-consulta) para profesionales independientes y centros médicos.
-
-¿Desde qué rol nos consultás?",
-            tag: "mc_b2b_partner_interest",
-            replies: [
-              { label: "Médico / Especialista", next: "p_doc" },
-              { label: "Director de clínica", next: "p_clinic" }
-            ]
-          },
-          p_doc: {
-            text: "Genial. Te paso el recorrido de 90 segundos del Portal Médico y el acceso al dosier técnico para profesionales asociados (honorario médico fijo por devolución):
-👉 infinia-longevity.com/landing-c-vsl-b2b/?utm_source=instagram&utm_medium=manychat_b2b_doc",
-            tag: "cf_b2b_role:medico",
-            replies: []
-          },
-          p_clinic: {
-            text: "Perfecto. Para clínicas trabajamos con fee fijo institucional de plataforma y logística a persona jurídica (cumplimiento estricto Ley 17.132 art. 20).
-
-Podés ver el modelo y solicitar una reunión 1:1 acá:
-👉 infinia-longevity.com/main-site/partners.html?utm_source=instagram&utm_medium=manychat_b2b_clinic",
-            tag: "cf_b2b_role:clinica",
-            replies: []
-          }
-        }
-      }
-    ];
-
+    const FLOWS = [{"id": "f1", "code": "FLOW 01", "title": "Comment-to-DM (Reels & Posts)", "trigger": "Comentario «SUMMIT», «INFO» o «LONGEVIDAD»", "goal": "Capturar leads desde el feed y rutear B2C (Más tiempo siendo vos) vs. B2B (Partners)", "compliance": "3 respuestas públicas rotativas + DM inmediato dentro de ventana 24 h", "publicReplies": ["Te mandamos el acceso por mensaje directo. Revisá tu bandeja.", "Listo, ahí tenés el link en tus mensajes.", "Genial, te escribimos por privado con los detalles del 17/12."], "startNode": "n1", "nodes": {"n1": {"sys": "Trigger: Comentó «SUMMIT» en Reel", "text": "Gracias por comentar. El jueves 17 de diciembre a las 19 h abrimos el Summit de Prelanzamiento de Infinia (online y gratuito): precisión para el resto de tu vida, con datos y no con promesas.\n\nPara enviarte el acceso correcto, contame:", "tag": "mc_comment_summit", "replies": [{"label": "Es para mi salud (B2C)", "next": "b2c"}, {"label": "Soy profesional / clínica (B2B)", "next": "b2b"}]}, "b2c": {"text": "Perfecto. Tu salud no es una foto suelta: el 17/12 nuestro equipo médico muestra cómo leemos +100 biomarcadores y 14 días reales en conjunto para darte claridad.\n\nReservá tu lugar gratis acá (tarda 20 segundos):\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing/?utm_source=instagram&utm_medium=manychat&utm_content=comment_summit", "tag": "mc_b2c_summit_interest", "replies": [{"label": "Avisame 1 hora antes", "next": "rem"}, {"label": "Ver adelanto clínico 90s", "next": "vsl"}]}, "b2b": {"text": "Excelente. Ciencia profunda y criterio humano: tenemos un circuito dedicado para médicos y clínicas («cada devolución es tu consulta, con pacientes que llegan medidos», marco Ley 17.132 art. 20).\n\nSolicitá el reporte clínico de ejemplo y la ficha técnica B2B acá:\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing-b2b/?utm_source=instagram&utm_medium=manychat&utm_content=b2b_router", "tag": "mc_b2b_partner_interest", "replies": [{"label": "Soy médico independiente", "next": "b2b_doc"}, {"label": "Dirijo una clínica / centro", "next": "b2b_clinic"}]}, "rem": {"text": "Listo. Quedás anotado para recibir un recordatorio por acá el 17/12 antes de las 19 h (y el link oficial también te llega por correo apenas te registres). Más tiempo siendo vos.", "tag": "mc_optin_summit_reminder", "replies": []}, "vsl": {"text": "Acá tenés el adelanto clínico de 90 segundos mostrando cómo se ve una lectura integrada de +100 biomarcadores:\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing-c-vsl/?utm_source=instagram&utm_medium=manychat", "tag": "mc_vsl_clicked", "replies": []}, "b2b_doc": {"text": "Anotado como profesional independiente. Además del dosier, te dejamos el recorrido de 90s del Portal Médico (honorario fijo por devolución; la IA ayuda, el profesional decide):\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing-c-vsl-b2b/", "tag": "cf_b2b_role:medico", "replies": []}, "b2b_clinic": {"text": "Anotado como clínica / centro médico. Trabajamos con fee fijo institucional de plataforma y logística a persona jurídica (estricto cumplimiento Ley 17.132 art. 20). Podés revisar la propuesta institucional acá:\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/main-site/partners.html", "tag": "cf_b2b_role:clinica", "replies": []}}}, {"id": "f2", "code": "FLOW 02", "title": "Story Poll & Reply Trigger", "trigger": "Respuesta o voto en IG Stories (4x/semana)", "goal": "Convertir respuestas tibias de Stories en registros al 17/12", "compliance": "100% opt-in por interacción directa en Historia", "startNode": "s1", "nodes": {"s1": {"sys": "Trigger: Respondió encuesta «¿Te dijeron está todo normal?»", "text": "Pasa muchísimo: la medicina de la foto suelta compara tus análisis contra el promedio poblacional, no contra tu mejor horizonte preventivo.\n\nEl 17/12 mostramos cómo leer tu biología en continuo. ¿Te paso el acceso gratuito?", "tag": "mc_story_engaged", "replies": [{"label": "Sí, pasame el acceso", "next": "s_yes"}, {"label": "Prefiero leer primero", "next": "s_read"}]}, "s_yes": {"text": "Acá tenés el registro directo al Summit del 17/12 · 19 h (online y sin costo):\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing/?utm_source=instagram&utm_medium=story_dm", "tag": "mc_b2c_summit_interest", "replies": []}, "s_read": {"text": "Te dejo el informe editorial breve («Por qué tus análisis dicen normal y tu biología cuenta otra historia»):\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing-b-editorial/?utm_source=instagram&utm_medium=story_dm", "tag": "mc_editorial_reader", "replies": []}}}, {"id": "f3", "code": "FLOW 03", "title": "DM Keyword (TEST / PRECIO / PLANES)", "trigger": "Usuario escribe «TEST», «PRECIO», «VALOR» o «PLANES»", "goal": "Responder con serenidad clínica y capturar alta intención sin hard-sell pre-17/12", "compliance": "Sin descuentos no aprobados; respeta ADR-0240 (sin claims prohibidos)", "startNode": "t1", "nodes": {"t1": {"sys": "Trigger: Envió DM «Hola, cuánto sale el Test?»", "text": "Estamos cerrando el piloto clínico y abrimos los primeros lugares el jueves 17 de diciembre en el Summit de Prelanzamiento.\n\nTu recorrido arranca con el Test Infinia (Lectura 360° de +100 biomarcadores, 14 días reales de glucosa continua, InBody y devolución médica de 45 min) y continúa con acompañamiento del Club.", "tag": "mc_high_intent_test", "replies": [{"label": "Quiero prioridad al abrir", "next": "t_wl"}, {"label": "Consulto como profesional", "next": "t_b2b"}]}, "t_wl": {"text": "Anotate sin compromiso acá para entrar al Summit del 17/12 y recibir primero la apertura de cupos:\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing/?utm_source=instagram&utm_medium=dm_keyword_test", "tag": "mc_b2c_summit_interest", "replies": []}, "t_b2b": {"text": "Para médicos y clínicas trabajamos con ficha técnica y acuerdos institucionales dedicados. Te dejo el acceso B2B:\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/main-site/partners.html?utm_source=instagram&utm_medium=dm_b2b", "tag": "mc_b2b_partner_interest", "replies": []}}}, {"id": "f4", "code": "FLOW 04", "title": "Show-Up & Countdown Reminders", "trigger": "Etiqueta mc_optin_summit_reminder (16/12 y 17/12)", "goal": "Maximizar asistencia real el 17/12 19:00 ART junto al email", "compliance": "Meta Recurring Notification con opt-in previo + recuperación de email", "startNode": "r1", "nodes": {"r1": {"sys": "Disparo programado · Mié 16/12 19:00 ART", "text": "Mañana a las 19 h estrenamos el Summit de Prelanzamiento de Infinia. Más tiempo siendo vos — con datos, no con promesas.\n\n¿Ya recibiste el mail de confirmación en tu casilla?", "tag": "mc_rem_24h_sent", "replies": [{"label": "Sí, todo listo", "next": "r_ok"}, {"label": "No lo encuentro", "next": "r_fix"}]}, "r_ok": {"text": "Excelente. Mañana a las 18:30 te dejamos el enlace a mano por acá también para que entres en un toque.", "tag": "mc_confirmed_attendee", "replies": []}, "r_fix": {"text": "Buscá «Infinia Longevity» en Promociones o Spam, o volvé a dejar tu correo en 10 segundos acá para reenviarte el acceso:\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing/?utm_source=instagram&utm_medium=manychat_recovery", "tag": "mc_email_recovery", "replies": []}}}, {"id": "f5", "code": "FLOW 05", "title": "B2B Partner Fast-Track", "trigger": "Comentario o DM «PARTNER», «MEDICO» o «CLINICA»", "goal": "Calificar profesionales y clínicas con voz B2B institucional", "compliance": "Explicita Ley 17.132 art. 20 + «La IA ayuda. El profesional decide.»", "startNode": "p1", "nodes": {"p1": {"sys": "Trigger: Escribió «PARTNER» por DM", "text": "Gracias por escribirnos. En Infinia construimos infraestructura clínica llave en mano (+100 biomarcadores, 14 días de CGM, briefing IA pre-consulta) para llevar precisión de largo plazo a tus pacientes.\n\nLa IA ayuda; el profesional decide. ¿Desde qué rol nos consultás?", "tag": "mc_b2b_partner_interest", "replies": [{"label": "Médico / Especialista", "next": "p_doc"}, {"label": "Director de clínica", "next": "p_clinic"}]}, "p_doc": {"text": "Perfecto. Cada devolución es tu consulta, con pacientes que llegan medidos. Mirá el recorrido de 90s del Portal Médico y pedí el caso clínico de ejemplo:\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/landing-c-vsl-b2b/?utm_source=instagram&utm_medium=manychat_b2b_doc", "tag": "cf_b2b_role:medico", "replies": []}, "p_clinic": {"text": "Para clínicas estructuramos un fee fijo institucional de plataforma y logística a persona jurídica (cumplimiento estricto Ley 17.132 art. 20, sin comisiones por derivación).\n\nRevisá el modelo y solicitá una demo 1:1 acá:\nhttps://vincenzodivincenzo.github.io/infinia-launch-preview-temp/main-site/partners.html?utm_source=instagram&utm_medium=manychat_b2b_clinic", "tag": "cf_b2b_role:clinica", "replies": []}}}];
     const tabsEl = document.getElementById("flow-tabs");
     const dmBody = document.getElementById("dm-body");
     const qrWrap = document.getElementById("qr-wrap");
     const specPanel = document.getElementById("spec-panel");
+    const dmForm = document.getElementById("dm-form");
+    const dmInput = document.getElementById("dm-input");
     let currentFlow = FLOWS[0];
+
+    function linkify(text) {
+      const safe = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      return safe.replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+    }
 
     function appendMsg(cls, txt) {
       const div = document.createElement("div");
       div.className = "msg " + cls;
-      div.textContent = txt;
+      div.innerHTML = linkify(txt);
       dmBody.appendChild(div);
       dmBody.scrollTop = dmBody.scrollHeight;
     }
@@ -399,7 +189,7 @@ Podés ver el modelo y solicitar una reunión 1:1 acá:
             <span class="node__id">NODO · ${nid.toUpperCase()}</span>
             <span class="node__tag">${n.tag}</span>
           </div>
-          <p>${n.text}</p>
+          <p>${linkify(n.text)}</p>
         </div>
       `).join("");
 
@@ -416,6 +206,21 @@ Podés ver el modelo y solicitar una reunión 1:1 acá:
         <div class="step-list">${nodeList}</div>
       `;
     }
+
+    dmForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const raw = dmInput.value.trim();
+      if (!raw) return;
+      dmInput.value = "";
+      const q = raw.toUpperCase();
+      let target = FLOWS[0];
+      if (q.includes("PARTNER") || q.includes("MEDICO") || q.includes("MÉDICO") || q.includes("CLINICA") || q.includes("CLÍNICA")) target = FLOWS[4];
+      else if (q.includes("TEST") || q.includes("PRECIO") || q.includes("PLAN") || q.includes("VALOR")) target = FLOWS[2];
+      else if (q.includes("RECORD") || q.includes("17") || q.includes("HORA")) target = FLOWS[3];
+      else if (q.includes("NORMAL") || q.includes("HISTORIA") || q.includes("STORY")) target = FLOWS[1];
+      selectFlow(target);
+      appendMsg("msg--user", raw);
+    });
 
     FLOWS.forEach((f) => {
       const b = document.createElement("button");
