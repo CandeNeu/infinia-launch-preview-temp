@@ -569,3 +569,52 @@
     });
   });
 })();
+
+
+/* Interactive testimonials: role filter + click-to-expand longitudinal snapshot */
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.testimonio.spot-card'));
+  var pills = Array.prototype.slice.call(document.querySelectorAll('[data-testi-filter]'));
+  if (!cards.length) return;
+
+  function toggleCard(card) {
+    var on = !card.classList.contains('is-expanded');
+    card.classList.toggle('is-expanded', on);
+    var btn = card.querySelector('.testi-toggle');
+    var delta = card.querySelector('.testi-delta');
+    if (btn) {
+      btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var base = card.getAttribute('data-role') === 'medico' ? 'impacto' : 'evolución';
+      btn.textContent = on ? 'Ocultar −' : ('Ver ' + base + ' +');
+    }
+    if (delta) delta.setAttribute('aria-hidden', on ? 'false' : 'true');
+  }
+
+  cards.forEach(function (card) {
+    card.addEventListener('click', function () { toggleCard(card); });
+    card.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleCard(card);
+      }
+    });
+  });
+
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function () {
+      var f = pill.getAttribute('data-testi-filter');
+      pills.forEach(function (p) {
+        var active = p === pill;
+        p.classList.toggle('is-active', active);
+        p.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      cards.forEach(function (c) {
+        var match = (f === 'all') || (c.getAttribute('data-role') === f);
+        c.classList.toggle('is-dimmed', !match);
+        if (match && f !== 'all' && !c.classList.contains('is-expanded')) {
+          toggleCard(c);
+        }
+      });
+    });
+  });
+})();

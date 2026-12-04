@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Infinia Longevity — Precisión para el resto de tu vida</title>
   <meta name="description" content="Medicina de precisión para la longevidad: +100 biomarcadores, 14 días reales de monitoreo y devolución médica 1:1. Con datos, no con promesas." />
-  <link rel="stylesheet" href="../shared/horizonte.css?v=4" />
-  <link rel="stylesheet" href="live-horizonte.css?v=4" />
+  <link rel="stylesheet" href="../shared/horizonte.css?v=5" />
+  <link rel="stylesheet" href="live-horizonte.css?v=5" />
 </head>
 <body>
 
@@ -300,10 +300,10 @@
         <p class="section-head-lede">No terminamos en un PDF. Un médico lee tu línea base completa, diseñamos tu plan clínico y volvemos a medir para ver qué cambió.</p>
       </div>
       <div class="how-grid">
-        <div class="step rv"><div class="n">01</div><span class="dur">14 días reales</span><h3>Lectura 360°</h3><p>Analizamos más de 100 biomarcadores en sangre junto a 14 días de sensor continuo de glucosa, composición corporal InBody, VO&#8322; máx y cognición.</p></div>
-        <div class="step rv"><div class="n">02</div><span class="dur">45 min con especialista</span><h3>Devolución médica</h3><p>Un médico de Infinia interpreta todas tus variables cruzadas, te las explica en profundidad y arma un protocolo clínico personalizado y accionable.</p></div>
-        <div class="step feat rv"><div class="n">03</div><span class="dur">Club Infinia</span><h3>Acompañamiento continuo</h3><p>Sostenés tu plan con seguimiento en la app, health coaching, especialistas en entrenamiento y nutrición, y comunidad enfocada en longevidad.</p></div>
-        <div class="step rv"><div class="n">04</div><span class="dur">1 o 2 veces al año</span><h3>Re-testeo longitudinal</h3><p>Repetimos los estudios bajo el mismo protocolo para comparar tus biomarcadores y tu Índice Infinia contra tu propia línea base. Con datos, no con promesas.</p></div>
+        <div class="step rv spot-card"><div class="n">01</div><span class="dur">14 días reales</span><h3>Lectura 360°</h3><p>Analizamos más de 100 biomarcadores en sangre junto a 14 días de sensor continuo de glucosa, composición corporal InBody, VO&#8322; máx y cognición.</p></div>
+        <div class="step rv spot-card"><div class="n">02</div><span class="dur">45 min con especialista</span><h3>Devolución médica</h3><p>Un médico de Infinia interpreta todas tus variables cruzadas, te las explica en profundidad y arma un protocolo clínico personalizado y accionable.</p></div>
+        <div class="step feat rv spot-card"><div class="n">03</div><span class="dur">Club Infinia</span><h3>Acompañamiento continuo</h3><p>Sostenés tu plan con seguimiento en la app, health coaching, especialistas en entrenamiento y nutrición, y comunidad enfocada en longevidad.</p></div>
+        <div class="step rv spot-card"><div class="n">04</div><span class="dur">1 o 2 veces al año</span><h3>Re-testeo longitudinal</h3><p>Repetimos los estudios bajo el mismo protocolo para comparar tus biomarcadores y tu Índice Infinia contra tu propia línea base. Con datos, no con promesas.</p></div>
       </div>
     </div>
   </section>
@@ -311,52 +311,84 @@
   <!-- ============================================================
        TESTIMONIOS
        ============================================================ -->
-  <section class="section testimonios"><div class="testi-bg" aria-hidden="true"></div>
+  <section class="section testimonios" id="perspectivas"><div class="testi-bg" aria-hidden="true"></div>
     <div class="section-inner">
-      <div class="section-head">
+      <div class="section-head testi-head-row">
         <div>
           <div class="eyebrow" style="margin-bottom:14px">Perspectivas</div>
           <h2 class="serif">Precisión que se siente <em>en cada consulta.</em></h2>
+        </div>
+        <div class="testi-filters" role="tablist" aria-label="Filtrar perspectivas">
+          <button type="button" class="testi-pill is-active" data-testi-filter="all" aria-selected="true">Todos (3)</button>
+          <button type="button" class="testi-pill" data-testi-filter="paciente" aria-selected="false">Pacientes</button>
+          <button type="button" class="testi-pill" data-testi-filter="medico" aria-selected="false">Médicos</button>
         </div>
       </div>
 
       <div class="testimonios-grid">
 
-        <article class="testimonio">
-          <div>
+        <article class="testimonio spot-card" data-role="paciente" tabindex="0">
+          <div class="testi-top-meta">
             <div class="testimonio-mark">"</div>
-            <blockquote>Por primera vez entiendo qué significan mis análisis juntos y qué decisiones concretas tomar durante los próximos meses.</blockquote>
+            <span class="testi-badge">PERFIL CARDIOMETABÓLICO</span>
+          </div>
+          <blockquote>Por primera vez entiendo qué significan mis análisis juntos y qué decisiones concretas tomar durante los próximos meses.</blockquote>
+          <div class="testi-delta" aria-hidden="true">
+            <div class="testi-delta-row"><span>ApoB (6 meses)</span><strong>118 &rarr; 84 mg/dL</strong></div>
+            <div class="testi-delta-bar"><i style="width:78%"></i></div>
+            <div class="testi-delta-row"><span>Tiempo en rango (CGM)</span><strong>74% &rarr; 93%</strong></div>
           </div>
           <div class="testimonio-author">
-            <div class="testimonio-name">Martín R.</div>
-            <div class="testimonio-role">CEO, 42 años · Buenos Aires</div>
+            <div>
+              <div class="testimonio-name">Martín R.</div>
+              <div class="testimonio-role">CEO, 42 años · Buenos Aires</div>
+            </div>
+            <button type="button" class="testi-toggle" aria-expanded="false">Ver evolución +</button>
           </div>
         </article>
 
-        <article class="testimonio">
-          <div>
+        <article class="testimonio spot-card" data-role="paciente" tabindex="0">
+          <div class="testi-top-meta">
             <div class="testimonio-mark">"</div>
-            <blockquote>No es un estudio suelto que queda archivado: es un sistema clínico completo que sigue tu evolución real.</blockquote>
+            <span class="testi-badge">CLUB PLUS · SEGUIMIENTO</span>
+          </div>
+          <blockquote>No es un estudio suelto que queda archivado: es un sistema clínico completo que sigue tu evolución real.</blockquote>
+          <div class="testi-delta" aria-hidden="true">
+            <div class="testi-delta-row"><span>HRV nocturno (RMSSD)</span><strong>46 &rarr; 61 ms</strong></div>
+            <div class="testi-delta-bar"><i style="width:84%"></i></div>
+            <div class="testi-delta-row"><span>Adherencia protocolo</span><strong>91% · Re-test mes 6</strong></div>
           </div>
           <div class="testimonio-author">
-            <div class="testimonio-name">Valentina S.</div>
-            <div class="testimonio-role">Directora de Operaciones, 38 años · Ciudad de México</div>
+            <div>
+              <div class="testimonio-name">Valentina S.</div>
+              <div class="testimonio-role">Directora de Operaciones, 38 años · Ciudad de México</div>
+            </div>
+            <button type="button" class="testi-toggle" aria-expanded="false">Ver evolución +</button>
           </div>
         </article>
 
-        <article class="testimonio">
-          <div>
+        <article class="testimonio spot-card" data-role="medico" tabindex="0">
+          <div class="testi-top-meta">
             <div class="testimonio-mark">"</div>
-            <blockquote>Como médico, me sorprendió la profundidad de la lectura cruzada. Es el nivel de precisión longitudinal que la medicina preventiva debería ofrecer.</blockquote>
+            <span class="testi-badge testi-badge--b2b">PERSPECTIVA CLÍNICA</span>
+          </div>
+          <blockquote>Como médico, me sorprendió la profundidad de la lectura cruzada. Es el nivel de precisión longitudinal que la medicina preventiva debería ofrecer.</blockquote>
+          <div class="testi-delta" aria-hidden="true">
+            <div class="testi-delta-row"><span>Lectura pre-consulta</span><strong>42 min &rarr; 4 min</strong></div>
+            <div class="testi-delta-bar"><i style="width:90%"></i></div>
+            <div class="testi-delta-row"><span>Sistemas integrados</span><strong>6 ejes + CGM 14d</strong></div>
           </div>
           <div class="testimonio-author">
-            <div class="testimonio-name">Dr. Andrés M.</div>
-            <div class="testimonio-role">Cardiólogo, 51 años · Bogotá</div>
+            <div>
+              <div class="testimonio-name">Dr. Andrés M.</div>
+              <div class="testimonio-role">Cardiólogo, 51 años · Bogotá</div>
+            </div>
+            <button type="button" class="testi-toggle" aria-expanded="false">Ver impacto +</button>
           </div>
         </article>
 
       </div>
-      <p class="testi-disclaimer">* Citas ilustrativas del prototipo vigente; antes de publicar a producción se reemplazan por testimonios firmados y verificados del piloto AMBA.</p>
+      <p class="testi-disclaimer">* Citas y métricas ilustrativas del prototipo vigente; antes de publicar a producción se reemplazan por testimonios firmados y verificados del piloto AMBA.</p>
     </div>
   </section>
 
@@ -373,7 +405,7 @@
         <p class="section-head-lede">El Test Infinia establece tu línea base clínica. Las membresías del Club te acompañan a sostener mejoras medibles durante todo el año.</p>
       </div>
 
-      <div class="plan pro plan-test">
+      <div class="plan pro plan-test spot-card">
         <div class="plan-test-main">
           <span class="tag">El punto de partida</span>
           <div class="pname">El Test <em>Infinia</em></div>
@@ -401,7 +433,7 @@
       </div>
 
       <div class="plans-grid plans-grid-club">
-        <div class="plan">
+        <div class="plan spot-card">
           <span class="tag">Plan 1</span>
           <div class="pname">Club</div>
           <div class="plan-price-row">
@@ -418,7 +450,7 @@
           </ul>
           <a href="#cta" class="plan-btn plan-btn-ghost">Me interesa Club</a>
         </div>
-        <div class="plan">
+        <div class="plan spot-card">
           <span class="tag">Plan 2</span>
           <div class="pname">Club Plus</div>
           <div class="plan-price-row">
@@ -435,7 +467,7 @@
           </ul>
           <a href="#cta" class="plan-btn plan-btn-ghost">Me interesa Club Plus</a>
         </div>
-        <div class="plan pro">
+        <div class="plan pro spot-card">
           <span class="tag">Plan 3</span>
           <div class="pname">Club Premium</div>
           <div class="plan-price-row">
@@ -560,6 +592,6 @@
     </div>
   </footer>
 
-  <script src="main-site.js?v=4"></script>
+  <script src="main-site.js?v=5"></script>
 </body>
 </html>

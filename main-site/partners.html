@@ -165,6 +165,46 @@
     .compare-table td:first-child { font-weight: 600; color: var(--espresso); }
     .compare-table td:last-child { color: var(--espresso); background: rgba(198,151,82,.08); font-weight: 500; }
     .legal-box { margin-top: 22px; padding: 18px 22px; border-radius: 12px; background: var(--cream); border: 1px solid rgba(198,151,82,.45); border-left: 4px solid var(--gold); font-size: 13px; color: var(--ink-soft); }
+
+    /* Interactive Clinical Enhancements */
+    .case-switcher { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+    .case-btn { padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(226,190,124,.24); background: rgba(255,255,255,.04); color: #CFC3B3; font-family: var(--font-mono); font-size: 10px; letter-spacing: .04em; cursor: pointer; transition: .18s; }
+    .case-btn:hover { border-color: var(--gold-light); color: var(--cream); }
+    .case-btn.active { background: rgba(226,190,124,.20); border-color: var(--gold-light); color: var(--gold-light); font-weight: 600; }
+    .hud-spark-wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; border-radius: 8px; background: rgba(198,151,82,.09); border: 1px solid rgba(226,190,124,.24); margin-bottom: 10px; }
+    .hud-spark-meta { font-family: var(--font-mono); font-size: 10.5px; color: var(--gold-light); }
+    .hud-spark-meta small { display: block; color: #CFC3B3; font-size: 10px; margin-top: 2px; }
+
+    /* Interactive Clinical Time & Capacity Simulator */
+    .sim-box { margin-top: 32px; background: linear-gradient(155deg, #241C16 0%, #1C1612 68%, #3D2E24 100%); border: 1px solid rgba(226,190,124,.30); border-radius: 18px; padding: 32px; color: var(--cream); display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 32px; align-items: center; }
+    .sim-mode { display: inline-flex; gap: 6px; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.05); border: 1px solid rgba(226,190,124,.22); margin-bottom: 20px; }
+    .sim-mode-btn { border: none; background: transparent; color: #CFC3B3; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .05em; text-transform: uppercase; padding: 7px 14px; border-radius: 999px; cursor: pointer; transition: .18s; }
+    .sim-mode-btn.active { background: linear-gradient(135deg, #E2BE7C, #C69752); color: #130F0C; font-weight: 600; }
+    .sim-field { margin-bottom: 18px; }
+    .sim-label { display: flex; justify-content: space-between; align-items: baseline; font-size: 13.5px; color: #DDD3C6; margin-bottom: 8px; }
+    .sim-label strong { font-family: var(--font-mono); font-size: 14px; color: var(--gold-light); }
+    .sim-range { width: 100%; accent-color: #C69752; cursor: pointer; height: 6px; }
+    .sim-kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .sim-kpi { padding: 18px; border-radius: 12px; background: rgba(19,15,12,.64); border: 1px solid rgba(226,190,124,.20); }
+    .sim-kpi--gold { background: rgba(198,151,82,.14); border-color: rgba(226,190,124,.45); }
+    .sim-kpi-val { font-family: var(--font-display); font-size: 2.3rem; line-height: 1; color: var(--gold-light); margin-bottom: 6px; }
+    .sim-kpi-lbl { font-family: var(--font-mono); font-size: 10px; letter-spacing: .07em; text-transform: uppercase; color: #CFC3B3; line-height: 1.4; }
+
+    /* Interactive 4-Step Clinical Workflow Inspector */
+    .wf-card { cursor: pointer; position: relative; }
+    .wf-card.is-active { background: var(--espresso) !important; border-color: rgba(226,190,124,.48) !important; color: var(--cream) !important; box-shadow: 0 22px 48px -18px rgba(19,15,12,.38); }
+    .wf-card.is-active .kicker { color: var(--gold-light) !important; }
+    .wf-card.is-active h3 { color: var(--cream) !important; }
+    .wf-card.is-active p { color: #DDD3C6 !important; }
+    .wf-detail { margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; background: var(--white); border: 1px solid rgba(198,151,82,.35); border-radius: 14px; padding: 24px; }
+    .wf-col h4 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 8px; }
+    .wf-col p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.55; }
+    .wf-col--infinia { padding-left: 20px; border-left: 1px solid var(--line); }
+
+    @media (max-width: 960px) {
+      .sim-box, .wf-detail { grid-template-columns: 1fr; }
+      .wf-col--infinia { padding-left: 0; border-left: none; padding-top: 16px; border-top: 1px solid var(--line); }
+    }
   </style>
 </head>
 <body>
@@ -222,15 +262,20 @@
       </div>
 
       <!-- INTERACTIVE CLINICIAN WORKSPACE PREVIEW -->
-      <div class="hud-card">
+      <div class="hud-card spot-card">
         <div class="hud-head">
           <span>VISTA MÉDICA · BRIEFING PRE-CONSULTA</span>
-          <span class="live-pill"><span class="live-dot"></span> PACIENTE #042 · DÍA 14</span>
+          <span class="live-pill" id="hudCaseBadge"><span class="live-dot"></span> PACIENTE #042 · DÍA 14</span>
+        </div>
+        <div class="case-switcher" role="tablist" aria-label="Seleccionar caso clínico">
+          <button type="button" class="case-btn active" data-case="cardio">Caso A · Cardiometabólico</button>
+          <button type="button" class="case-btn" data-case="cortisol">Caso B · Fatiga &amp; Cortisol</button>
+          <button type="button" class="case-btn" data-case="vo2">Caso C · Rendimiento 52a</button>
         </div>
         <div class="b2b-tabs">
-          <button class="b2b-tab active" data-b2b="brief">01 · Briefing IA</button>
-          <button class="b2b-tab" data-b2b="cgm">02 · CGM + Labs</button>
-          <button class="b2b-tab" data-b2b="ret">03 · Seguimiento</button>
+          <button type="button" class="b2b-tab active" data-b2b="brief">01 · Briefing IA</button>
+          <button type="button" class="b2b-tab" data-b2b="cgm">02 · CGM + Labs</button>
+          <button type="button" class="b2b-tab" data-b2b="ret">03 · Seguimiento</button>
         </div>
         <div id="b2b-preview"></div>
         <p style="font-size:11px;color:var(--muted);margin-top:12px;padding-top:10px;border-top:1px solid rgba(226,190,124,.14);">
@@ -279,6 +324,49 @@
           </tr>
         </tbody>
       </table>
+
+      <!-- INTERACTIVE CLINICAL CAPACITY SIMULATOR -->
+      <div class="sim-box spot-card" id="simulador-clinico">
+        <div>
+          <span class="kicker kicker--dark">SIMULADOR OPERATIVO · IMPACTO EN TU CONSULTORIO</span>
+          <h3 style="font-size:2rem;color:var(--cream);line-height:1.1;margin-bottom:10px;">Calculá cuánto tiempo clínico <em>recuperás por mes.</em></h3>
+          <p style="font-size:14px;color:#D4C8B8;margin-bottom:18px;">Ajustá tu volumen mensual y el tiempo promedio que hoy invertís cruzando laboratorios, PDFs y métricas antes de cada devolución.</p>
+
+          <div class="sim-mode" role="tablist" aria-label="Tipo de práctica">
+            <button type="button" class="sim-mode-btn active" data-sim-mode="solo">Consultorio individual</button>
+            <button type="button" class="sim-mode-btn" data-sim-mode="clinic">Clínica / Staff (3+ médicos)</button>
+          </div>
+
+          <div class="sim-field">
+            <div class="sim-label"><span>Pacientes en seguimiento longitudinal / mes</span><strong id="simPatVal">18 pacientes</strong></div>
+            <input class="sim-range" id="simPat" type="range" min="5" max="60" step="1" value="18" />
+          </div>
+
+          <div class="sim-field" style="margin-bottom:0;">
+            <div class="sim-label"><span>Minutos actuales leyendo PDFs y preparando cada caso</span><strong id="simMinVal">35 min</strong></div>
+            <input class="sim-range" id="simMin" type="range" min="15" max="55" step="5" value="35" />
+          </div>
+        </div>
+
+        <div class="sim-kpis">
+          <div class="sim-kpi sim-kpi--gold">
+            <div class="sim-kpi-val" id="kpiHours">9,3 hs</div>
+            <div class="sim-kpi-lbl">Horas clínicas recuperadas por mes</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-val" id="kpiPrep">4 min</div>
+            <div class="sim-kpi-lbl">Lectura pre-consulta con Briefing IA</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-val" id="kpiYear">112 hs</div>
+            <div class="sim-kpi-lbl">Capacidad anual liberada para pacientes</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-val">0 hs</div>
+            <div class="sim-kpi-lbl">Carga logística para tu recepción</div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -289,26 +377,36 @@
         <span class="kicker">FLUJO OPERATIVO · 4 PASOS</span>
         <h2>Cómo se integra a tu consultorio <em>sin sumar tareas administrativas.</em></h2>
       </div>
-      <div class="grid-4">
-        <div class="card">
-          <span class="kicker">PASO 01</span>
+      <div class="grid-4" id="wfSteps">
+        <div class="card spot-card wf-card is-active" data-wf="0" tabindex="0" role="button" aria-pressed="true">
+          <span class="kicker">PASO 01 · DÍA 0</span>
           <h3>Alta simplificada</h3>
-          <p>El paciente ingresa al Test Infinia desde tu clínica o consultorio. Nuestro equipo gestiona kit, sensor y turno de extracción.</p>
+          <p>El paciente ingresa al Test Infinia desde tu clínica o consultorio. Sin formularios largos para tu recepción.</p>
         </div>
-        <div class="card">
-          <span class="kicker">PASO 02</span>
+        <div class="card spot-card wf-card" data-wf="1" tabindex="0" role="button" aria-pressed="false">
+          <span class="kicker">PASO 02 · DÍAS 1–14</span>
           <h3>Captura en 14 días</h3>
-          <p>Se consolidan +100 biomarcadores, curva de cortisol, InBody, CGM y datos de wearables sin intervención de tu equipo.</p>
+          <p>+100 biomarcadores, curva de cortisol, InBody, CGM y wearables consolidados sin intervención de tu equipo.</p>
         </div>
-        <div class="card">
-          <span class="kicker">PASO 03</span>
+        <div class="card spot-card wf-card" data-wf="2" tabindex="0" role="button" aria-pressed="false">
+          <span class="kicker">PASO 03 · 45 MIN</span>
           <h3>Devolución clínica</h3>
-          <p>Recibís el tablero pre-armado con correlaciones e Índice Infinia descriptivo para conducir una devolución de alto valor.</p>
+          <p>Recibís el tablero pre-armado con alertas y correlaciones para liderar una consulta profunda de 45 min.</p>
         </div>
-        <div class="card">
-          <span class="kicker">PASO 04</span>
+        <div class="card spot-card wf-card" data-wf="3" tabindex="0" role="button" aria-pressed="false">
+          <span class="kicker">PASO 04 · MES 6 / 12</span>
           <h3>Protocolo y re-test</h3>
-          <p>El paciente sostiene hábitos con soporte continuo y regresa a tu consulta con re-testeo objetivo comparable.</p>
+          <p>Tu paciente sostiene el plan con Club Infinia y vuelve a tu consulta con re-testeo objetivo comparable.</p>
+        </div>
+      </div>
+      <div class="wf-detail" id="wfDetail" aria-live="polite">
+        <div class="wf-col">
+          <h4>Qué recibís vos (Médico / Centro)</h4>
+          <p id="wfMed">Enlace institucional de alta en 30 segundos y confirmación automática cuando el paciente activa su kit.</p>
+        </div>
+        <div class="wf-col wf-col--infinia">
+          <h4>Qué gestiona Infinia (0 hs de tu recepción)</h4>
+          <p id="wfInf">Envío de kit y sensor CGM a domicilio en AMBA, coordinación de extracción de laboratorio, InBody y recordatorios al paciente.</p>
         </div>
       </div>
     </div>
@@ -322,7 +420,7 @@
         <h2>Dos formas de trabajar con Infinia, <em>con marco profesional transparente.</em></h2>
       </div>
       <div class="grid-2">
-        <article class="card">
+        <article class="card spot-card">
           <span class="kicker">MODELO A · PROFESIONAL INDEPENDIENTE</span>
           <h3 style="font-size:2rem;">Médicos y especialistas asociados</h3>
           <p style="margin-bottom:16px;">Pensado para médicos clínicos, cardiólogos, deportólogos, endocrinólogos y nutricionistas que desean ofrecer longevidad basada en evidencia.</p>
@@ -332,10 +430,10 @@
             <li>Participación en rondas clínicas y Academia Infinia</li>
             <li>Soporte logístico integral para el paciente (kit + laboratorio)</li>
           </ul>
-          <a href="#aplicar" class="btn btn--dark btn--sm">Postularme como profesional</a>
+          <a href="#aplicar" class="btn btn--dark btn--sm" data-prefill-role="medico_clinico">Postularme como profesional</a>
         </article>
 
-        <article class="card card--dark">
+        <article class="card card--dark spot-card">
           <span class="kicker kicker--dark">MODELO B · CLÍNICAS Y CENTROS MÉDICOS (B2B2C)</span>
           <h3 style="font-size:2rem;">Alianza institucional para centros</h3>
           <p style="margin-bottom:16px;">Pensado para clínicas privadas, centros de medicina deportiva y consultorios grupales que incorporan una unidad de longevidad llave en mano.</p>
@@ -345,7 +443,7 @@
             <li>Reportes institucionales y métricas de retención longitudinal</li>
             <li>Implementación rápida sin desarrollo de software propio</li>
           </ul>
-          <a href="#aplicar" class="btn hz-marker btn--sm">Solicitar reunión institucional</a>
+          <a href="#aplicar" class="btn hz-marker btn--sm" data-prefill-role="clinica">Solicitar reunión institucional</a>
         </article>
       </div>
 
@@ -419,42 +517,125 @@
     </div>
   </footer>
 
-  <script src="../shared/motion.js"></script>
+  <script src="../shared/motion.js?v=5"></script>
   <script>
-    const B2B_VIEWS = {
-      brief: `
-        <div class="b2b-row"><strong>Prioridad #1 · Eje Cardiometabólico</strong><span>ApoB 108 · HOMA 2.9</span></div>
-        <div class="b2b-row"><strong>Prioridad #2 · Variabilidad Glucémica</strong><span>3 picos &gt;155 mg/dL</span></div>
-        <div class="b2b-row"><strong>Prioridad #3 · Recuperación / Cortisol</strong><span>HRV 44 ms · Cortisol PM alto</span></div>
-        <div class="b2b-row"><strong>Tiempo estimado ahorro pre-consulta</strong><span>-32 min / paciente</span></div>
-      `,
-      cgm: `
-        <div class="b2b-row"><strong>Glucosa promedio 14d (CGM)</strong><span>103 mg/dL · SD 22</span></div>
-        <div class="b2b-row"><strong>HbA1c (laboratorio)</strong><span>5.5% (rango «normal»)</span></div>
-        <div class="b2b-row"><strong>Correlación sueño &lt;6 h</strong><span>+19% pico postprandial</span></div>
-        <div class="b2b-row"><strong>InBody · Grasa visceral</strong><span>Nivel 11 · Alerta temprana</span></div>
-      `,
-      ret: `
-        <div class="b2b-row"><strong>Adherencia plan 30 días</strong><span>84% · Check-in semanal</span></div>
-        <div class="b2b-row"><strong>Próximo hito de re-testeo</strong><span>Mes 6 · Mismo protocolo</span></div>
-        <div class="b2b-row"><strong>Carga administrativa clínica</strong><span>0 hs (gestionado por Infinia)</span></div>
-        <div class="b2b-row"><strong>Marco legal de alianza</strong><span>Fee fijo institucional</span></div>
-      `
-    };
-    const pv = document.getElementById("b2b-preview");
-    pv.innerHTML = B2B_VIEWS.brief;
-    document.querySelectorAll(".b2b-tab").forEach((b) => {
-      b.addEventListener("click", () => {
-        document.querySelectorAll(".b2b-tab").forEach((x) => x.classList.remove("active"));
-        b.classList.add("active");
-        pv.innerHTML = B2B_VIEWS[b.dataset.b2b];
+    (function () {
+      var CASES = {"cardio": {"badge": "PACIENTE #042 · DÍA 14", "sparkLabel": "CGM 14d · 3 picos postprandiales >155 mg/dL", "sparkSub": "ApoB 108 mg/dL · HOMA-IR 2.9 · Sueño 5h 50m", "sparkPath": "M2 22 C 18 20, 30 6, 46 18 S 74 24, 92 8 S 118 22, 138 7 S 158 18, 178 14", "views": {"brief": [["Prioridad #1 · Eje Cardiometabólico", "ApoB 108 · HOMA 2.9"], ["Prioridad #2 · Variabilidad Glucémica", "3 picos >155 mg/dL"], ["Prioridad #3 · Recuperación / Cortisol", "HRV 44 ms · Cortisol PM alto"], ["Ahorro estimado pre-consulta", "-31 min / paciente"]], "cgm": [["Glucosa promedio 14d (CGM)", "103 mg/dL · SD 22"], ["HbA1c (laboratorio)", "5.5% (rango «normal»)"], ["Correlación sueño <6 h", "+19% pico postprandial"], ["InBody · Grasa visceral", "Nivel 11 · Alerta temprana"]], "ret": [["Adherencia plan 30 días", "84% · Check-in semanal"], ["Próximo hito de re-testeo", "Mes 6 · Mismo protocolo"], ["Carga administrativa clínica", "0 hs (gestionado por Infinia)"], ["Marco legal de alianza", "Fee fijo institucional"]]}}, "cortisol": {"badge": "PACIENTE #087 · DÍA 14", "sparkLabel": "Curva de cortisol invertida · HRV nocturno 38 ms", "sparkSub": "TSH 3.4 · Ferritina 24 ng/mL · PSS-10 elevado", "sparkPath": "M2 16 C 24 14, 44 20, 68 18 S 106 10, 134 8 S 160 6, 178 5", "views": {"brief": [["Prioridad #1 · Eje HPA / Estrés", "Cortisol PM 2.1x óptimo"], ["Prioridad #2 · Reserva férrica y tiroides", "Ferritina 24 · TSH 3.4"], ["Prioridad #3 · Arquitectura de sueño", "Sueño profundo 9%"], ["Ahorro estimado pre-consulta", "-34 min / paciente"]], "cgm": [["Glucosa basal matinal", "96 mg/dL · Fenómeno alba"], ["Tiempo en rango (70–110)", "81% · Picos por estrés"], ["Insulina en ayunas", "10.4 µU/mL · A optimizar"], ["Score PSS-10 + Stroop", "Fatiga atencional moderada"]], "ret": [["Intervención coordinada", "Médico + Health coach sueño"], ["Check-in biométrico", "Bioimpedancia + wearable mensual"], ["Re-testeo comparativo", "Mes 6 · Curva cortisol + panel"], ["Autonomía clínica", "100% decisión del médico"]]}}, "vo2": {"badge": "PACIENTE #114 · DÍA 14", "sparkLabel": "VO₂ máx 46,8 · Masa magra 43% · Glucemia estable", "sparkSub": "Lp(a) elevada 68 mg/dL · Hallazgo preventivo clave", "sparkPath": "M2 15 C 26 14, 46 16, 72 15 S 112 13, 140 15 S 162 14, 178 14", "views": {"brief": [["Hallazgo clave · Riesgo genético oculto", "Lp(a) 68 mg/dL"], ["Capacidad aeróbica & fuerza", "VO₂ 46,8 · Dinamometría p92"], ["Inflamación de baja intensidad", "hs-CRP 0.4 mg/L · Óptimo"], ["Ahorro estimado pre-consulta", "-29 min / paciente"]], "cgm": [["Glucosa promedio 14d (CGM)", "89 mg/dL · SD 11"], ["Tiempo en rango estricto", "97% del día"], ["Índice Omega-3", "6.2% (meta deportiva >8%)"], ["Testosterona libre + SHBG", "Equilibrado para edad"]], "ret": [["Plan anual sugerido", "Club Premium (2 DEXA + 2 VO₂)"], ["Foco preventivo médico", "Control agresivo de ApoB"], ["Integración wearable", "Garmin + WHOOP en vivo"], ["Retención longitudinal", "Seguimiento 12 meses continuo"]]}}};
+      var WF = [{"med": "Enlace institucional de alta en 30 segundos y confirmación automática cuando el paciente activa su kit.", "inf": "Envío de kit y sensor CGM a domicilio en AMBA, coordinación de extracción de laboratorio, InBody y recordatorios al paciente."}, {"med": "Cero seguimiento manual durante las 2 semanas; recibís aviso solo cuando el panel completo está validado.", "inf": "Integración automática de +100 biomarcadores, curva de glucosa continua de 14 días, composición corporal, cognición y wearables."}, {"med": "Briefing estructurado por sistemas, correlaciones clave e Índice Infinia descriptivo para conducir una devolución de 45 min de altísimo valor.", "inf": "La IA ordena hallazgos y referencias sin diagnosticar; tu criterio profesional define el 100% del protocolo clínico."}, {"med": "El paciente vuelve al mes 6 o 12 con comparativa exacta contra su propia línea base, elevando retención y adherencia.", "inf": "Acompañamiento entre consultas vía Club Infinia (health coaching, bioimpedancia mensual, nutrición/entrenamiento) y logística de re-testeo."}];
+
+      var curCase = "cardio";
+      var curTab = "brief";
+      var pv = document.getElementById("b2b-preview");
+      var badge = document.getElementById("hudCaseBadge");
+
+      function renderHud() {
+        var c = CASES[curCase];
+        if (!c || !pv) return;
+        if (badge) badge.innerHTML = '<span class="live-dot"></span> ' + c.badge;
+        var rows = c.views[curTab] || [];
+        var spark = '<div class="hud-spark-wrap"><div class="hud-spark-meta">' + c.sparkLabel + '<small>' + c.sparkSub + '</small></div>' +
+          '<svg width="110" height="28" viewBox="0 0 180 28" fill="none" aria-hidden="true"><path d="' + c.sparkPath + '" stroke="#E2BE7C" stroke-width="2" stroke-linecap="round"/></svg></div>';
+        pv.innerHTML = spark + rows.map(function (r) {
+          return '<div class="b2b-row"><strong>' + r[0] + '</strong><span>' + r[1] + '</span></div>';
+        }).join("");
+      }
+
+      document.querySelectorAll(".case-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".case-btn").forEach(function (x) { x.classList.remove("active"); });
+          btn.classList.add("active");
+          curCase = btn.getAttribute("data-case");
+          renderHud();
+        });
       });
-    });
-    document.getElementById("main-b2b-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      e.target.hidden = true;
-      document.getElementById("main-b2b-ok").hidden = false;
-    });
+
+      document.querySelectorAll(".b2b-tab").forEach(function (b) {
+        b.addEventListener("click", function () {
+          document.querySelectorAll(".b2b-tab").forEach(function (x) { x.classList.remove("active"); });
+          b.classList.add("active");
+          curTab = b.getAttribute("data-b2b");
+          renderHud();
+        });
+      });
+      renderHud();
+
+      /* Interactive Clinical Capacity Simulator */
+      var simMode = "solo";
+      var simPat = document.getElementById("simPat");
+      var simMin = document.getElementById("simMin");
+      var simPatVal = document.getElementById("simPatVal");
+      var simMinVal = document.getElementById("simMinVal");
+      var kpiHours = document.getElementById("kpiHours");
+      var kpiYear = document.getElementById("kpiYear");
+
+      function updateSim() {
+        if (!simPat || !simMin) return;
+        var pats = parseInt(simPat.value, 10);
+        var mins = parseInt(simMin.value, 10);
+        var mult = simMode === "clinic" ? 3 : 1;
+        var effPats = pats * mult;
+        var savedMinPerPat = Math.max(5, mins - 4);
+        var hoursMonth = (effPats * savedMinPerPat) / 60;
+        var hoursYear = Math.round(hoursMonth * 12);
+        simPatVal.textContent = effPats + (simMode === "clinic" ? " pacientes (staff)" : " pacientes");
+        simMinVal.textContent = mins + " min";
+        kpiHours.textContent = hoursMonth.toFixed(1).replace(".", ",") + " hs";
+        kpiYear.textContent = hoursYear + " hs";
+      }
+
+      document.querySelectorAll(".sim-mode-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".sim-mode-btn").forEach(function (x) { x.classList.remove("active"); });
+          btn.classList.add("active");
+          simMode = btn.getAttribute("data-sim-mode");
+          updateSim();
+        });
+      });
+      if (simPat) simPat.addEventListener("input", updateSim);
+      if (simMin) simMin.addEventListener("input", updateSim);
+      updateSim();
+
+      /* Interactive 4-Step Clinical Workflow */
+      var wfCards = Array.prototype.slice.call(document.querySelectorAll(".wf-card"));
+      var wfMed = document.getElementById("wfMed");
+      var wfInf = document.getElementById("wfInf");
+      function selectWf(idx) {
+        wfCards.forEach(function (c, i) {
+          var on = i === idx;
+          c.classList.toggle("is-active", on);
+          c.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        if (WF[idx] && wfMed && wfInf) {
+          wfMed.textContent = WF[idx].med;
+          wfInf.textContent = WF[idx].inf;
+        }
+      }
+      wfCards.forEach(function (c, i) {
+        c.addEventListener("click", function () { selectWf(i); });
+        c.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectWf(i); }
+        });
+      });
+
+      /* Model buttons prefill B2B form role */
+      document.querySelectorAll("[data-prefill-role]").forEach(function (a) {
+        a.addEventListener("click", function () {
+          var sel = document.querySelector('#main-b2b-form select[name="role"]');
+          if (sel) sel.value = a.getAttribute("data-prefill-role");
+        });
+      });
+
+      /* Form preview submit */
+      var f = document.getElementById("main-b2b-form");
+      var ok = document.getElementById("main-b2b-ok");
+      if (f) {
+        f.addEventListener("submit", function (e) {
+          e.preventDefault();
+          f.hidden = true;
+          if (ok) ok.hidden = false;
+        });
+      }
+    })();
   </script>
 </body>
 </html>

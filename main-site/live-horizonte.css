@@ -820,3 +820,193 @@ body {
     padding: 5px 10px;
   }
 }
+
+
+/* =====================================================================
+   UNIVERSAL 3D .spot-card + INTERACTIVE TESTIMONIALS
+   ===================================================================== */
+.spot-card {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.26s ease, box-shadow 0.26s ease !important;
+}
+
+.spot-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 3;
+  border-radius: inherit;
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(226, 190, 124, 0.20), transparent 62%);
+  transition: opacity 0.26s ease;
+}
+
+.spot-card:hover::before {
+  opacity: 1;
+}
+
+.testi-head-row {
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: space-between !important;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.testi-filters {
+  display: inline-flex;
+  gap: 8px;
+  padding: 5px;
+  border-radius: 999px;
+  background: rgba(244, 239, 231, 0.06);
+  border: 1px solid rgba(226, 190, 124, 0.20);
+}
+
+.testi-pill {
+  border: none;
+  background: transparent;
+  color: rgba(244, 239, 231, 0.72);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.testi-pill:hover {
+  color: #FAF7F2;
+}
+
+.testi-pill.is-active {
+  background: linear-gradient(135deg, #E2BE7C 0%, #C69752 100%);
+  color: #130F0C;
+  font-weight: 600;
+}
+
+.testimonio.spot-card {
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 16px !important;
+  border-top: 2px solid rgba(226, 190, 124, 0.65) !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.testimonio.spot-card:hover,
+.testimonio.spot-card.is-expanded {
+  border-color: rgba(226, 190, 124, 0.52) !important;
+  box-shadow: 0 24px 52px -18px rgba(0, 0, 0, 0.6) !important;
+}
+
+.testimonio.is-dimmed {
+  opacity: 0.28;
+  transform: scale(0.98);
+}
+
+.testi-top-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.testi-badge {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(226, 190, 124, 0.12);
+  border: 1px solid rgba(226, 190, 124, 0.28);
+  color: #E2BE7C;
+}
+
+.testi-badge--b2b {
+  background: rgba(198, 151, 82, 0.22);
+  border-color: rgba(226, 190, 124, 0.5);
+}
+
+.testi-delta {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  padding: 0 14px;
+  border-radius: 12px;
+  background: rgba(19, 15, 12, 0.62);
+  border: 1px solid transparent;
+  transition: max-height 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.26s ease, padding 0.28s ease, border-color 0.28s ease;
+}
+
+.testimonio.is-expanded .testi-delta {
+  max-height: 150px;
+  opacity: 1;
+  padding: 12px 14px;
+  border-color: rgba(226, 190, 124, 0.28);
+}
+
+.testi-delta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: rgba(244, 239, 231, 0.74);
+}
+
+.testi-delta-row strong {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: #E2BE7C;
+  font-weight: 500;
+}
+
+.testi-delta-bar {
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(244, 239, 231, 0.12);
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.testi-delta-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #C69752, #E2BE7C);
+}
+
+.testimonio .testimonio-author {
+  display: flex !important;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.testi-toggle {
+  border: 1px solid rgba(226, 190, 124, 0.36);
+  background: rgba(226, 190, 124, 0.10);
+  color: #E2BE7C;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  padding: 6px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.testi-toggle:hover,
+.testimonio.is-expanded .testi-toggle {
+  background: #E2BE7C;
+  color: #130F0C;
+  font-weight: 600;
+}
