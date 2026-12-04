@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infinia Longevity · Estrategia de Marketing, Ad Mockups, Outreach &amp; Presupuesto (2026–2027)</title>
+  <link rel="stylesheet" href="../shared/horizonte.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: rgba(198, 151, 82, 0.16);
+      color: var(--gold-text);
+    }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+
+    /* Sticky Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(28, 22, 18, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(226, 190, 124, 0.22);
+      padding: 12px 0;
+    }
+    .topbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: nowrap;
+    }
+    .topbar__left { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .back-link {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.05em;
+      color: var(--gold-light);
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(226, 190, 124, 0.30);
+      transition: .18s;
+      white-space: nowrap;
+    }
+    .back-link:hover { background: var(--gold); color: var(--espresso); border-color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 3px; flex-wrap: nowrap; }
+    .nav-links a {
+      font-size: 12px;
+      color: #D9CCBC;
+      padding: 5px 9px;
+      border-radius: 999px;
+      transition: .18s;
+      white-space: nowrap;
+    }
+    .nav-links a:hover { background: rgba(226, 190, 124, 0.14); color: var(--gold-light); }
+
+    /* Hero */
+    .hero { color: var(--cream); padding: 56px 0 52px; border-bottom: 1px solid rgba(226, 190, 124, 0.24); }
+    .hero__grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.32fr 0.68fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .hero__kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: clamp(2.4rem, 4.4vw, 3.8rem);
+      line-height: 1.03;
+      letter-spacing: -0.02em;
+      color: var(--cream);
+      margin-bottom: 14px;
+    }
+    .hero h1 em { font-style: italic; color: var(--gold-light); }
+    .hero__lead { color: #DDD0C1; font-size: 15.5px; max-width: 68ch; }
+    .hero__lead strong { color: var(--cream); }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: .18s;
+    }
+    .btn--gold { background: var(--gold); color: var(--espresso); }
+    .btn--gold:hover { background: var(--gold-light); transform: translateY(-1px); }
+    .btn--ghost-dark {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--gold-light);
+      border: 1px solid rgba(226, 190, 124, 0.36);
+    }
+    .btn--ghost-dark:hover { background: rgba(226, 190, 124, 0.14); }
+    .btn--espresso { background: var(--espresso); color: var(--cream); }
+    .btn--espresso:hover { background: var(--cafe); }
+
+    .hero-summary-card {
+      background: rgba(42, 32, 26, 0.74);
+      border: 1px solid rgba(226, 190, 124, 0.30);
+      border-radius: 18px;
+      padding: 24px;
+      display: grid;
+      gap: 14px;
+    }
+    .hs-row { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 10px; border-bottom: 1px solid rgba(226, 190, 124, 0.16); gap: 12px; }
+    .hs-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .hs-row span { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.07em; color: var(--muted); text-transform: uppercase; }
+    .hs-row strong { font-family: var(--font-display); font-size: 24px; font-weight: 500; color: var(--gold-light); text-align: right; }
+
+    /* Section Headings */
+    .sec { padding: 54px 0; border-bottom: 1px solid var(--line); }
+    .sec--dark { background: var(--espresso); color: var(--cream); border-bottom-color: rgba(226, 190, 124, 0.18); }
+    .sec--dark code { background: rgba(226, 190, 124, 0.16); color: var(--gold-light); }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+    .sec-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.11em;
+      color: var(--gold-text);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .sec--dark .sec-eyebrow { color: var(--gold-light); }
+    .sec-head h2 {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--espresso);
+    }
+    .sec--dark .sec-head h2 { color: var(--cream); }
+    .sec-head h2 em { font-style: italic; color: var(--gold-text); }
+    .sec--dark .sec-head h2 em { color: var(--gold-light); }
+    .sec-desc { max-width: 72ch; font-size: 14.8px; color: var(--ink-soft); margin-top: 8px; }
+    .sec--dark .sec-desc { color: var(--muted); }
+
+    /* Scenario Switcher */
+    .tier-tabs {
+      display: inline-flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: var(--paper);
+      padding: 6px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+    }
+    .tier-tab {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
+      cursor: pointer;
+      transition: .18s;
+    }
+    .tier-tab.active { background: var(--espresso); color: var(--gold-light); box-shadow: 0 6px 18px rgba(28, 22, 18, 0.22); }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .kpi-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--gold);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .kpi-card.dark-accent { background: var(--espresso); color: var(--cream); border-color: rgba(226, 190, 124, 0.30); }
+    .kpi-card .k-lbl { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; color: var(--gold-text); text-transform: uppercase; }
+    .kpi-card.dark-accent .k-lbl { color: var(--gold-light); }
+    .kpi-card .k-val { font-family: var(--font-display); font-size: 36px; line-height: 1.05; margin: 8px 0 4px; color: var(--espresso); font-variant-numeric: tabular-nums; }
+    .kpi-card.dark-accent .k-val { color: var(--gold-light); }
+    .kpi-card .k-sub { font-size: 12.8px; color: var(--ink-soft); }
+    .kpi-card.dark-accent .k-sub { color: var(--muted); }
+
+    .split-2 { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 22px; margin-top: 22px; }
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+    .panel--dark {
+      background: rgba(42, 32, 26, 0.80);
+      border: 1px solid rgba(226, 190, 124, 0.22);
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+    .panel h3 { font-family: var(--font-display); font-size: 23px; font-weight: 500; margin-bottom: 10px; }
+
+    /* Tables */
+    table.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    table.tbl th {
+      text-align: left;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--bronce);
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--line);
+    }
+    table.tbl td { padding: 10px; border-bottom: 1px solid rgba(28, 22, 18, 0.08); vertical-align: top; }
+    table.tbl th.num, table.tbl td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .sec--dark table.tbl th { color: var(--gold-light); border-bottom-color: rgba(226, 190, 124, 0.22); }
+    .sec--dark table.tbl td { color: #E8DFD4; border-bottom-color: rgba(226, 190, 124, 0.12); }
+
+    .alert-box {
+      margin-top: 16px;
+      padding: 15px 18px;
+      border-radius: 12px;
+      background: rgba(198, 151, 82, 0.13);
+      border-left: 4px solid var(--gold);
+      font-size: 13.5px;
+      color: var(--espresso);
+    }
+    .sec--dark .alert-box { background: rgba(198, 151, 82, 0.14); color: var(--cream); }
+
+    /* ========================================================================
+       INTERNATIONAL-GRADE META AD MOCKUPS (HORIZONTE CÁLIDO)
+       ======================================================================== */
+    .filter-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .filter-btn {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.07em;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(226, 190, 124, 0.30);
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      transition: .18s;
+    }
+    .filter-btn.active, .filter-btn:hover { background: var(--gold); color: var(--espresso); border-color: var(--gold); font-weight: 600; }
+
+    .ads-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .ad-showcase {
+      background: rgba(34, 26, 21, 0.90);
+      border: 1px solid rgba(226, 190, 124, 0.22);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.38);
+      transition: transform .22s ease, border-color .22s ease;
+    }
+    .ad-showcase:hover { transform: translateY(-3px); border-color: rgba(226, 190, 124, 0.50); }
+    .ad-showcase.hidden { display: none; }
+
+    /* Benchmark ribbon */
+    .ad-bench {
+      padding: 10px 16px;
+      background: rgba(198, 151, 82, 0.12);
+      border-bottom: 1px solid rgba(226, 190, 124, 0.18);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.07em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+    }
+    .ad-bench .format-tag {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(28, 22, 18, 0.65);
+      border: 1px solid rgba(226, 190, 124, 0.28);
+      color: var(--cream);
+    }
+
+    /* Meta IG/FB Header */
+    .meta-chrome-top {
+      padding: 11px 15px;
+      background: #17120F;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .meta-acct { display: flex; align-items: center; gap: 9px; }
+    .meta-av {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--espresso);
+      border: 1.5px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px;
+    }
+    .meta-av img { width: 100%; height: 100%; object-fit: contain; }
+    .meta-acct-name { font-size: 12.5px; font-weight: 600; color: var(--cream); line-height: 1.15; }
+    .meta-acct-sub { font-size: 10.5px; color: var(--muted); }
+    .meta-dots { color: var(--muted); letter-spacing: 2px; font-size: 13px; }
+
+    /* Visual Canvas (4:5 or 9:16-compact) */
+    .ad-canvas {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+    }
+    .ad-canvas--cream {
+      background: radial-gradient(circle at 86% 96%, rgba(198, 151, 82, 0.22) 0%, transparent 56%), #F4EFE7;
+      color: var(--espresso);
+    }
+    .ad-canvas--dark {
+      background:
+        radial-gradient(circle at 82% 102%, rgba(198, 151, 82, 0.42) 0%, rgba(198, 151, 82, 0.12) 45%, transparent 72%),
+        radial-gradient(circle at 12% 10%, rgba(61, 46, 36, 0.60) 0%, transparent 62%),
+        #1C1612;
+      color: var(--cream);
+    }
+    .ad-canvas--photo {
+      background: #1C1612;
+      color: var(--cream);
+    }
+    .ad-photo-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+    .ad-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(180deg, rgba(28,22,18,0.68) 0%, rgba(28,22,18,0.22) 44%, rgba(28,22,18,0.88) 100%);
+    }
+    .ad-scrim--warm {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(180deg, rgba(28,22,18,0.45) 0%, rgba(28,22,18,0.18) 42%, rgba(28,22,18,0.92) 100%);
+    }
+    .ad-z { position: relative; z-index: 3; }
+
+    .ad-brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ad-brand-row img { height: 17px; width: auto; }
+    .ad-mini-date {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      letter-spacing: 0.09em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(132, 95, 42, 0.35);
+      color: var(--gold-text);
+    }
+    .ad-canvas--dark .ad-mini-date, .ad-canvas--photo .ad-mini-date {
+      border-color: rgba(226, 190, 124, 0.38);
+      color: var(--gold-light);
+      background: rgba(28, 22, 18, 0.45);
+    }
+
+    .ad-hl {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 29px;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+    }
+    .ad-hl em { font-style: italic; color: var(--gold-text); }
+    .ad-canvas--dark .ad-hl em, .ad-canvas--photo .ad-hl em { color: var(--gold-light); }
+
+    /* Function Health Biomarker Rows inside Ad 01 */
+    .bio-list {
+      display: grid;
+      gap: 7px;
+      margin: 12px 0;
+    }
+    .bio-row {
+      background: #FAF7F2;
+      border: 1px solid #E0D8CD;
+      border-radius: 10px;
+      padding: 8px 11px;
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      gap: 10px;
+      align-items: center;
+      font-size: 11.5px;
+    }
+    .bio-name { font-weight: 600; color: var(--espresso); }
+    .bio-lab { font-family: var(--font-mono); font-size: 10px; color: #7C6F63; }
+    .bio-opt {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(198, 151, 82, 0.22);
+      color: var(--gold-text);
+      font-weight: 600;
+    }
+
+    /* Levels CGM Card inside Ad 02 */
+    .cgm-card {
+      background: rgba(20, 16, 13, 0.72);
+      border: 1px solid rgba(226, 190, 124, 0.28);
+      border-radius: 14px;
+      padding: 13px 14px;
+      margin: 10px 0;
+    }
+    .cgm-head {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+    .cgm-split-badges {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 10.8px;
+    }
+    .cgm-b1 { background: rgba(244, 239, 231, 0.08); padding: 7px 9px; border-radius: 8px; color: #C2B4A3; }
+    .cgm-b2 { background: rgba(198, 151, 82, 0.18); border: 1px solid rgba(226, 190, 124, 0.35); padding: 7px 9px; border-radius: 8px; color: var(--cream); }
+
+    /* Whoop Ring HUD inside Ad 03 */
+    .ring-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 12px 0;
+    }
+    .ring-box {
+      background: rgba(20, 16, 13, 0.74);
+      border: 1px solid rgba(226, 190, 124, 0.26);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+      backdrop-filter: blur(8px);
+    }
+    .ring-box strong { display: block; font-family: var(--font-display); font-size: 22px; color: var(--gold-light); line-height: 1.05; margin-top: 4px; }
+    .ring-box span { font-family: var(--font-mono); font-size: 9px; color: #D8CCBC; letter-spacing: 0.06em; }
+
+    /* Speaker Cutout inside Ad 04 (100% CLEAN UNGRAINED) */
+    .speaker-cutout-wrap {
+      position: absolute;
+      right: -8px;
+      bottom: 0;
+      width: 56%;
+      height: 76%;
+      z-index: 2;
+      pointer-events: none;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+    }
+    .speaker-cutout-wrap img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+      object-position: bottom right;
+      /* Strictly ZERO grain / sepia wash on human skin */
+      filter: drop-shadow(-10px 10px 24px rgba(0, 0, 0, 0.45));
+    }
+    .subtitle-pill {
+      display: inline-block;
+      background: rgba(20, 16, 13, 0.86);
+      border-left: 3px solid var(--gold);
+      padding: 8px 11px;
+      border-radius: 8px;
+      font-family: var(--font-display);
+      font-size: 15.5px;
+      line-height: 1.18;
+      color: var(--cream);
+      max-width: 60%;
+    }
+    .subtitle-pill em { color: var(--gold-light); font-style: italic; }
+
+    /* B2B 5-Panel Clinical HUD inside Ad 06 */
+    .panel5-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      margin: 10px 0;
+    }
+    .p5-chip {
+      background: rgba(244, 239, 231, 0.07);
+      border: 1px solid rgba(226, 190, 124, 0.24);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 11px;
+    }
+    .p5-chip b { display: block; color: var(--gold-light); font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.06em; }
+
+    /* Meta CTA Bar + Copy */
+    .meta-cta-bar {
+      background: #231B16;
+      border-top: 1px solid rgba(226, 190, 124, 0.20);
+      border-bottom: 1px solid rgba(226, 190, 124, 0.14);
+      padding: 11px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .meta-cta-bar .cta-title { font-size: 12.5px; font-weight: 600; color: var(--cream); }
+    .meta-cta-bar .cta-domain { font-family: var(--font-mono); font-size: 9.5px; color: var(--muted); }
+    .meta-cta-btn {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: var(--espresso);
+      white-space: nowrap;
+    }
+
+    .ad-caption-box {
+      padding: 14px 16px 16px;
+      font-size: 12.6px;
+      line-height: 1.46;
+      color: #DDD1C4;
+      display: grid;
+      gap: 8px;
+    }
+    .ad-caption-box strong { color: var(--cream); }
+    .ad-why {
+      padding-top: 8px;
+      border-top: 1px dashed rgba(226, 190, 124, 0.22);
+      font-size: 11.8px;
+      color: var(--gold-light);
+    }
+
+    /* Geo Cards */
+    .geo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .geo-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--espresso);
+      border-radius: 15px;
+      padding: 20px 22px;
+      display: grid;
+      gap: 10px;
+    }
+    .geo-card--gold { border-top-color: var(--gold); }
+    .geo-pct { font-family: var(--font-display); font-size: 38px; line-height: 1; color: var(--gold-text); }
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+    .loc-chip {
+      font-size: 11.5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      color: var(--espresso);
+    }
+
+    /* Outreach Tabs */
+    .seq-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .seq-tab {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(226, 190, 124, 0.30);
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .seq-tab.active { background: var(--gold); color: var(--espresso); border-color: var(--gold); }
+    .seq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .email-card {
+      background: rgba(28, 22, 18, 0.72);
+      border: 1px solid rgba(226, 190, 124, 0.22);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .email-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .day-pill { font-family: var(--font-mono); font-size: 10.5px; padding: 3px 9px; border-radius: 999px; background: var(--gold); color: var(--espresso); font-weight: 600; }
+    .copy-btn {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(226, 190, 124, 0.34);
+      background: transparent;
+      color: var(--gold-light);
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: var(--gold); color: var(--espresso); }
+    .email-subj { font-size: 13.5px; font-weight: 600; color: var(--cream); }
+    .email-body {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #DDD0C1;
+      white-space: pre-line;
+      background: rgba(16, 12, 10, 0.55);
+      border: 1px solid rgba(226, 190, 124, 0.14);
+      border-radius: 10px;
+      padding: 12px 14px;
+      flex: 1;
+    }
+
+    /* Future Video Cards & Blind Spots */
+    .vid-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .vid-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .vid-card h4 { font-family: var(--font-display); font-size: 20px; font-weight: 500; line-height: 1.15; color: var(--espresso); }
+    .vid-card p { font-size: 12.8px; color: var(--ink-soft); flex: 1; }
+    .vid-pill { align-self: flex-start; font-family: var(--font-mono); font-size: 10px; padding: 3px 9px; border-radius: 999px; background: rgba(198, 151, 82, 0.16); color: var(--gold-text); }
+
+    .blind-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .blind-card {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 12px;
+      background: rgba(42, 32, 26, 0.78);
+      border: 1px solid rgba(226, 190, 124, 0.22);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .blind-card .b-num { font-family: var(--font-display); font-size: 30px; line-height: 1; color: var(--gold-light); }
+    .blind-card h4 { font-size: 14.5px; color: var(--cream); margin-bottom: 4px; }
+    .blind-card p { font-size: 13px; color: var(--muted); }
+
+    footer.page-foot {
+      background: #14100D;
+      color: var(--muted);
+      padding: 34px 0;
+      font-size: 12.5px;
+      border-top: 1px solid rgba(226, 190, 124, 0.18);
+    }
+    .foot-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+
+    @media (max-width: 1040px) {
+      .hero__grid, .split-2, .ads-grid, .geo-grid, .vid-grid { grid-template-columns: 1fr 1fr; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 720px) {
+      .hero__grid, .split-2, .ads-grid, .geo-grid, .vid-grid, .seq-grid, .blind-grid { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="topbar">
+    <div class="wrap topbar__inner">
+      <div class="topbar__left">
+        <a class="back-link" href="../index.html">&larr; Volver al Hub</a>
+        <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:22px;" />
+      </div>
+      <div class="nav-links">
+        <a href="#presupuesto">Presupuesto &amp; ROI</a>
+        <a href="#ad-mockups">Mockups Meta Ads</a>
+        <a href="#targeting-amba">Targeting AMBA</a>
+        <a href="#cold-outreach">Outreach Partners</a>
+        <a href="#calendario">Calendario</a>
+        <a href="#videos-2027">Videos 2027</a>
+        <a href="#blind-spots">Blind Spots</a>
+      </div>
+      <a class="btn btn--gold" href="Infinia-Estrategia-Marketing-y-Presupuesto-2026-2027.pdf" target="_blank" style="padding:7px 14px;font-size:12px;">PDF Founders (16 slides) &darr;</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero hz-sunrise hz-grain">
+    <div class="wrap hero__grid">
+      <div>
+        <div class="hero__kicker">PROPUESTA PARA FOUNDERS · APROBACIÓN DE PRESUPUESTO · 04 DIC 2026</div>
+        <h1>Estrategia de Marketing, <em>Ad Mockups</em> &amp; Presupuesto</h1>
+        <p class="hero__lead">
+          Plan listo para enviar a los founders y encender en 48 horas: <strong>100 % del presupuesto de medios en Meta Ads (Buenos Aires / AMBA)</strong>, ecosistema <strong>100 % orgánico</strong> en Instagram, TikTok, YouTube y LinkedIn, activación de los <strong>12.795 contactos ya cargados en Infinia Gestión</strong> y mockups visuales inspirados en los mejores referentes internacionales (<em>Function Health, Levels, Whoop, Early Medical, Neko Health</em>) traducidos a <strong>Horizonte Cálido</strong>.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="Infinia-Estrategia-Marketing-y-Presupuesto-2026-2027.pdf" target="_blank">Descargar PDF Ejecutivo (16 láminas) &rarr;</a>
+          <a class="btn btn--ghost-dark" href="#ad-mockups">Ver 6 Mockups de Anuncios Meta</a>
+          <a class="btn btn--ghost-dark" href="#presupuesto">Simular Escenarios de Presupuesto</a>
+        </div>
+      </div>
+      <div class="hero-summary-card">
+        <div class="hs-row"><span>Oferta Canónica (SSOT)</span><strong>USD 590 + Club</strong></div>
+        <div class="hs-row"><span>Margen Directo / Test</span><strong>+USD 268 (55 %)</strong></div>
+        <div class="hs-row"><span>CRM Gestión + Base Tibia</span><strong>12.795 + 2.246</strong></div>
+        <div class="hs-row"><span>Escenario Recomendado</span><strong>USD 1.000 Dic</strong></div>
+        <div class="hs-row"><span>Payback Inmediato</span><strong>4 Tests vendidos</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 01 · INTERACTIVE BUDGET, META PRICING & FUNNEL PREDICTIONS -->
+  <section class="sec" id="presupuesto">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow">01 · PRESUPUESTO, PRECIOS META ADS Y PREDICCIONES REALISTAS</div>
+          <h2>Elegí escenario y revisá <em>waitlist, asistencia y ROI</em></h2>
+          <p class="sec-desc">Modelado bottom-up para la ventana 04/12 → 31/12/2026 con precios verificados de <code>producto/planes.json</code> (Test USD 590 · costo directo neto USD 170 · margen directo +USD 268) y benchmarks AMBA diciembre 2026.</p>
+        </div>
+        <div class="tier-tabs" role="tablist">
+          <button class="tier-tab" data-tier="a">Opción A · Piloto (USD 400)</button>
+          <button class="tier-tab active" data-tier="b">Opción B · Recomendada (USD 1.000)</button>
+          <button class="tier-tab" data-tier="c">Opción C · Categoría (USD 1.850)</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="split-2">
+        <div class="panel">
+          <h3>Desglose de Embudo &amp; Retorno Directo</h3>
+          <table class="tbl" id="funnelTable"></table>
+          <div class="alert-box" id="tierNote"></div>
+        </div>
+        <div class="panel">
+          <h3>Precios Ideales Meta Ads (AMBA · Dic 2026)</h3>
+          <table class="tbl">
+            <thead><tr><th>Indicador</th><th class="num">Base Plan</th><th class="num">Rango Realista</th></tr></thead>
+            <tbody>
+              <tr><td><strong>CPM AMBA (35–65 ABC1)</strong></td><td class="num"><strong>USD 3,10</strong></td><td class="num">USD 2,20 – 4,20</td></tr>
+              <tr><td><strong>CTR Enlace (Video 9:16)</strong></td><td class="num"><strong>1,7 %</strong></td><td class="num">1,2 % – 2,2 %</td></tr>
+              <tr><td><strong>CPC Enlace</strong></td><td class="num"><strong>USD 0,22</strong></td><td class="num">USD 0,15 – 0,32</td></tr>
+              <tr><td><strong>CPL · Instant Form / ManyChat DM</strong></td><td class="num"><strong>USD 1,10</strong></td><td class="num">USD 0,80 – 1,40</td></tr>
+              <tr><td><strong>CPL · Landing Page (LP-A / LP-B)</strong></td><td class="num"><strong>USD 1,90</strong></td><td class="num">USD 1,40 – 2,80</td></tr>
+              <tr><td><strong>CPL Blended B2C (60 % IF + 40 % LP)</strong></td><td class="num"><strong>USD 1,55</strong></td><td class="num">USD 1,35 – 1,85</td></tr>
+              <tr><td><strong>CPL Partners B2B2C (Médicos/Clínicas)</strong></td><td class="num"><strong>USD 3,50</strong></td><td class="num">USD 2,50 – 5,00</td></tr>
+              <tr><td><strong>Asistencia Live 17/12</strong> (con <code>.ics</code> + WA)</td><td class="num"><strong>43 %</strong></td><td class="num">38 % – 48 %</td></tr>
+            </tbody>
+          </table>
+          <div class="alert-box">
+            <strong>Alerta Impuestos Tarjeta AR:</strong> Meta factura en USD. Pagar con tarjeta argentina en pesos agrega <strong>+21 % IVA + ~30 % percepciones</strong> (USD 750 → ~USD 1.130). Abonar con tarjeta USD / LLC o cancelar el resumen en dólares MEP.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · INTERNATIONAL-GRADE META AD MOCKUPS -->
+  <section class="sec sec--dark hz-sunrise" id="ad-mockups">
+    <div class="wrap" style="position:relative;z-index:2;">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow">02 · MOCKUPS DE ANUNCIOS META (ESTÁNDAR INTERNACIONAL EN HORIZONTE CÁLIDO)</div>
+          <h2>6 Creativos inspirados en <em>los líderes globales de longevidad</em></h2>
+          <p class="sec-desc">Adaptamos los formatos de mayor rendimiento de <strong>Function Health, Levels, Whoop, Early Medical, Neko Health y Rupa/Lifeforce</strong> a la paleta Horizonte Cálido (cero azul, cero verde, cero grano sobre rostros humanos) y 100 % conformes a la política sanitaria de Meta.</p>
+        </div>
+        <div class="filter-pills">
+          <button class="filter-btn active" data-filter="all">Todos (6)</button>
+          <button class="filter-btn" data-filter="b2c-cold">B2C Frío (4)</button>
+          <button class="filter-btn" data-filter="b2c-ret">Retargeting (1)</button>
+          <button class="filter-btn" data-filter="b2b">B2B2C Partners (1)</button>
+        </div>
+      </div>
+
+      <div class="ads-grid">
+
+        <!-- AD 01 · FUNCTION HEALTH STYLE (BIOMARKER COMPARISON CARD) -->
+        <article class="ad-showcase" data-cat="b2c-cold">
+          <div class="ad-bench">
+            <span>REF: FUNCTION HEALTH · BIOMARKER STACK</span>
+            <span class="format-tag">IG / FB FEED 4:5</span>
+          </div>
+          <div class="meta-chrome-top">
+            <div class="meta-acct">
+              <div class="meta-av"><img src="../shared/logo/infinia-mark-oro-solar.svg" alt="Infinia" /></div>
+              <div>
+                <div class="meta-acct-name">infinialongevity</div>
+                <div class="meta-acct-sub">Publicidad · Buenos Aires</div>
+              </div>
+            </div>
+            <div class="meta-dots">&bull;&bull;&bull;</div>
+          </div>
+          <div class="ad-canvas ad-canvas--cream">
+            <div class="ad-brand-row ad-z">
+              <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-light.svg" alt="Infinia Longevity" />
+              <span class="ad-mini-date">17 DIC · 19H · GRATIS</span>
+            </div>
+            <div class="ad-z" style="margin-top:10px;">
+              <div class="ad-hl">Tus análisis dicen «normal».<br><em>¿Eso quiere decir óptimo?</em></div>
+              <div class="bio-list">
+                <div class="bio-row"><span class="bio-name">ApoB (LDL)</span><span class="bio-lab">Lab: no pedido</span><span class="bio-opt">Infinia: &lt; 80</span></div>
+                <div class="bio-row"><span class="bio-name">Insulina basal</span><span class="bio-lab">Lab: 2–25</span><span class="bio-opt">Infinia: &lt; 6</span></div>
+                <div class="bio-row"><span class="bio-name">Cortisol (curva 8h/16h)</span><span class="bio-lab">Lab: 1 punto</span><span class="bio-opt">Curva real</span></div>
+                <div class="bio-row"><span class="bio-name">PCR ultrasensible</span><span class="bio-lab">Lab: &lt; 5,0</span><span class="bio-opt">Infinia: &lt; 1,0</span></div>
+              </div>
+            </div>
+            <div class="ad-z" style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid #D9CFC1;padding-top:9px;">
+              <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--bronce);">+100 BIOMARCADORES · 14 DÍAS · UN MÉDICO</span>
+              <span style="font-family:var(--font-display);font-style:italic;font-size:13px;color:var(--gold-text);">Con datos, no con promesas.</span>
+            </div>
+          </div>
+          <div class="meta-cta-bar">
+            <div><div class="cta-domain">INFINIA-LONGEVITY.COM</div><div class="cta-title">Summit de Prelanzamiento · Jue 17/12</div></div>
+            <span class="meta-cta-btn">Registrarte</span>
+          </div>
+          <div class="ad-caption-box">
+            <div><strong>Copy principal:</strong> Tres páginas de laboratorio, cero asteriscos y la misma frase: «volvé el año que viene». El 17/12 a las 19 h mostramos cómo leer +100 biomarcadores junto con un médico. Online y gratis.</div>
+            <div class="ad-why"><strong>Por qué funciona:</strong> El formato tabla comparativa de Function Health detiene el scroll de adultos 35–65 porque visibiliza el vacío de su último chequeo sin violar atributos personales de Meta.</div>
+          </div>
+        </article>
+
+        <!-- AD 02 · LEVELS STYLE (GLUCOSE CURVE MOVIE VS PHOTO) -->
+        <article class="ad-showcase" data-cat="b2c-cold">
+          <div class="ad-bench">
+            <span>REF: LEVELS HEALTH · CGM MOVIE VS PHOTO</span>
+            <span class="format-tag">VIDEO / ESTÁTICO 4:5</span>
+          </div>
+          <div class="meta-chrome-top">
+            <div class="meta-acct">
+              <div class="meta-av"><img src="../shared/logo/infinia-mark-oro-solar.svg" alt="Infinia" /></div>
+              <div>
+                <div class="meta-acct-name">infinialongevity</div>
+                <div class="meta-acct-sub">Publicidad · Instant Form</div>
+              </div>
+            </div>
+            <div class="meta-dots">&bull;&bull;&bull;</div>
+          </div>
+          <div class="ad-canvas ad-canvas--dark">
+            <div class="ad-brand-row ad-z">
+              <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+              <span class="ad-mini-date">GLUCOSA CONTINUA · 14 DÍAS</span>
+            </div>
+            <div class="ad-z" style="margin-top:8px;">
+              <div class="ad-hl">Un chequeo anual es una foto.<br><em>Tu salud es una película.</em></div>
+              <div class="cgm-card">
+                <div class="cgm-head"><span>EJEMPLO ILUSTRATIVO · CURVA 24 H</span><span>AYUNAS 92 mg/dL</span></div>
+                <svg viewBox="0 0 320 96" width="100%" height="92" aria-label="Curva glucémica ilustrativa">
+                  <defs>
+                    <linearGradient id="cgmFill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#E2BE7C" stop-opacity="0.38"/>
+                      <stop offset="100%" stop-color="#C69752" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <line x1="0" y1="72" x2="320" y2="72" stroke="rgba(244,239,231,0.14)" stroke-dasharray="4 4"/>
+                  <line x1="0" y1="30" x2="320" y2="30" stroke="rgba(226,190,124,0.22)" stroke-dasharray="3 3"/>
+                  <path d="M 8 68 Q 38 66, 62 62 T 106 24 T 148 58 T 202 20 T 256 64 T 312 60 L 312 92 L 8 92 Z" fill="url(#cgmFill)"/>
+                  <path d="M 8 68 Q 38 66, 62 62 T 106 24 T 148 58 T 202 20 T 256 64 T 312 60" fill="none" stroke="#E2BE7C" stroke-width="2.4" stroke-linecap="round"/>
+                  <circle cx="24" cy="67" r="4" fill="#F4EFE7"/>
+                  <circle cx="106" cy="24" r="4.5" fill="#C69752" stroke="#FAF7F2" stroke-width="1.5"/>
+                  <circle cx="202" cy="20" r="4.5" fill="#C69752" stroke="#FAF7F2" stroke-width="1.5"/>
+                  <text x="16" y="85" fill="#C2B4A3" font-size="8.5" font-family="Fragment Mono, monospace">08:00 AYUNAS</text>
+                  <text x="82" y="14" fill="#E2BE7C" font-size="8.5" font-family="Fragment Mono, monospace">PICO ESTRÉS</text>
+                  <text x="176" y="13" fill="#E2BE7C" font-size="8.5" font-family="Fragment Mono, monospace">POST-COMIDA</text>
+                </svg>
+                <div class="cgm-split-badges">
+                  <div class="cgm-b1"><strong>Foto de 1 día:</strong> 92 mg/dL en ayunas. Todo «bien».</div>
+                  <div class="cgm-b2"><strong>Película 14 días:</strong> picos silenciosos + sueño + cortisol.</div>
+                </div>
+              </div>
+            </div>
+            <div class="ad-z" style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--gold-light);">SUMMIT PRELANZAMIENTO · 17 DIC</span>
+              <span style="font-family:var(--font-display);font-style:italic;font-size:13.5px;color:var(--cream);">Precisión para el resto de tu vida.</span>
+            </div>
+          </div>
+          <div class="meta-cta-bar">
+            <div><div class="cta-domain">FORMULARIO INSTANTÁNEO · 15 SEG</div><div class="cta-title">Mirá cómo se lee un reporte completo</div></div>
+            <span class="meta-cta-btn">Registrarte</span>
+          </div>
+          <div class="ad-caption-box">
+            <div><strong>Copy principal:</strong> Entre un chequeo y el siguiente pasan 364 días de sueño, estrés y comidas que nadie cruza. El jueves 17/12 mostramos en un reporte de ejemplo qué cambia al medir 14 días en continuo.</div>
+            <div class="ad-why"><strong>Por qué funciona:</strong> El gráfico visual de curva glucémica de Levels es el patrón con menor CPL en health-tech global porque explica la diferenciación en 2 segundos sin leer texto largo.</div>
+          </div>
+        </article>
+
+        <!-- AD 03 · WHOOP / OURA STYLE (DARK WEARABLE + BLOOD BRIDGE) -->
+        <article class="ad-showcase" data-cat="b2c-cold">
+          <div class="ad-bench">
+            <span>REF: WHOOP / OURA · BIOMETRIC HUD</span>
+            <span class="format-tag">REELS / STORY 9:16</span>
+          </div>
+          <div class="meta-chrome-top">
+            <div class="meta-acct">
+              <div class="meta-av"><img src="../shared/logo/infinia-mark-oro-solar.svg" alt="Infinia" /></div>
+              <div>
+                <div class="meta-acct-name">infinialongevity</div>
+                <div class="meta-acct-sub">Publicidad · Click-to-DM</div>
+              </div>
+            </div>
+            <div class="meta-dots">&bull;&bull;&bull;</div>
+          </div>
+          <div class="ad-canvas ad-canvas--photo">
+            <img class="ad-photo-bg" src="../assets/editorial/wrist_photo.jpg" alt="Wearable y monitoreo continuo" />
+            <div class="ad-scrim"></div>
+            <div class="ad-brand-row ad-z">
+              <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+              <span class="ad-mini-date">APPLE · GARMIN · WHOOP</span>
+            </div>
+            <div class="ad-z">
+              <div class="ad-hl" style="font-size:27px;">Tu reloj ya mide tu día.<br><em>Falta cruzarlo con tu sangre y un médico.</em></div>
+              <div class="ring-grid">
+                <div class="ring-box"><span>HRV NOCTURNO</span><strong>68 ms</strong></div>
+                <div class="ring-box"><span>BIOMARCADORES</span><strong>+100</strong></div>
+                <div class="ring-box"><span>DEVOLUCIÓN</span><strong>45 min</strong></div>
+              </div>
+              <div style="font-family:var(--font-mono);font-size:10px;color:var(--gold-light);margin-top:6px;">COMENTÁ «SUMMIT» O RESERVÁ TU ACCESO AL 17/12</div>
+            </div>
+          </div>
+          <div class="meta-cta-bar">
+            <div><div class="cta-domain">INFINIA-LONGEVITY.COM</div><div class="cta-title">Medicina preventiva agnóstica de dispositivos</div></div>
+            <span class="meta-cta-btn">Más info</span>
+          </div>
+          <div class="ad-caption-box">
+            <div><strong>Copy principal:</strong> Si usás Apple Watch, Garmin, WHOOP u Oura, ya tenés la mitad de la historia. El 17/12 te mostramos cómo unir tus datos diarios con +100 biomarcadores y una lectura médica humana.</div>
+            <div class="ad-why"><strong>Por qué funciona:</strong> Captura directamente al segmento de mayor poder adquisitivo en AMBA (usuarios que ya pagaron USD 400+ por hardware de salud) con estética de lujo tecnológico tipo Whoop.</div>
+          </div>
+        </article>
+
+        <!-- AD 04 · EARLY MEDICAL / DOCTOR AUTHORITY (CLEAN UNGRAINED PORTRAIT) -->
+        <article class="ad-showcase" data-cat="b2c-ret">
+          <div class="ad-bench">
+            <span>REF: EARLY MEDICAL · ANTI-HYPE DOCTOR</span>
+            <span class="format-tag">RETARGETING 9:16 / 4:5</span>
+          </div>
+          <div class="meta-chrome-top">
+            <div class="meta-acct">
+              <div class="meta-av"><img src="../shared/logo/infinia-mark-oro-solar.svg" alt="Infinia" /></div>
+              <div>
+                <div class="meta-acct-name">infinialongevity</div>
+                <div class="meta-acct-sub">Publicidad · Retargeting 30d</div>
+              </div>
+            </div>
+            <div class="meta-dots">&bull;&bull;&bull;</div>
+          </div>
+          <div class="ad-canvas ad-canvas--dark">
+            <div class="speaker-cutout-wrap">
+              <img src="../assets/cutouts/marcelo-campos.png" alt="Dr. Marcelo Campos" />
+            </div>
+            <div class="ad-brand-row ad-z">
+              <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+              <span class="ad-mini-date">+1.160 INSCRIPTOS ED. I</span>
+            </div>
+            <div class="ad-z" style="max-width:66%;margin-top:16px;">
+              <div class="ad-hl" style="font-size:26px;">La IA ordena 100 datos.<br><em>El médico decide con vos.</em></div>
+            </div>
+            <div class="ad-z">
+              <div class="subtitle-pill">«Faltan <em>3 días</em> · Summit Jue 17/12 · 19 h»</div>
+              <div style="font-family:var(--font-mono);font-size:9px;color:var(--muted);margin-top:7px;max-width:58%;">DR. MARCELO CAMPOS · TEMP. I</div>
+            </div>
+          </div>
+          <div class="meta-cta-bar">
+            <div><div class="cta-domain">ESTRENAMOS JUE 17 DIC · 19:00 ART</div><div class="cta-title">Reservá tu lugar gratis + acceso prioritario</div></div>
+            <span class="meta-cta-btn">Registrarte</span>
+          </div>
+          <div class="ad-caption-box">
+            <div><strong>Copy principal:</strong> Ya viste a nuestros especialistas en tu feed. Este jueves 17/12 a las 19 h abrimos el Summit de Prelanzamiento (online y gratis). Quienes se conecten acceden primero a la apertura de lugares.</div>
+            <div class="ad-why"><strong>Por qué funciona:</strong> Rostros reales de médicos a cámara (20k–29k vistas orgánicas en Infinia) + prueba social (+1.160) convierten tráfico tibio a CPL mínimo durante los últimos 5 días.</div>
+          </div>
+        </article>
+
+        <!-- AD 05 · NEKO HEALTH STYLE (WARM HUMAN AUTONOMY MANIFESTO) -->
+        <article class="ad-showcase" data-cat="b2c-cold">
+          <div class="ad-bench">
+            <span>REF: NEKO HEALTH · HUMAN AUTONOMY</span>
+            <span class="format-tag">IG / FB EDITORIAL 4:5</span>
+          </div>
+          <div class="meta-chrome-top">
+            <div class="meta-acct">
+              <div class="meta-av"><img src="../shared/logo/infinia-mark-oro-solar.svg" alt="Infinia" /></div>
+              <div>
+                <div class="meta-acct-name">infinialongevity</div>
+                <div class="meta-acct-sub">Publicidad · LP-A Squeeze</div>
+              </div>
+            </div>
+            <div class="meta-dots">&bull;&bull;&bull;</div>
+          </div>
+          <div class="ad-canvas ad-canvas--photo">
+            <img class="ad-photo-bg" src="../assets/editorial/tennis_photo.jpg" alt="Autonomía y movimiento" />
+            <div class="ad-scrim--warm"></div>
+            <div class="ad-brand-row ad-z">
+              <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+              <span class="ad-mini-date">JUE 17 DIC · ONLINE</span>
+            </div>
+            <div class="ad-z">
+              <div style="font-family:var(--font-mono);font-size:10px;color:var(--gold-light);letter-spacing:0.1em;margin-bottom:6px;">MEDICINA PREVENTIVA EN BUENOS AIRES</div>
+              <div class="ad-hl" style="font-size:31px;">Más tiempo<br><em>siendo vos.</em></div>
+              <p style="font-size:12.5px;color:#E7DCCF;margin-top:8px;max-width:34ch;">Longevidad no es comprar suplementos de moda: es llegar con fuerza, lucidez y autonomía, medido con evidencia.</p>
+            </div>
+          </div>
+          <div class="meta-cta-bar">
+            <div><div class="cta-domain">INFINIA-LONGEVITY.COM</div><div class="cta-title">Encuentro abierto y gratuito · 17/12 19 h</div></div>
+            <span class="meta-cta-btn">Registrarte</span>
+          </div>
+          <div class="ad-caption-box">
+            <div><strong>Copy principal:</strong> La longevidad no empieza a los 70: empieza cuando decidís medir cómo está tu cuerpo hoy para sostener tu autonomía mañana. Sumate gratis al Summit de Prelanzamiento del jueves 17/12.</div>
+            <div class="ad-why"><strong>Por qué funciona:</strong> Fotografía editorial aspiracional cálida (estilo Neko Health) conecta emocionalmente con adultos 45–65 y mujeres decisoras de salud sin mencionar enfermedades ni miedo.</div>
+          </div>
+        </article>
+
+        <!-- AD 06 · LIFEFORCE / RUPA HEALTH STYLE (B2B2C CLINICS & DOCTORS) -->
+        <article class="ad-showcase" data-cat="b2b">
+          <div class="ad-bench">
+            <span>REF: RUPA / LIFEFORCE · B2B2C CLINICS</span>
+            <span class="format-tag">META B2B FORM 4:5</span>
+          </div>
+          <div class="meta-chrome-top">
+            <div class="meta-acct">
+              <div class="meta-av"><img src="../shared/logo/infinia-mark-oro-solar.svg" alt="Infinia" /></div>
+              <div>
+                <div class="meta-acct-name">Infinia Longevity · Red Médica</div>
+                <div class="meta-acct-sub">Publicidad · Profesionales AMBA</div>
+              </div>
+            </div>
+            <div class="meta-dots">&bull;&bull;&bull;</div>
+          </div>
+          <div class="ad-canvas ad-canvas--dark">
+            <div class="ad-brand-row ad-z">
+              <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+              <span class="ad-mini-date">RED DE CLÍNICAS AMBA</span>
+            </div>
+            <div class="ad-z" style="margin-top:8px;">
+              <div class="ad-hl" style="font-size:25px;">Tus pacientes llegan con 14 capturas y un PDF.<br><em>Recibilos ya medidos.</em></div>
+              <div class="panel5-grid">
+                <div class="p5-chip"><b>01 · METABÓLICO</b>Insulina · HOMA · CGM</div>
+                <div class="p5-chip"><b>02 · CARDIOVASCULAR</b>ApoB · Lp(a) · TG/HDL</div>
+                <div class="p5-chip"><b>03 · INFLAMACIÓN</b>PCR us · Ferritina · NLR</div>
+                <div class="p5-chip"><b>04 · HORMONAL</b>Cortisol 8h/16h · Tiroides</div>
+              </div>
+              <div style="font-size:11.5px;color:#DDD0C1;border-left:2px solid var(--gold);padding-left:9px;margin-top:6px;">
+                Honorario fijo institucional para clínicas (Ley 17.132 art. 20). Sin desarrollar tecnología.
+              </div>
+            </div>
+            <div class="ad-z" style="font-family:var(--font-mono);font-size:9.5px;color:var(--gold-light);">
+              SOLICITÁ UN INFORME ANONIMIZADO + DOSSIER 2027
+            </div>
+          </div>
+          <div class="meta-cta-bar">
+            <div><div class="cta-domain">FORMULARIO PROFESIONAL · AMBA</div><div class="cta-title">Dossier Clínicas &amp; Médicos Infinia</div></div>
+            <span class="meta-cta-btn">Solicitar</span>
+          </div>
+          <div class="ad-caption-box">
+            <div><strong>Copy principal:</strong> El cuello de botella en medicina preventiva no es el criterio médico: es falta de tiempo y datos ordenados antes de la consulta. Pedí el reporte de muestra anonimizado y el modelo institucional para clínicas en AMBA.</div>
+            <div class="ad-why"><strong>Por qué funciona:</strong> Captura clínicas y médicos con intención activa desde hoy (CPL USD 2,50–5,00) mientras el Cold Email en Instantly escala desde el 18/12.</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · BUENOS AIRES & NEARBY GEO-TARGETING -->
+  <section class="sec" id="targeting-amba">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow">03 · TARGETING BUENOS AIRES Y ZONAS CERCANAS</div>
+          <h2>Dónde concentrar el presupuesto en <em>AMBA y corredores cercanos</em></h2>
+          <p class="sec-desc">En vez de gastar en alcance nacional genérico (donde la logística de kits y laboratorios aún no opera) o intereses aspiracionales, geo-cercamos la densidad real de compradores USD 590 + Club y dejamos que la creatividad califique.</p>
+        </div>
+      </div>
+
+      <div class="geo-grid">
+        <div class="geo-card geo-card--gold">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;">
+            <span class="sec-eyebrow" style="margin:0;">ANILLO 1 · CORE AMBA</span>
+            <span class="geo-pct">65 %</span>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:23px;font-weight:500;">CABA Corredor Norte + Zona Norte</h3>
+          <p style="font-size:13.2px;color:var(--ink-soft);">Máxima densidad de ingresos ABC1, cobertura médica privada y cercanía directa a centros de extracción y clínicas aliadas.</p>
+          <div class="chip-wrap">
+            <span class="loc-chip">Recoleta</span><span class="loc-chip">Palermo Chico/Botánico</span><span class="loc-chip">Belgrano R</span><span class="loc-chip">Núñez</span><span class="loc-chip">Puerto Madero</span><span class="loc-chip">Caballito Norte</span><span class="loc-chip">Vicente López</span><span class="loc-chip">Olivos</span><span class="loc-chip">Martínez</span><span class="loc-chip">San Isidro</span><span class="loc-chip">Nordelta / Tigre</span><span class="loc-chip">Pilar Km 38–55</span>
+          </div>
+        </div>
+
+        <div class="geo-card">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;">
+            <span class="sec-eyebrow" style="margin:0;">ANILLO 2 · CERCANÍAS + VERANO</span>
+            <span class="geo-pct">20 %</span>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:23px;font-weight:500;">Bolsillos GBA + Migración Dic–Ene</h3>
+          <p style="font-size:13.2px;color:var(--ink-soft);"><strong>Insight estacional clave:</strong> desde el 15/12 al 31/01, gran parte del público ABC1 porteño se traslada a la costa y Uruguay. Incluir esos pines evita perder al comprador exacto.</p>
+          <div class="chip-wrap">
+            <span class="loc-chip">Canning / Ezeiza</span><span class="loc-chip">Adrogué</span><span class="loc-chip">Parque Leloir</span><span class="loc-chip">Castelar Norte</span><span class="loc-chip">City Bell / Gonnet</span><span class="loc-chip" style="background:rgba(198,151,82,0.20);border-color:var(--gold);">Punta del Este (15 Dic+)</span><span class="loc-chip" style="background:rgba(198,151,82,0.20);border-color:var(--gold);">Cariló / Pinamar</span>
+          </div>
+        </div>
+
+        <div class="geo-card">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;">
+            <span class="sec-eyebrow" style="margin:0;">ANILLO 3 · RETARGETING &amp; B2B</span>
+            <span class="geo-pct">15–20 %</span>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:23px;font-weight:500;">Calificación Sin Violaciones Meta</h3>
+          <p style="font-size:13.2px;color:var(--ink-soft);">Edad <strong>35–65</strong>, todos los géneros (mujeres 38–58 impulsan ~60 % de registros de salud familiar). Proxies no clínicos: Garmin, Apple Watch, Strava, Running, Tenis/Pádel, Dirección/Empresas.</p>
+          <div class="alert-box" style="margin-top:4px;font-size:12.5px;padding:11px 13px;">
+            <strong>Anti-bloqueo Pixel Salud:</strong> 45 % Instant Forms + 35 % LP-A/B &amp; ManyChat DM + 20 % Retargeting IG 30 d / Video 50 %+ (nunca listas de pacientes).
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · COLD OUTREACH & PARTNER ENGINE (INFINIA GESTIÓN CRM) -->
+  <section class="sec sec--dark" id="cold-outreach">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow">04 · COLD OUTREACH &amp; ENTREGA SOBRE PARTNERS DE INFINIA GESTIÓN</div>
+          <h2>Cómo activar los <em>12.795 contactos ya cargados</em></h2>
+          <p class="sec-desc">Infraestructura ya calentada (<code>infiniamed.com</code> + <code>infiniaprotocol.com</code> · 8 casillas Google Workspace en Instantly). Regla de Candela (01/12): frío B2B2C arranca <strong>post-17/12</strong>; mientras tanto corren los 100 Trainers IG (DM), el Piloto (21) y los 4 especialistas.</p>
+        </div>
+      </div>
+
+      <div class="panel--dark" style="margin-bottom:24px;">
+        <table class="tbl">
+          <thead>
+            <tr><th>Base en Infinia Gestión</th><th class="num">Contactos</th><th>Estado</th><th>Cómo se entrega</th><th>Ventana</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Prioridad A · Alta afinidad longevidad</strong> (54 % CABA · 40 % GBA)</td><td class="num" style="color:var(--gold-light);font-weight:600;">4.011 (3.766 mails)</td><td>Comprobado</td><td>Verificación previa + Instantly Hypergrowth (200–280/día · rebote &lt; 2 %)</td><td>Post-17/12 (tras T-047)</td></tr>
+            <tr><td><strong>Centros y consultorios con dominio propio (Ola 1 piloto)</strong></td><td class="num" style="color:var(--gold-light);font-weight:600;">274</td><td>Comprobado</td><td>Instantly Ola 1 · Secuencia «Dar primero» (Charla + Caballo de Troya Reel)</td><td>21 Dic 2026</td></tr>
+            <tr><td><strong>Personal Trainers &amp; Fitness Micro-Creators IG (AR)</strong></td><td class="num" style="color:var(--gold-light);font-weight:600;">100</td><td>Comprobado</td><td>DM manual 1:1 desde <code>@infinialongevity</code> (15/sem · protocolo Test del Piso)</td><td>Inmediato (05 Dic+)</td></tr>
+            <tr><td><strong>Stand Congreso + Piloto Profesionales + 4 Especialistas</strong></td><td class="num">202 + 21 + 4</td><td>Comprobado / 0 contratos</td><td>Email invitación Summit + WhatsApp 1:1 + Kit de Stories con UTM</td><td>04–17 Dic 2026</td></tr>
+            <tr><td><strong>Contactos con WhatsApp en CRM</strong></td><td class="num">7.732</td><td>Comprobado</td><td><strong>PROHIBIDO envío masivo frío</strong> (riesgo ban) → solo 1:1 tras respuesta</td><td>Post-respuesta</td></tr>
+            <tr><td><strong>Centros Diagnóstico VO₂ / DEXA (AIONIS excluido)</strong></td><td class="num">14</td><td>Comprobado</td><td>Seguimiento puntual (O2 Sports $174k · IDIM $65k · Inv. Médicas)</td><td>Paralelo con ok</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="seq-tabs">
+        <button class="seq-tab active" data-seq="clinicas">Clínicas &amp; Centros AMBA (274 Ola 1)</button>
+        <button class="seq-tab" data-seq="medicos">Médicos Independientes (Prioridad A)</button>
+        <button class="seq-tab" data-seq="trainers">100 Trainers IG (DM 1:1)</button>
+      </div>
+      <div class="seq-grid" id="seqContainer"></div>
+    </div>
+  </section>
+
+  <!-- 05 · MASTER LAUNCH SCHEDULE + ORGANIC 4-PLATFORM ENGINE -->
+  <section class="sec" id="calendario">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow">05 · CALENDARIO MULTICANAL (100 % META PAGO · RESTO ORGÁNICO)</div>
+          <h2>Hoja de ruta <em>04–20 de diciembre</em> + sistema orgánico Q1 2027</h2>
+          <p class="sec-desc">Alineado con las piezas ya aprobadas en <code>infinia-cola</code> (07, 08, 09, 11/12), el feriado argentino del 07–08/12 y la cadencia mínima en Instagram, TikTok, YouTube (Largo + Shorts) y LinkedIn.</p>
+        </div>
+      </div>
+
+      <div class="panel" style="overflow-x:auto;">
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th>Ventana</th>
+              <th>Meta Ads (100 % Pago)</th>
+              <th>Instagram Orgánico</th>
+              <th>TikTok + YT Shorts + LinkedIn</th>
+              <th>Email / Partners</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Vie 04 – Dom 06 Dic</strong></td>
+              <td>QA móvil LP-A/B + Instant Form + ManyChat <code>SUMMIT</code>. Encendido Fase 1 Test.</td>
+              <td>04/12 Carrusel Anuncio Summit II + E01 HbA1c + Stories #1/#2 con Link Sticker.</td>
+              <td>TT/Shorts: E01, E02, E03.<br>LI: Nota editorial B2B (sin hashtags).</td>
+              <td>Kit UTM a 4 especialistas + primeros 15 DMs a lista 100 Trainers IG.</td>
+            </tr>
+            <tr>
+              <td><strong>Lun 07 – Mar 08 Dic</strong><br><small style="color:var(--ink-soft);">Feriado largo AR</small></td>
+              <td>Sin cambios de riesgo en feriado. Guardia revisa formulario, gasto y CPL.</td>
+              <td>07/12 Reel Pablo <code>r22</code> (aprob.).<br>08/12 Carrusel Foto <code>c03</code> (aprob.) + Story Encuesta.</td>
+              <td>TT/Shorts: <code>r22</code> + E05 Lp(a) + E06 Grasa visceral (programados antes del 05/12).</td>
+              <td>Exportar waitlist actualizada de Ryan y cargar lista en <strong>Resend/Brevo</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Mié 09 – Vie 11 Dic</strong><br><small style="color:var(--ink-soft);">T−7 días</small></td>
+              <td>Corte Fase 1 el 11/12 → pausar CTR &lt; 0,8 %, escalar ganador + activar B2B2C.</td>
+              <td>09/12 Reel Sol <code>r24</code> · 10/12 Carrusel Quiénes participan · 11/12 Reel Flor <code>r13</code> + Caja Preguntas.</td>
+              <td>TT/Shorts: E07 VO₂, E08 ApoB, E09 HRV.<br>LI (10/12): Carrusel PDF B2B.</td>
+              <td><strong>Email G1 (10/12):</strong> «Falta 1 semana» a Waitlist + Summit I (si ok) + Prensa TN/Infobae.</td>
+            </tr>
+            <tr>
+              <td><strong>Sáb 12 – Mié 16 Dic</strong><br><small style="color:var(--ink-soft);">Escala + Urgencia</small></td>
+              <td>Fase 2 Escala (12–14/12) + Fase 3 Retargeting Cuenta Regresiva (15–16/12).</td>
+              <td>14–16/12 Carruseles + 3 Reels Adelanto + Estático «Mañana 19 h» + Stories diarias.</td>
+              <td>TT/Shorts: E10–E14.<br>YT Largo: Entrevista Summit I.<br>LI (15/12): Nota clínica.</td>
+              <td>Ensayo técnico (14/12).<br><strong>Email G2 (16/12):</strong> «Mañana 19 h» + link + recordatorio WA.</td>
+            </tr>
+            <tr style="background:rgba(198,151,82,0.14);">
+              <td><strong>Jue 17 – Dom 20 Dic</strong><br><small style="color:var(--gold-text);font-weight:600;">SUMMIT + APERTURA</small></td>
+              <td>17/12 Retargeting «Hoy 19 h».<br>18–20/12 Retargeting apertura Test Infinia.</td>
+              <td>17/12: 4 Stories (09, 13, 18:30, 20:30 h) + Video «Hoy abre Infinia». 18/12 Carrusel Recorrido.</td>
+              <td>LI 16:9 apertura red profesional.<br>YT/TT: Clips destacados Summit II.</td>
+              <td>17/12 Emails T−3 h y T−30 m.<br>18/12 Recap comercial + <strong>Ola 1 Cold Outreach Instantly (274 centros)</strong>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 06 · 8 FUTURE VIDEO CONCEPTS -->
+      <div id="videos-2027" style="margin-top:46px;">
+        <div class="sec-head" style="margin-bottom:18px;">
+          <div>
+            <div class="sec-eyebrow">06 · BACKLOG CREATIVO DE VIDEO (Q1 2027 · ORGÁNICO → WHITELISTING META)</div>
+            <h2>8 Conceptos de video ideales <em>para desarrollar después del lanzamiento</em></h2>
+          </div>
+        </div>
+        <div class="vid-grid">
+          <div class="vid-card"><span class="vid-pill">01 · DIARIO REAL</span><h4>14 días con sensor de glucosa sin tener diabetes</h4><p>Unboxing caja Crema 19×14×9 cm → pico por reunión estresante Día 4 → sueño vs. glucosa → devolución médica Día 14.</p></div>
+          <div class="vid-card"><span class="vid-pill">02 · CALLEJERO AMBA</span><h4>El Test del Piso en Bosques de Palermo</h4><p>Corredores y ejecutivos 35–60 puntuados 0–10 con la rúbrica de Dra. Flor Leinado. Tono elegante, sin gritos.</p></div>
+          <div class="vid-card"><span class="vid-pill">03 · PRUEBA CLÍNICA</span><h4>Devolución médica real en cámara (anonimizada)</h4><p>60–90 s donde un médico cruza ApoB + insulina + cortisol y define 3 palancas reales. Ningún rival lo muestra.</p></div>
+          <div class="vid-card"><span class="vid-pill">04 · DEBATE URBANO</span><h4>¿Cuánto gastás en suplementos sin medirte?</h4><p>Entrevistas en Palermo/San Isidro sobre gasto mensual en suplementos vs. último análisis. «No vendemos suplementos.»</p></div>
+          <div class="vid-card"><span class="vid-pill">05 · WEARABLES</span><h4>Apple Watch / Garmin / WHOOP vs. +100 datos</h4><p>Habla directo al comprador que ya pagó USD 400+ por hardware y necesita cruzarlo con análisis de sangre.</p></div>
+          <div class="vid-card"><span class="vid-pill">06 · VELOCIDAD AR</span><h4>GLP-1 / Semaglutida: cuidá tu músculo</h4><p>Por qué bajar de peso rápido sin medir masa muscular (InBody/DEXA) y proteína compromete la autonomía.</p></div>
+          <div class="vid-card"><span class="vid-pill">07 · SERIE 3D</span><h4>Adentro de tu cuerpo (E15–E24 HyperFrames)</h4><p>Micro-explicadores de 35 s con rótulos Horizonte Cálido para escalar TikTok + YT Shorts sin depender de agendas.</p></div>
+          <div class="vid-card"><span class="vid-pill">08 · B2B2C TROYA</span><h4>20 min con un Director Médico de AMBA</h4><p>Co-creación gratuita de 3 Reels + 1 LinkedIn 16:9 con clínicas objetivo → abre la puerta a acuerdos de Clínica Certificada.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · 8 BLIND SPOTS -->
+  <section class="sec sec--dark" id="blind-spots">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow">07 · LO QUE PODRÍA ESTAR FALTANDO (PRE-FLIGHT CHECK)</div>
+          <h2>8 Puntos ciegos críticos <em>resueltos antes de gastar USD 1</em></h2>
+        </div>
+        <a class="btn btn--gold" href="Infinia-Estrategia-Marketing-y-Presupuesto-2026-2027.pdf" target="_blank">Abrir PDF Founders Completo &rarr;</a>
+      </div>
+      <div class="blind-grid">
+        <div class="blind-card"><div class="b-num">01</div><div><h4>Web pública aún sin fecha 17/12</h4><p>No mandar Meta Ads a <code>infinia-longevity.com/#cta</code> sin mencionar el 17/12. Usar Instant Forms + Landing dedicada LP-A/LP-B.</p></div></div>
+        <div class="blind-card"><div class="b-num">02</div><div><h4>Instantly NO sirve para recordatorios del Summit</h4><p>Instantly Growth limita a 1.000 contactos y ~240/día (tarda 5 días). T−24 h / T−3 h / T−30 m salen por <strong>Resend o Brevo</strong>.</p></div></div>
+        <div class="blind-card"><div class="b-num">03</div><div><h4>Bloqueo Pixel Salud + Teléfono #3858013</h4><p><code>CompleteRegistration</code> está bloqueado en Web. Instant Forms + ManyChat DM + verificación sin tocar el bot de WhatsApp destraban el piloto.</p></div></div>
+        <div class="blind-card"><div class="b-num">04</div><div><h4>Sobrecosto impositivo tarjeta AR (+21 % a +51 %)</h4><p>Liquidar Meta Ads en USD (tarjeta internacional o MEP) para conservar 100 % del presupuesto en impresiones.</p></div></div>
+        <div class="blind-card"><div class="b-num">05</div><div><h4>Encuadre del 17/12: grabado con urgencia de estreno</h4><p>Presentarlo como «Estreno único 19:00 ART con chat en vivo, sorteo del kit y beneficio de bienvenida» protege la tasa de show-up.</p></div></div>
+        <div class="blind-card"><div class="b-num">06</div><div><h4>Derechos de uso pago + Nombres Summit II</h4><p>Autorización escrita de imagen paga de cada especialista y confirmación final del panel antes de subir creatividades a Meta.</p></div></div>
+        <div class="blind-card"><div class="b-num">07</div><div><h4>Feriado 07–08/12 + Migración Punta del Este / Cariló</h4><p>Aprobar piezas antes del 05/12 y sumar pines costeros desde mediados de diciembre para seguir al segmento ABC1.</p></div></div>
+        <div class="blind-card"><div class="b-num">08</div><div><h4>Tope operativo real (Stock cajas T-932 + Stripe + Médicos)</h4><p>Verificar stock de cajas 19×14×9 cm, pasarela de pago activa y cupo de devoluciones antes de aprobar Opción C.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="page-foot">
+    <div class="wrap foot-inner">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:20px;" />
+        <span>Horizonte Cálido + Evolution A · Entorno temporal de propuesta (cero cambios en producción).</span>
+      </div>
+      <div>Aprobación requerida: <strong>Candela Neumann (COO) y Founders</strong></div>
+    </div>
+  </footer>
+
+  <script>
+    const TIERS = {
+      a: {
+        totalCash: "USD 400",
+        cashSub: "USD 250 Meta + USD 150 Infra",
+        registrants: "585 – 840",
+        regSub: "135–190 pagos · 450–650 tibia/orgánico",
+        attendees: "220 – 360",
+        attSub: "340–500 incl. replay 72 h",
+        tests: "6 – 14 Tests",
+        testsSub: "Margen directo USD 1.608 – 3.752 · Payback: 2 Tests",
+        rows: [
+          ["Pauta Meta Ads (B2C Frío / B2B2C / Retargeting)", "USD 190 / USD 0 / USD 60"],
+          ["Infraestructura mensual (Workspace + Resend/Brevo + ManyChat)", "USD 150"],
+          ["Registros Pagos B2C (CPL blended USD 1,35–1,85)", "135 – 190"],
+          ["Leads Pagos B2B2C Partners", "0 (solo orgánico / DM)"],
+          ["Nuevos en Lista de Espera (Net-New Waitlist)", "+255 – 420"],
+          ["Facturación Bruta Inicial (USD 590/Test)", "USD 3.540 – 8.260"],
+          ["ROAS sobre Margen Directo (pre-Club LTV)", "4,0× – 9,4×"]
+        ],
+        note: "<strong>Opción A · Piloto Validado:</strong> Respeta el piso actual de USD 250 de pauta. Excelente para validar CPL real con riesgo mínimo, aunque no financia pauta dedicada B2B2C ni acelera volumen de lista."
+      },
+      b: {
+        totalCash: "USD 1.000",
+        cashSub: "USD 750 Meta + USD 250 Infra completa",
+        registrants: "960 – 1.410",
+        regSub: "410–560 B2C + 35–60 B2B + 550–850 tibia/org.",
+        attendees: "380 – 620",
+        attSub: "550–850 incl. replay 72 h",
+        tests: "12 – 24 Tests",
+        testsSub: "Margen directo USD 3.216 – 6.432 · Payback: 4 Tests",
+        rows: [
+          ["Pauta Meta Ads (B2C Frío / B2B2C / Retargeting)", "USD 450 / USD 150 / USD 150"],
+          ["Stack Completo (Instantly Hypergrowth + Workspace + Resend + ManyChat + Verificador)", "USD 250"],
+          ["Registros Pagos B2C (CPL blended USD 1,35–1,85)", "410 – 560"],
+          ["Leads Pagos B2B2C (Médicos / Clínicas AMBA)", "35 – 60 leads calificados"],
+          ["Nuevos en Lista de Espera (Net-New Waitlist)", "+560 – 820"],
+          ["Facturación Bruta Inicial (USD 590/Test)", "USD 7.080 – 14.160"],
+          ["ROAS sobre Margen Directo (pre-Club LTV)", "3,2× – 6,4×"]
+        ],
+        note: "<strong>Opción B · Recomendada para Founders:</strong> Equilibrio óptimo entre volumen estadístico en Meta Ads, tracción simultánea de Partners B2B2C y capacidad operativa real de kits y devoluciones médicas. Se paga con solo 4 Tests."
+      },
+      c: {
+        totalCash: "USD 1.850",
+        cashSub: "USD 1.500 Meta + USD 350 Infra",
+        registrants: "1.300 – 1.900",
+        regSub: "750–1.050 B2C + 75–120 B2B + 550–850 tibia/org.",
+        attendees: "520 – 840",
+        attSub: "750–1.150 incl. replay 72 h",
+        tests: "20 – 38 Tests*",
+        testsSub: "Margen directo USD 5.360 – 10.184 · Payback: 7 Tests",
+        rows: [
+          ["Pauta Meta Ads (B2C Frío / B2B2C / Retargeting)", "USD 900 / USD 300 / USD 300"],
+          ["Stack + Verificación + Soporte Creativo", "USD 350"],
+          ["Registros Pagos B2C (CPL USD 1,45–2,00 por frecuencia)", "750 – 1.050"],
+          ["Leads Pagos B2B2C (Médicos / Clínicas AMBA)", "75 – 120 leads calificados"],
+          ["Nuevos en Lista de Espera (Net-New Waitlist)", "+950 – 1.350"],
+          ["Facturación Bruta Inicial (USD 590/Test)", "USD 11.800 – 22.420"],
+          ["ROAS sobre Margen Directo (pre-Club LTV)", "2,9× – 5,5×"]
+        ],
+        note: "<strong>*Advertencia Operativa Opción C:</strong> Superar 20 Tests en 15 días requiere confirmar stock físico de 50–100 cajas (T-932), sensores CGM, pasarela Stripe (T-050) y agenda médica ampliada antes de escalar."
+      }
+    };
+
+    function renderTier(key) {
+      const t = TIERS[key];
+      document.getElementById("kpiGrid").innerHTML = `
+        <div class="kpi-card dark-accent"><div class="k-lbl">DESEMBOLSO TOTAL DIC</div><div class="k-val">${t.totalCash}</div><div class="k-sub">${t.cashSub}</div></div>
+        <div class="kpi-card"><div class="k-lbl">INSCRIPTOS SUMMIT 17/12</div><div class="k-val">${t.registrants}</div><div class="k-sub">${t.regSub}</div></div>
+        <div class="kpi-card"><div class="k-lbl">ASISTENTES LIVE (19H ART)</div><div class="k-val">${t.attendees}</div><div class="k-sub">${t.attSub}</div></div>
+        <div class="kpi-card"><div class="k-lbl">VENTAS TEST INFINIA</div><div class="k-val">${t.tests}</div><div class="k-sub">${t.testsSub}</div></div>
+      `;
+      document.getElementById("funnelTable").innerHTML =
+        `<thead><tr><th>Concepto</th><th class="num">Proyección</th></tr></thead><tbody>` +
+        t.rows.map(([k, v]) => `<tr><td>${k}</td><td class="num"><strong>${v}</strong></td></tr>`).join("") +
+        `</tbody>`;
+      document.getElementById("tierNote").innerHTML = t.note;
+    }
+
+    document.querySelectorAll(".tier-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tier-tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderTier(btn.dataset.tier);
+      });
+    });
+    renderTier("b");
+
+    // Ad Mockups Filter
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const f = btn.dataset.filter;
+        document.querySelectorAll(".ad-showcase").forEach(card => {
+          card.classList.toggle("hidden", f !== "all" && card.dataset.cat !== f);
+        });
+      });
+    });
+
+    // Outreach Sequences
+    const SEQS = {
+      clinicas: [
+        { day: "DÍA 0 · VALOR GRATIS", subj: "Asunto: una charla de longevidad para sus pacientes", body: "Buen día,\n\nSus pacientes ya preguntan qué medir después de los 40 y qué sirve de verdad fuera de las modas de redes.\n\nProponemos algo sin costo para {{companyName}}: un médico de Infinia da una charla de 30 minutos para sus pacientes sobre biomarcadores preventivos y hábitos medibles. Nosotros armamos el contenido y el material de invitación.\n\n¿Les sirve evaluarlo para el próximo trimestre?\n\nCandela · Infinia Longevity" },
+        { day: "DÍA 3 · MISMO HILO", subj: "Respuesta en el mismo hilo (Ley 17.132)", body: "Sumo un paso concreto por si ya lo están evaluando.\n\nArmar una unidad de medicina preventiva lleva meses entre plataforma, wearables y seguimiento. En Infinia ya está operativo: +100 biomarcadores, 14 días de medición continua y health coach. {{companyName}} suma el servicio con sus médicos bajo honorario fijo institucional, sin desarrollar tecnología.\n\n¿Les mando el resumen de 1 página?" },
+        { day: "DÍA 7 · CABALLO DE TROYA", subj: "Asunto: un video clínico con su nombre", body: "Buen día,\n\nLos videos educativos de nuestros especialistas superaron las 124.000 visualizaciones orgánicas en audiencias que buscan prevención real en Buenos Aires.\n\nPodemos grabar 20 minutos con un médico referente de {{companyName}}, lo editamos nosotros con estándar editorial y sale etiquetado en ambas cuentas.\n\n¿Lo conversamos en 10 minutos?" },
+        { day: "DÍA 12 · CIERRE LIMPIO", subj: "Respuesta en el mismo hilo", body: "Cierro el hilo acá para no ocupar su bandeja.\n\nSi más adelante quieren ver un informe anonimizado o evaluar la charla para pacientes, respondan «sí» y se los mando.\n\nCandela · Infinia Longevity" }
+      ],
+      medicos: [
+        { day: "DÍA 0 · INFORME REAL", subj: "Asunto: lo que pasa entre consultas", body: "Buen día,\n\nEn consulta se ven análisis de una mañana cada seis meses, pero lo que cambia la salud metabólica pasa entre consultas: glucosa, sueño y estrés diario.\n\nEn Infinia medimos +100 biomarcadores y 14 días de datos continuos, y el informe vuelve ordenado para el criterio del médico. No lo reemplaza.\n\nTengo un informe de muestra anonimizado para ver en 2 minutos. ¿Te lo mando?" },
+        { day: "DÍA 3 · MISMO HILO", subj: "Respuesta en el mismo hilo", body: "Sumo algo concreto: cuando un miembro necesita evaluación por especialidad en {{city}}, derivamos con el informe completo ya hecho.\n\nEstamos conformando la red de médicos referentes por especialidad en AMBA.\n\n¿Te interesa conocer cómo funciona?" },
+        { day: "DÍA 7 · VISIBILIDAD", subj: "Asunto: 20 minutos de video con tu firma", body: "Buen día,\n\nGrabamos entrevistas de 20 minutos con especialistas de Buenos Aires sobre prevención basada en evidencia, las editamos en nuestro estudio y salen con tu nombre y cuenta etiquetada.\n\n¿Te sirve evaluarlo para el próximo mes?" },
+        { day: "DÍA 12 · CIERRE LIMPIO", subj: "Respuesta en el mismo hilo", body: "Cierro acá para no llenarte la bandeja. Si más adelante querés el informe de ejemplo, respondé «sí» y te lo paso.\n\nCandela · Infinia Longevity" }
+      ],
+      trainers: [
+        { day: "DM 1 · INSTAGRAM 1:1", subj: "Canal: @infinialongevity → 100 Trainers AR (15/sem)", body: "Hola [Nombre], vi tu contenido sobre [tema puntual]. El 17/12 hacemos el Summit de Prelanzamiento de Infinia Longevity (online y gratis, con médicos deportólogos y especialistas en metabolismo). Estamos sumando entrenadores de Buenos Aires que quieran medir fuerza, VO₂, sueño y glucosa para mostrar progreso real a sus alumnos. ¿Te paso el acceso y el protocolo 0–10 del Test del Piso?" },
+        { day: "DM 2 · SEGUIMIENTO (DÍA 4)", subj: "Solo si abrió o reaccionó", body: "Te dejo acá la guía corta del Test del Piso de la Dra. Flor Leinado para probar esta semana con tus alumnos. Y si querés sumarte el jueves 17/12 a las 19 h, te paso el link directo de acceso." }
+      ]
+    };
+
+    function renderSeq(key) {
+      const items = SEQS[key];
+      document.getElementById("seqContainer").innerHTML = items.map((s, i) => `
+        <div class="email-card">
+          <div class="email-head">
+            <span class="day-pill">${s.day}</span>
+            <button class="copy-btn" data-idx="${i}" data-key="${key}">Copiar texto</button>
+          </div>
+          <div class="email-subj">${s.subj}</div>
+          <div class="email-body">${s.body}</div>
+        </div>
+      `).join("");
+      document.querySelectorAll(".copy-btn").forEach(b => {
+        b.addEventListener("click", async () => {
+          const item = SEQS[b.dataset.key][b.dataset.idx];
+          const txt = item.subj + "\n\n" + item.body;
+          try { await navigator.clipboard.writeText(txt); b.textContent = "Copiado ✓"; } catch {}
+          setTimeout(() => { b.textContent = "Copiar texto"; }, 1400);
+        });
+      });
+    }
+
+    document.querySelectorAll(".seq-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".seq-tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderSeq(btn.dataset.seq);
+      });
+    });
+    renderSeq("clinicas");
+  </script>
+</body>
+</html>

@@ -1,554 +1,610 @@
 <!DOCTYPE html>
-<html lang="es-AR" data-lp-variant="main_site_b2c">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Infinia Longevity · Precisión para el resto de tu vida</title>
+  <title>Infinia Longevity — Precisión para el resto de tu vida</title>
+  <meta name="description" content="Medicina de precisión para la longevidad: +100 biomarcadores, 14 días reales de monitoreo y devolución médica 1:1. Con datos, no con promesas." />
   <link rel="stylesheet" href="../shared/horizonte.css" />
-  <link rel="stylesheet" href="../shared/motion.css" />
-  <link rel="stylesheet" href="../shared/ui.css" />
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
-    body { background: var(--cream); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.6; }
-    img { max-width: 100%; display: block; }
-    a { color: inherit; text-decoration: none; }
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
-    h1, h2, h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.02em; }
-    h1 em, h2 em, h3 em { font-style: italic; }
-
-    /* Top Audience Divider Bar */
-    .aud-bar { background: var(--espresso-deep); border-bottom: 1px solid rgba(226,190,124,.18); font-size: 12px; color: var(--muted); }
-    .aud-bar__in { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 44px; padding: 6px 0; flex-wrap: wrap; }
-    .aud-bar__left { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-    .aud-bar__note { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .06em; color: var(--muted); }
-    .aud-bar__note strong { color: var(--gold-light); font-weight: 400; }
-
-    /* Sticky Header (Mirrors live www.infinia-longevity.com navigation) */
-    .header { position: sticky; top: 0; z-index: 40; background: rgba(28,22,18,.94); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line-dark); }
-    .header__in { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 18px; }
-    .nav { display: flex; gap: 26px; font-size: 13.5px; color: var(--muted); }
-    .nav a:hover { color: var(--cream); }
-    .header__right { display: flex; align-items: center; gap: 10px; }
-
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 24px; border-radius: 999px; font-family: var(--font-sans); font-size: 14px; font-weight: 600; cursor: pointer; border: 1px solid transparent; transition: .2s ease; }
-    .btn--dark { background: var(--espresso); color: var(--cream); }
-    .btn--dark:hover { background: var(--cafe); transform: translateY(-1px); }
-    .btn--outline-dark { background: transparent; color: var(--cream); border-color: rgba(226,190,124,.45); }
-    .btn--outline-dark:hover { border-color: var(--gold-light); background: rgba(226,190,124,.10); }
-    .btn--outline-light { background: var(--cream); color: var(--espresso); border-color: var(--cafe); }
-    .btn--outline-light:hover { background: var(--espresso); color: var(--cream); }
-    .btn--sm { padding: 9px 18px; font-size: 12.5px; }
-
-    .kicker { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 12px; display: inline-block; }
-    .kicker--dark { color: var(--gold-light); }
-
-    /* Hero (Faithful to live cinematic hero, upgraded to Horizonte Cálido Espresso + Sunrise) */
-    .hero { color: var(--cream); padding: 78px 0 74px; }
-    .hero__inner { position: relative; z-index: 2; max-width: 920px; }
-    .hero__rot { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(226,190,124,.32); background: rgba(255,255,255,.04); font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; color: var(--gold-light); margin-bottom: 22px; }
-    .hero__rot b { color: var(--cream); font-weight: 400; }
-    .hero h1 { font-size: clamp(3rem, 5.4vw, 4.9rem); line-height: 1.0; margin-bottom: 18px; color: var(--cream); }
-    .hero h1 em { color: var(--gold-light); }
-    .hero__lead { font-family: var(--font-display); font-size: clamp(1.45rem, 2.3vw, 2rem); color: #E6DDD0; line-height: 1.24; max-width: 34ch; margin-bottom: 16px; }
-    .hero__lead em { color: var(--gold-light); font-style: italic; }
-    .hero__sub { font-size: 16px; color: #C9BCAE; max-width: 56ch; margin-bottom: 28px; }
-    .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
-    .hero__pillars { display: flex; flex-wrap: wrap; gap: 22px; padding-top: 22px; border-top: 1px solid rgba(226,190,124,.20); font-family: var(--font-mono); font-size: 11px; letter-spacing: .07em; color: #D8CCBC; }
-    .hero__pillars span { display: inline-flex; align-items: center; gap: 8px; }
-    .hero__pillars i { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); display: inline-block; }
-
-    /* Device Marquee (Live site exact integrations) */
-    .device-strip { background: var(--paper); border-bottom: 1px solid var(--line); padding: 18px 0; }
-    .device-strip__in { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-    .device-strip span { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--bronce); }
-    .device-logos { display: flex; flex-wrap: wrap; gap: 24px; font-family: var(--font-wordmark); font-weight: 500; font-size: 13px; letter-spacing: .1em; color: var(--cafe); }
-
-    /* Sections */
-    .sec { padding: 86px 0; position: relative; }
-    .sec--paper { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .sec--dark { background: var(--espresso); color: var(--cream); }
-    .sec-head { max-width: 720px; margin-bottom: 44px; }
-    .sec-head h2 { font-size: clamp(2.2rem, 3.8vw, 3.3rem); line-height: 1.05; color: var(--espresso); margin-bottom: 12px; }
-    .sec-head h2 em { color: var(--gold-text); }
-    .sec-head p { font-size: 16px; color: var(--ink-soft); }
-    .sec--dark .sec-head h2 { color: var(--cream); }
-    .sec--dark .sec-head h2 em { color: var(--gold-light); }
-    .sec--dark .sec-head p { color: #D4C8B8; }
-
-    /* Statement Section (Live site: "Lo que hace Infinia" + 76s video card) */
-    .stmt-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 40px; align-items: center; }
-    .stmt-badges { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 24px; }
-    .stmt-badge { padding: 14px 16px; border-radius: 10px; background: var(--white); border: 1px solid var(--line); font-size: 13.5px; font-weight: 600; color: var(--espresso); display: flex; align-items: center; gap: 10px; }
-    .stmt-badge i { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
-    .video-card { border-radius: 18px; padding: 32px; color: var(--cream); border: 1px solid rgba(226,190,124,.30); min-height: 310px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 24px 60px rgba(28,22,18,.22); }
-    .play-ring { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, #E2BE7C, #C69752); color: var(--espresso); display: inline-flex; align-items: center; justify-content: center; font-size: 20px; border: none; cursor: pointer; box-shadow: 0 0 0 10px rgba(198,151,82,.18); transition: .2s; }
-    .play-ring:hover { transform: scale(1.06); }
-
-    /* 6-System Measure Cards Grid (Faithful to today's live www.infinia-longevity.com!) */
-    .measure-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .m-card { background: rgba(42,32,26,.82); border: 1px solid rgba(226,190,124,.22); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px; transition: .22s ease; cursor: pointer; }
-    .m-card:hover { border-color: var(--gold-light); transform: translateY(-2px); }
-    .m-card__top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .m-card__name { font-family: var(--font-display); font-size: 1.55rem; color: var(--cream); line-height: 1.1; }
-    .m-card__live { font-family: var(--font-mono); font-size: 9.5px; padding: 3px 9px; border-radius: 99px; background: rgba(198,151,82,.18); color: var(--gold-light); }
-    .m-metrics { display: grid; gap: 8px; }
-    .m-row { display: flex; justify-content: space-between; align-items: baseline; padding: 8px 11px; border-radius: 8px; background: rgba(28,22,18,.62); border: 1px solid rgba(226,190,124,.12); font-size: 13px; }
-    .m-row strong { color: var(--cream); font-weight: 500; }
-    .m-row span { font-family: var(--font-mono); font-size: 11px; color: var(--gold-light); }
-    .m-card__foot { margin-top: auto; padding-top: 10px; border-top: 1px solid rgba(226,190,124,.14); display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: var(--muted); }
-    .m-card__more { color: var(--gold-light); font-family: var(--font-mono); font-size: 10px; }
-    .m-drawer { display: none; padding-top: 10px; border-top: 1px dashed rgba(226,190,124,.24); font-size: 12px; color: #DDD3C6; line-height: 1.55; }
-    .m-card.open .m-drawer { display: block; }
-
-    /* Process 3 Canonical Steps (Positioning PDF: Lectura 360 -> Devolución 45m -> Acompañamiento continuo) */
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-    .card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
-    .card--dark { background: rgba(42,32,26,.88); border-color: rgba(226,190,124,.26); color: var(--cream); }
-    .card h3 { font-size: 1.65rem; color: var(--espresso); margin-bottom: 10px; line-height: 1.12; }
-    .card--dark h3 { color: var(--cream); }
-    .card p { font-size: 14.5px; color: var(--ink-soft); }
-    .card--dark p { color: #D4C8B8; }
-
-    /* Testimonials (Preserved from live site + Horizonte Cálido styling) */
-    .t-card { background: var(--white); border: 1px solid var(--line); border-top: 2px solid var(--gold); border-radius: 14px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
-    .t-card blockquote { font-family: var(--font-display); font-size: 1.45rem; font-style: italic; line-height: 1.28; color: var(--espresso); }
-    .t-card footer { background: transparent; border: none; padding: 0; color: var(--ink-soft); }
-    .t-card strong { display: block; color: var(--espresso); font-size: 13.5px; }
-    .t-card span { font-family: var(--font-mono); font-size: 10.5px; color: var(--bronce); }
-
-    /* Offer Solar Orb + Tiers */
-    .offer-wrap { display: grid; grid-template-columns: 0.88fr 1.12fr; gap: 36px; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 38px; margin-bottom: 26px; }
-    .solar-orb { width: 300px; height: 300px; max-width: 100%; margin: 0 auto; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #E2BE7C 0%, #C69752 54%, #A6793B 100%); display: flex; flex-direction: column; justify-content: center; padding: 34px; color: var(--espresso); box-shadow: 0 24px 54px rgba(198,151,82,.26); }
-    .solar-orb small { font-weight: 600; font-size: 13.5px; }
-    .solar-orb .price { font-family: var(--font-display); font-size: 4.8rem; line-height: .94; letter-spacing: -.03em; margin: 4px 0 8px; }
-    .solar-orb .price sup { font-family: var(--font-mono); font-size: 14px; vertical-align: super; margin-right: 4px; }
-    .solar-orb p { font-size: 12.2px; line-height: 1.42; color: #2B2017; }
-    .pill-cloud { display: flex; flex-wrap: wrap; gap: 9px; margin: 16px 0 22px; }
-    .inc-pill { padding: 8px 14px; border-radius: 999px; background: var(--cream); border: 1px solid var(--cafe); font-size: 12.8px; color: var(--espresso); font-weight: 500; }
-
-    .tier-card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 12px; }
-    .tier-card--featured { background: var(--espresso); color: var(--cream); border-color: rgba(226,190,124,.38); }
-    .tier-badge { align-self: flex-start; padding: 5px 12px; border-radius: 999px; font-family: var(--font-mono); font-size: 10.5px; background: var(--cream); color: var(--espresso); border: 1px solid var(--line); }
-    .tier-card--featured .tier-badge { background: var(--gold); color: var(--espresso); border-color: var(--gold); }
-    .tier-price { font-family: var(--font-display); font-size: 2.35rem; line-height: 1; color: var(--espresso); }
-    .tier-card--featured .tier-price { color: var(--gold-light); }
-    .tier-price span { font-family: var(--font-mono); font-size: 12px; color: var(--ink-soft); }
-    .tier-card--featured .tier-price span { color: var(--muted); }
-    .tier-list { list-style: none; display: grid; gap: 9px; font-size: 13.8px; color: var(--ink-soft); flex: 1; }
-    .tier-card--featured .tier-list { color: #DDD3C6; }
-    .tier-list li { padding-left: 16px; position: relative; }
-    .tier-list li::before { content: "•"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
-
-    /* Form Box */
-    .form-box { max-width: 680px; margin: 0 auto; background: rgba(42,32,26,.92); border: 1px solid rgba(226,190,124,.34); border-radius: 16px; padding: 34px; color: var(--cream); }
-    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
-    .form-grid input, .form-grid select { height: 46px; padding: 0 14px; border-radius: 8px; border: 1px solid rgba(226,190,124,.28); background: rgba(28,22,18,.78); color: var(--cream); font-family: var(--font-sans); font-size: 14px; outline: none; width: 100%; }
-    .form-grid .full { grid-column: 1 / -1; }
-    .consent { grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; font-size: 12.5px; color: var(--muted); cursor: pointer; }
-    .consent input { margin-top: 3px; width: auto; height: auto; accent-color: var(--gold); }
-    .ok-msg { margin-top: 16px; padding: 16px; border-radius: 10px; background: rgba(198,151,82,.16); border: 1px solid rgba(226,190,124,.42); color: var(--cream); font-size: 14px; }
-
-    /* Footer */
-    footer.site-foot { background: var(--espresso-deep); color: var(--muted); border-top: 1px solid var(--line-dark); padding: 48px 0 60px; font-size: 13px; }
-    .foot__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px; margin-bottom: 32px; }
-    .foot__col h4 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 12px; }
-    .foot__col a { display: block; color: var(--muted); margin-bottom: 7px; font-size: 13px; }
-    .foot__col a:hover { color: var(--cream); }
-    .foot__bottom { padding-top: 22px; border-top: 1px solid rgba(226,190,124,.14); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 12px; }
-
-    @media (max-width: 960px) {
-      .stmt-grid, .measure-grid, .offer-wrap, .grid-4, .grid-3, .grid-2, .foot__grid { grid-template-columns: 1fr; }
-      .nav { display: none; }
-      .form-grid { grid-template-columns: 1fr; }
-    }
-</style>
+  <link rel="stylesheet" href="live-horizonte.css" />
 </head>
 <body>
-  <!-- TOP AUDIENCE DIVIDER: CONSUMERS (DEFAULT) vs. PARTNERS / CLINICS -->
-  <div class="aud-bar">
-    <div class="container aud-bar__in">
-      <div class="aud-bar__left">
-        <div class="hz-switch" role="navigation" aria-label="Selector de audiencia">
-          <a href="index.html" class="active">Para tu salud</a>
-          <a href="partners.html">Profesionales y Clínicas</a>
-        </div>
-        <span class="aud-bar__note">+100 BIOMARCADORES · 14 DÍAS REALES · <strong>UN MÉDICO</strong></span>
-      </div>
-      <a href="../index.html" class="aud-bar__note" style="color:var(--gold-light);">&larr; Volver al Hub</a>
+
+  <!-- TOP AUDIENCE DIVIDER: Para tu salud (B2C default) | Profesionales y Clínicas (B2B) -->
+  <div class="aud-bar" role="region" aria-label="Selector de audiencia">
+    <div class="aud-tabs">
+      <a class="aud-tab is-active" href="index.html" aria-current="page">Para tu salud</a>
+      <a class="aud-tab aud-tab--b2b" href="partners.html">Profesionales y Clínicas &rarr;</a>
+    </div>
+    <div class="aud-meta">
+      <span class="aud-hide-sm">PROPUESTA HORIZONTE CÁLIDO · LANZAMIENTO 17/12</span>
+      <a href="../index.html">&larr; Hub de revisión</a>
     </div>
   </div>
 
-  <!-- HEADER (Faithful to live www.infinia-longevity.com nav) -->
-  <header class="header">
-    <div class="container header__in">
-      <a href="index.html" class="hz-logo" aria-label="Infinia Longevity">
-        <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+  <!-- FLOATING HEADER (Exact live layout + official Horizonte SVG lockups) -->
+  <header class="nav nav--top">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand" aria-label="Infinia Longevity">
+        <img class="logo-dark" src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+        <img class="logo-light" src="../shared/logo/infinia-lockup-horizontal-horizonte-on-light.svg" alt="Infinia Longevity" />
       </a>
-      <nav class="nav" aria-label="Navegación principal">
-        <a href="#real-time">Cómo funciona</a>
-        <a href="#medimos">Qué medimos</a>
-        <a href="#proceso">El proceso</a>
-        <a href="#planes">Planes</a>
-      </nav>
-      <div class="header__right">
-        <a href="partners.html" class="hz-pro-link">¿Sos profesional? &rarr;</a>
-        <a href="#cta" class="btn hz-marker btn--sm">Pre-lanzamiento</a>
-      </div>
+      <ul class="nav-links">
+        <li><a href="#real-time">Cómo funciona</a></li>
+        <li><a href="#medimos">Qué medimos</a></li>
+        <li><a href="#proceso">El proceso</a></li>
+        <li><a href="#planes">Planes</a></li>
+        <li><a href="partners.html" class="nav-pro-link">¿Sos profesional?</a></li>
+      </ul>
+      <a href="#cta" class="nav-cta">Pre-lanzamiento</a>
+      <button class="nav-burger" id="navBurger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <!-- 1. HERO (Mirrors live hero rhythm + New Brand Positioning Claim: "Precisión para el resto de tu vida.") -->
-  <section class="hero hz-sunrise hz-grain">
-    <div class="container hero__inner">
-      <div class="hero__rot">
-        <span>MEDICINA DE LONGEVIDAD CONTINUA</span>
-        <span>·</span>
-        <b>Medimos <span id="rot-word">tu metabolismo</span></b>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <nav class="mobile-menu-links">
+      <a href="#real-time">Cómo funciona</a>
+      <a href="#medimos">Qué medimos</a>
+      <a href="#proceso">El proceso</a>
+      <a href="#planes">Planes</a>
+      <a href="partners.html" class="mobile-menu-login">Profesionales y Clínicas &rarr;</a>
+      <a href="#cta" class="mobile-menu-cta">Pre-lanzamiento</a>
+    </nav>
+  </div>
+
+  <!-- ============================================================
+       HERO — full-bleed brand film (exact live hero.mp4 + Horizonte Cálido)
+       ============================================================ -->
+  <section class="hero hero--fx hero--cine-video">
+    <div class="hero-vposter" aria-hidden="true"></div>
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="media/landing-hero-poster.jpg" aria-hidden="true">
+      <source src="media/landing-hero.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-vscrim" aria-hidden="true"></div>
+    <div class="hero-vglow" aria-hidden="true"></div>
+
+    <div class="hero-inner hero-inner--center">
+      <div class="hero-lead">
+        <div class="hero-eyebrow hero-eyebrow--pill">
+          <span class="hero-live-dot"></span>
+          <span>Precisión para el resto de tu vida</span>
+        </div>
+
+        <h1 class="hero-headline hero-anim">
+          <span class="hl-line" aria-hidden="true"><span>Medimos</span></span>
+          <span class="hl-line hl-rotate" aria-hidden="true"><span class="rot-wrap"><em id="rotWord">tu metabolismo</em></span></span>
+          <span class="vh-sr">Medimos cada sistema de tu cuerpo.</span>
+        </h1>
+
+        <p class="hero-sub hero-anim hero-anim-d1">Más tiempo siendo vos. No para darte un número suelto: para <em class="gold">leer tu historia biológica</em> y sostenerla con tu médico.</p>
+
+        <div class="hero-ctas hero-anim hero-anim-d3">
+          <a href="#cta" class="cta-primary">Anotarme al pre-lanzamiento <span class="cta-arrow">&rarr;</span></a>
+          <a href="#real-time" class="cta-secondary">Ver cómo funciona</a>
+        </div>
       </div>
-      <h1>Precisión para el <em>resto de tu vida.</em></h1>
-      <p class="hero__lead">
-        Medimos cada sistema de tu cuerpo. No para darte una foto suelta: para acompañar tu historia, <em>con vos.</em>
-      </p>
-      <p class="hero__sub">
-        +100 biomarcadores de laboratorio, 14 días reales de glucosa continua y wearables, y un médico de longevidad que lee toda tu biología en conjunto. Más tiempo siendo vos.
-      </p>
-      <div class="hero__actions">
-        <a href="#cta" class="btn hz-marker">Anotarme al pre-lanzamiento</a>
-        <a href="#real-time" class="btn btn--outline-dark">Ver cómo funciona</a>
+    </div>
+
+    <!-- Trust bar pinned to the bottom of the hero -->
+    <div class="hero-trustbar hero-anim hero-anim-d4">
+      <div class="hero-trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2.8l9 4.7-9 4.7-9-4.7z"/><path d="M3 12.2l9 4.7 9-4.7"/><path d="M3 16.6l9 4.7 9-4.7"/></svg>
+        <span>+100 biomarcadores · Lectura 360°</span>
       </div>
-      <div class="hero__pillars">
-        <span><i></i>Medición multisistémica (+100 datos)</span>
-        <span><i></i>Glucosa y actividad en vivo (14 días)</span>
-        <span><i></i>La IA ayuda · El profesional decide</span>
+      <span class="hero-trust-div"></span>
+      <div class="hero-trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2.5 12h4l2.8-7.5 5.4 15L17.5 12h4"/></svg>
+        <span>14 días reales · Sensor continuo</span>
+      </div>
+      <span class="hero-trust-div"></span>
+      <div class="hero-trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.3"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg>
+        <span>Devolución médica 1:1 (45 min)</span>
       </div>
     </div>
   </section>
 
-  <!-- INTEGRATIONS STRIP (Live site exact wearables) -->
-  <div class="device-strip">
-    <div class="container device-strip__in">
-      <span>Integramos tus datos de</span>
-      <div class="device-logos">
-        <span>WHOOP</span>
-        <span>OURA</span>
-        <span>GARMIN</span>
-        <span>DEXCOM</span>
-        <span>FREESTYLE LIBRE</span>
-        <span>APPLE HEALTH</span>
+  <!-- ============================================================
+       STRIP — integraciones (marquee)
+       ============================================================ -->
+  <div class="fusion-strip">
+    <div class="fusion-strip-in">
+      <span class="fusion-strip-lab">Integramos tus datos de</span>
+      <div class="fusion-marquee">
+        <div class="fusion-marquee-track">
+          <span>WHOOP</span><span>Oura</span><span>Garmin</span><span>Dexcom</span><span>FreeStyle&nbsp;Libre</span><span>Apple&nbsp;Health</span>
+          <span>WHOOP</span><span>Oura</span><span>Garmin</span><span>Dexcom</span><span>FreeStyle&nbsp;Libre</span><span>Apple&nbsp;Health</span>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- 2. LO QUE HACE INFINIA (Mirrors live #real-time statement + 76s video block) -->
-  <section class="sec" id="real-time">
-    <div class="container stmt-grid">
-      <div>
-        <span class="kicker">LO QUE HACE INFINIA · MÁS ALLÁ DE LA FOTO SUELTA</span>
-        <h2 style="font-size:clamp(2.2rem,3.8vw,3.2rem);line-height:1.05;color:var(--espresso);margin-bottom:14px;">
-          Integramos cientos de datos <em>en una sola lectura.</em>
-        </h2>
-        <p style="font-size:16px;color:var(--ink-soft);margin-bottom:14px;">
-          Un dato aislado dice poco. La medicina tradicional te entrega una foto anual que dice «está todo normal», mientras nadie conecta tus señales ni observa cómo vivís los otros 364 días del año.
-        </p>
-        <p style="font-size:15.5px;color:var(--ink-soft);">
-          En Infinia leemos tus seis sistemas en continuo para transformar datos en un rumbo sereno, realizable y medible con un médico real.
-        </p>
-        <div class="stmt-badges">
-          <div class="stmt-badge"><i></i>Estudios avanzados (+100)</div>
-          <div class="stmt-badge"><i></i>Monitoreo continuo 14 días</div>
-          <div class="stmt-badge"><i></i>Ciencia de precisión curada</div>
-          <div class="stmt-badge"><i></i>Decisiones con criterio médico</div>
-        </div>
-      </div>
-
-      <div class="video-card hz-sunrise hz-grain">
-        <div style="position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;">
-          <span style="font-family:var(--font-mono);font-size:10.5px;color:var(--gold-light);letter-spacing:.1em;">76 SEGUNDOS · RESUMEN</span>
-          <span style="font-family:var(--font-mono);font-size:10.5px;color:var(--muted);">CON DATOS, NO CON PROMESAS</span>
-        </div>
-        <div style="position:relative;z-index:2;margin:24px 0;">
-          <a href="../landing-c-vsl/index.html" class="play-ring" aria-label="Ver recorrido clínico">&#9654;</a>
-          <h3 style="font-size:2rem;color:var(--cream);margin-top:16px;line-height:1.1;">¿Qué es <em>Infinia?</em></h3>
-          <p style="font-size:14px;color:#D8CCBC;margin-top:6px;">Mirá cómo convertimos 14 días reales y +100 biomarcadores en una devolución médica clara de 45 minutos.</p>
-        </div>
-        <canvas data-live-wave data-wave-mode="calm" style="position:relative;z-index:2;width:100%;height:56px;"></canvas>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. QUÉ MEDIMOS: ALL 6 LIVE BIOLOGICAL SYSTEM CARDS (Faithful to live #medimos!) -->
-  <section class="sec sec--dark hz-sunrise hz-grain" id="medimos">
-    <div class="container" style="position:relative;z-index:2;">
-      <div class="sec-head">
-        <span class="kicker kicker--dark">QUÉ MEDIMOS · TU LÍNEA DE BASE 360°</span>
-        <h2>Un mapa vivo <em>de tu biología.</em></h2>
-        <p>Sangre, composición corporal, sensores en vivo, hormonas, sueño y cognición: cientos de señales leídas como un solo sistema. Tocá cualquier tarjeta para ver el panel completo.</p>
-      </div>
-
-      <div class="measure-grid" id="measure-grid"></div>
-    </div>
-  </section>
-
-  <!-- 4. EL PROCESO (Positioning PDF: 3 Stages reframed cleanly without generic 3-verb slogan) -->
-  <section class="sec sec--paper" id="proceso">
-    <div class="container">
-      <div class="sec-head">
-        <span class="kicker">TU RECORRIDO · DE LA FOTO A LA HISTORIA</span>
-        <h2>Continuidad clínica real, <em>no un estudio aislado.</em></h2>
-        <p>Te acompañamos desde tu primera línea de base hasta cada re-testeo para comprobar con datos objetivos qué cambió en tu biología.</p>
-      </div>
-      <div class="grid-3">
-        <div class="card">
-          <span class="kicker">01 · 2 SEMANAS INTENSIVAS</span>
-          <h3>Lectura 360°</h3>
-          <p>Más de 100 biomarcadores de laboratorio, sensor continuo de glucosa 14 días, composición corporal InBody, curva de cortisol y tus wearables integrados.</p>
-        </div>
-        <div class="card">
-          <span class="kicker">02 · ENTREVISTA DE 45 MIN</span>
-          <h3>Devolución médica</h3>
-          <p>La IA ordena tus datos con referencias curadas; un médico especialista en longevidad interpreta tu historia completa y define prioridades concretas.</p>
-        </div>
-        <div class="card">
-          <span class="kicker">03 · CLUB &amp; RE-TESTEO</span>
-          <h3>Acompañamiento continuo</h3>
-          <p>Seguimiento humano a tu ritmo (coaches, comunidad y app) y re-testeos periódicos bajo el mismo protocolo para ver tu curva real en el tiempo.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. TESTIMONIOS (Preserved from live site + Season 1 real voice cutouts) -->
-  <section class="sec" id="testimonios">
-    <div class="container">
-      <div class="sec-head">
-        <span class="kicker">VOCES REALES · CONFIANZA CLÍNICA</span>
-        <h2>Más tiempo <em>siendo vos.</em></h2>
-        <p>Claridad médica para personas exigentes que desconfían de las promesas «anti-age» y quieren criterio serio.</p>
-      </div>
-
-      <div class="grid-3" style="margin-bottom:32px;">
-        <article class="t-card">
-          <blockquote>«Por primera vez entiendo lo que mis análisis significan y qué hacer con esa información.»</blockquote>
-          <footer><strong>Martín R.</strong><span>CEO, 42 años · Buenos Aires</span></footer>
-        </article>
-        <article class="t-card">
-          <blockquote>«No es solo un diagnóstico, es un sistema completo que te acompaña.»</blockquote>
-          <footer><strong>Valentina S.</strong><span>Directora de Operaciones, 38 años · Ciudad de México</span></footer>
-        </article>
-        <article class="t-card">
-          <blockquote>«Como médico, me sorprendió la profundidad del análisis. Es el nivel de detalle que la medicina tradicional debería ofrecer.»</blockquote>
-          <footer><strong>Dr. Andrés M.</strong><span>Cardiólogo, 51 años · Bogotá</span></footer>
-        </article>
-      </div>
-
-      <div class="cutout-grid">
-        <article class="cutout-card cutout-card--dark">
-          <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/marcelo-campos.png" alt="Dr. Marcelo Campos" /></div>
-          <div class="cutout-content">
-            <div class="cutout-head"><h3>Dr. Marcelo Campos</h3><span class="cutout-role">LONGEVIDAD</span></div>
-            <p class="cutout-quote">«Un análisis aislado es una foto. Tu salud en continuo es una película que hoy podemos leer con precisión.»</p>
-            <button type="button" class="voice-btn" data-audio="../assets/audio/marcelo.mp3" data-speaker="marcelo" data-label="Escuchar voz"><span class="v-dot"></span><span class="v-label">Escuchar voz</span></button>
-          </div>
-        </article>
-        <article class="cutout-card cutout-card--dark">
-          <div class="cutout-stage"><div class="cutout-pedestal"></div><img src="../assets/cutouts/flor-leinado.png" alt="Dra. Flor Leinado" /></div>
-          <div class="cutout-content">
-            <div class="cutout-head"><h3>Dra. Flor Leinado</h3><span class="cutout-role">MEDICINA DEL DEPORTE</span></div>
-            <p class="cutout-quote">«Si te levantás del piso sin usar las manos, de la silla te vas a levantar. Longevidad es autonomía real.»</p>
-            <button type="button" class="voice-btn" data-audio="../assets/audio/flor.mp3" data-speaker="flor" data-label="Escuchar voz"><span class="v-dot"></span><span class="v-label">Escuchar voz</span></button>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. PLANES Y MEMBRESÍAS (Mirrors live #planes + Horizonte Solar Orb) -->
-  <section class="sec sec--paper" id="planes">
-    <div class="container">
-      <div class="sec-head">
-        <span class="kicker">PLANES Y MEMBRESÍAS · TRANSPARENCIA TOTAL</span>
-        <h2>Tu línea de base primero. <em>Tu continuidad después.</em></h2>
-        <p>Un punto de partida común para saber exactamente cómo estás hoy por dentro, y tres formas de acompañarte para sostener tu curva en el tiempo.</p>
-      </div>
-
-      <div class="offer-wrap">
-        <div class="solar-orb">
-          <small>El punto de partida · Test Infinia</small>
-          <div class="price"><sup>USD</sup>590</div>
-          <p>Una sola vez, al ingresar. Es el primer paso de todos los planes.</p>
-        </div>
-        <div>
-          <span class="kicker">EL TEST INFINIA</span>
-          <h3 style="font-size:2.1rem;margin-bottom:8px;color:var(--espresso);">Cómo estás por dentro, <em>hoy.</em></h3>
-          <p style="font-size:14.5px;color:var(--ink-soft);">Tu línea de base de alta precisión en 14 días reales. Kit, extracción y logística incluidos.</p>
-          <div class="pill-cloud">
-            <span class="inc-pill">+100 biomarcadores de laboratorio</span>
-            <span class="inc-pill">Sensor continuo de glucosa 14 días</span>
-            <span class="inc-pill">Composición corporal InBody</span>
-            <span class="inc-pill">VO₂ máx digital</span>
-            <span class="inc-pill">Índice / Edad Infinia descriptivo</span>
-            <span class="inc-pill">Devolución médica 1:1 (45 min)</span>
-            <span class="inc-pill">Kit, extracción y logística</span>
-          </div>
-          <a href="#cta" class="btn btn--dark">Me interesa el Test Infinia &rarr;</a>
-        </div>
-      </div>
-
-      <div class="grid-3">
-        <article class="tier-card">
-          <span class="tier-badge">PLAN 1 · CLUB</span>
-          <div class="tier-price">USD 50 <span>/ mes</span></div>
-          <p style="font-size:14px;color:var(--ink-soft);">Para seguir midiéndote y no perder el rumbo.</p>
-          <ul class="tier-list">
-            <li>1 re-testeo completo al año</li>
-            <li>Bioimpedancia mensual</li>
-            <li>Health coach grupal</li>
-            <li>Charlas online y Academia</li>
-            <li>App con IA y seguimiento</li>
-          </ul>
-          <a href="#cta" class="btn btn--outline-light btn--sm">Me interesa Club</a>
-        </article>
-
-        <article class="tier-card tier-card--featured">
-          <span class="tier-badge">PLAN 2 · CLUB PLUS</span>
-          <div class="tier-price">USD 120 <span>/ mes</span></div>
-          <p style="font-size:14px;color:#D8CCBC;">Para transformar tus resultados con acompañamiento.</p>
-          <ul class="tier-list">
-            <li>Todo lo del Club</li>
-            <li>2 re-testeos al año</li>
-            <li>Encuentro con personal trainer</li>
-            <li>Encuentro con nutricionista</li>
-            <li>Concierge personal</li>
-          </ul>
-          <a href="#cta" class="btn hz-marker btn--sm">Me interesa Club Plus</a>
-        </article>
-
-        <article class="tier-card">
-          <span class="tier-badge">PLAN 3 · CLUB PREMIUM</span>
-          <div class="tier-price">USD 260 <span>/ mes</span></div>
-          <p style="font-size:14px;color:var(--ink-soft);">La experiencia completa con estudios avanzados en consultorio.</p>
-          <ul class="tier-list">
-            <li>Todo lo del Club Plus</li>
-            <li>Sensor de glucosa inicial y final</li>
-            <li>2 VO₂ máx en consultorio y 2 DEXA</li>
-            <li>Bioimpedancia ilimitada</li>
-            <li>3 encuentros con trainer y 3 con nutricionista</li>
-          </ul>
-          <a href="#cta" class="btn btn--outline-light btn--sm">Me interesa Club Premium</a>
-        </article>
-      </div>
-      <p style="font-size:12px;color:var(--ink-soft);margin-top:14px;">
-        Los re-testeos incluyen laboratorio, composición corporal y devolución médica (sin sensor de glucosa, salvo Club Premium). El Índice / Edad Infinia es un índice piloto descriptivo: orienta al profesional, no diagnostica ni representa años de rejuvenecimiento.
+  <!-- ============================================================
+       STATEMENT — lo que hace Infinia + REAL 76s explainer video
+       ============================================================ -->
+  <section class="statement" id="real-time">
+    <span class="divider-node" aria-hidden="true"></span>
+    <div class="statement-bg" data-parallax="0.18" aria-hidden="true"></div>
+    <div class="statement-inner">
+      <div class="eyebrow statement-eyebrow">Lo que hace Infinia</div>
+      <p class="statement-text serif">
+        Tu salud no es una foto suelta.<br/>
+        <em>Es una historia.</em>
       </p>
-    </div>
-  </section>
-
-  <!-- 7. PRE-LANZAMIENTO (Mirrors live #cta) -->
-  <section class="sec sec--dark hz-sunrise hz-grain" id="cta">
-    <div class="container" style="position:relative;z-index:2;">
-      <div class="form-box">
-        <span class="kicker kicker--dark">PRE-LANZAMIENTO · SUMMIT 17 DE DICIEMBRE</span>
-        <h2 style="font-size:2.4rem;color:var(--cream);line-height:1.06;margin-bottom:8px;">Anotate al <em>pre-lanzamiento.</em></h2>
-        <p style="font-size:14.5px;color:#D8CCBC;">Todavía no abrimos la venta pública: estamos cerrando la calibración con el equipo médico. Dejanos tus datos para recibir el acceso gratuito al Summit del 17/12 y prioridad cuando abramos los primeros lugares.</p>
-        <form id="main-b2c-form" class="form-grid">
-          <input type="text" name="firstName" placeholder="Nombre" required />
-          <input type="text" name="lastName" placeholder="Apellido" required />
-          <input type="email" name="email" placeholder="tu@email.com" required class="full" />
-          <input type="tel" name="whatsapp" placeholder="WhatsApp · opcional" class="full" />
-          <label class="consent"><input type="checkbox" name="consent" required /> <span>Acepto recibir novedades del pre-lanzamiento de Infinia y el acceso al Summit del 17/12.</span></label>
-          <button type="submit" class="btn hz-marker full">Anotarme al pre-lanzamiento</button>
-        </form>
-        <div id="main-b2c-ok" class="ok-msg" hidden>
-          <strong>Listo, estás en la lista.</strong> Te mandamos un mail de confirmación. Cuando abramos los primeros lugares te escribimos primero. Sin compromiso y sin pagar nada.
-        </div>
-        <div style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(226,190,124,.18);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);">
-          <span>¿Sos médico, especialista o dirigís una clínica?</span>
-          <a href="partners.html" style="color:var(--gold-light);font-weight:600;text-decoration:underline;text-underline-offset:3px;">Ir a la división Profesionales y Partners &rarr;</a>
+      <p class="statement-body">
+        Un resultado aislado dice poco. Lo que revela tu estado real —y lo que sí podés mejorar con criterio clínico— es cómo se relacionan todos tus sistemas a lo largo del tiempo. Eso es medicina de precisión para la longevidad: +100 biomarcadores, 14 días reales de sensores y un médico especialista que lee el cuadro completo. Con datos, no con promesas.
+      </p>
+      <div class="statement-flow">
+        <span class="statement-flow-item">+100 biomarcadores</span>
+        <span class="statement-flow-plus">+</span>
+        <span class="statement-flow-item">14 días de monitoreo real</span>
+        <span class="statement-flow-plus">+</span>
+        <span class="statement-flow-item">Criterio médico 1:1</span>
+        <span class="statement-flow-eq">=</span>
+        <span class="statement-flow-result">Decisiones con fundamento</span>
+      </div>
+      <div class="statement-video problema-video" role="button" tabindex="0" aria-label="Reproducir video">
+        <video class="problema-video-el" playsinline preload="metadata" controls poster="media/explainer-poster.jpg">
+          <source src="media/explainer-hero.mp4" type="video/mp4" />
+        </video>
+        <div class="problema-video-poster"></div>
+        <div class="problema-video-scrim"></div>
+        <button class="problema-video-play" type="button" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </button>
+        <div class="problema-video-cap">
+          <span class="tag">76 segundos</span>
+          <span>¿Qué es Infinia?</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="site-foot">
-    <div class="container">
-      <div class="foot__grid">
-        <div class="foot__col">
-          <img src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" style="height:26px;margin-bottom:12px;" />
-          <p style="font-size:13px;max-width:34ch;">Precisión para el resto de tu vida. Con datos, no con promesas.</p>
+  <!-- ============================================================
+       QUÉ MEDIMOS — bento 6 interactive 3D flip cards (exact live cards)
+       ============================================================ -->
+  <section class="section measure" id="medimos">
+    <div class="section-inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" style="margin-bottom:14px">Qué medimos</div>
+          <h2 class="serif">Un mapa vivo <em>de tu biología.</em></h2>
         </div>
-        <div class="foot__col">
-          <h4>Navegación</h4>
-          <a href="#real-time">Cómo funciona</a>
-          <a href="#medimos">Qué medimos</a>
-          <a href="#proceso">El proceso</a>
-          <a href="#planes">Planes</a>
-          <a href="partners.html">Profesionales y Clínicas</a>
+        <p class="section-head-lede">Sangre, composición corporal, sensores en vivo, hormonas y cognición: más de 100 señales que medimos y leemos como un solo sistema.</p>
+      </div>
+      <div class="bento">
+        <div class="b m wide flip" tabindex="0" role="button" aria-label="Cardiovascular — ver todo lo que medimos">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="ph2" style="background-color:#E9E2D4;background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1400&q=80&auto=format&fit=crop')"></div>
+              <div class="mwrap">
+                <div class="mwidget">
+                  <div class="mw-row"><span class="mw-dot"></span><span>ApoB</span><span class="mw-chip">Óptimo</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>Lp(a)</span><span class="mw-chip">En rango</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>hs-CRP</span><span class="mw-chip">Óptimo</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>Presión arterial</span><span class="mw-chip">118/76</span></div>
+                  <div class="mw-foot">y 97 más, leídos en conjunto</div>
+                </div>
+                <h3 class="mcap">Cardiovascular</h3>
+              </div>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Qué medimos</span>
+            </div>
+            <div class="flip-back">
+              <div class="mback-eyebrow">Lo que medimos</div>
+              <div class="mback-title">Cardiovascular</div>
+              <ul class="mback-list">
+                <li>ApoB</li><li>Lp(a)</li><li>Homocisteína</li><li>Triglicéridos</li><li>HDL</li><li>Fibrinógeno</li><li>Ratio TG/HDL</li><li>hs-CRP</li><li>Presión arterial</li>
+              </ul>
+              <div class="mback-foot">Leídos en conjunto para tu riesgo real</div>
+            </div>
+          </div>
         </div>
-        <div class="foot__col">
-          <h4>Legal</h4>
-          <a href="../legal/terminos.html">Términos y condiciones</a>
-          <a href="../legal/privacidad.html">Política de privacidad</a>
-          <a href="../legal/aviso-medico.html">Aviso médico</a>
+        <div class="b m flip" tabindex="0" role="button" aria-label="Metabólico — ver todo lo que medimos">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="ph2" style="background-color:#EAE2D5;background-image:url('https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=900&q=80&auto=format&fit=crop')"></div>
+              <div class="mwrap">
+                <div class="mwidget">
+                  <div class="mw-head"><span class="mw-lbl">Glucosa</span><span class="mw-src">&#9679; En vivo</span></div>
+                  <div class="mw-val">94 <small>mg/dL</small></div>
+                  <svg class="mw-spark" width="170" height="36" viewBox="0 0 170 36" fill="none" aria-hidden="true"><path d="M2 24 C 18 20, 30 10, 46 12 S 74 28, 92 24 S 122 6, 138 10 S 160 20, 168 16" stroke="#C69752" stroke-width="2" stroke-linecap="round"/></svg>
+                  <div class="mw-sub">En rango el 96% del día</div>
+                  <div class="mw-row mw-row-top"><span class="mw-dot warn"></span><span>HbA1c</span><span class="mw-chip">Mejorable</span></div>
+                </div>
+                <h3 class="mcap">Metabólico · En vivo</h3>
+              </div>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Qué medimos</span>
+            </div>
+            <div class="flip-back">
+              <div class="mback-eyebrow">Lo que medimos</div>
+              <div class="mback-title">Metabólico</div>
+              <ul class="mback-list">
+                <li>Glucosa continua (CGM)</li><li>Tiempo en rango</li><li>HbA1c</li><li>Insulina en ayunas</li><li>HOMA-IR</li><li>Índice Omega-3</li>
+              </ul>
+              <div class="mback-foot">Glucosa medida las 24 horas durante 14 días</div>
+            </div>
+          </div>
         </div>
-        <div class="foot__col">
-          <h4>Contacto</h4>
-          <a href="mailto:info@infinia-longevity.com">info@infinia-longevity.com</a>
-          <span style="display:block;font-size:12.5px;">Buenos Aires, Argentina</span>
+        <div class="b m flip" tabindex="0" role="button" aria-label="Composición y capacidad física — ver todo lo que medimos">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="ph2" style="background-color:#E5DFD2;background-image:url('https://images.unsplash.com/photo-1476673160081-cf065607f449?w=900&q=80&auto=format&fit=crop')"></div>
+              <div class="mwrap">
+                <div class="mwidget">
+                  <div class="mw-head"><span class="mw-lbl">VO&#8322; max</span><span class="mw-src">&#8599; Mejorando</span></div>
+                  <div class="mw-val">42,3</div>
+                  <div class="mw-sub">Mejor que el 92% a tu edad</div>
+                  <div class="mw-row mw-row-top"><span class="mw-dot"></span><span>Músculo</span><span class="mw-chip">41%</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>Grasa</span><span class="mw-chip">22% · BIA</span></div>
+                </div>
+                <h3 class="mcap">Composición y capacidad física</h3>
+              </div>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Qué medimos</span>
+            </div>
+            <div class="flip-back">
+              <div class="mback-eyebrow">Lo que medimos</div>
+              <div class="mback-title">Composición y capacidad física</div>
+              <ul class="mback-list">
+                <li>% Grasa corporal</li><li>Grasa visceral</li><li>Masa magra</li><li>VO&#8322; máx (dispositivo)</li><li>Fuerza de agarre</li>
+              </ul>
+              <div class="mback-foot">InBody · VO&#8322; máx · dinamometría</div>
+            </div>
+          </div>
+        </div>
+        <div class="b m wide flip" tabindex="0" role="button" aria-label="Hormonal — ver todo lo que medimos">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="ph2" style="background-color:#EAE6DB;background-image:url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=900&q=80&auto=format&fit=crop')"></div>
+              <div class="mwrap">
+                <div class="mwidget">
+                  <div class="mw-row"><span class="mw-dot"></span><span>Cortisol</span><span class="mw-chip">Equilibrado</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>Tiroides</span><span class="mw-chip">En rango</span></div>
+                  <div class="mw-row"><span class="mw-dot warn"></span><span>Testosterona</span><span class="mw-chip">A optimizar</span></div>
+                </div>
+                <h3 class="mcap">Hormonal</h3>
+              </div>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Qué medimos</span>
+            </div>
+            <div class="flip-back">
+              <div class="mback-eyebrow">Lo que medimos</div>
+              <div class="mback-title">Hormonal</div>
+              <ul class="mback-list">
+                <li>Testosterona total</li><li>Testosterona libre</li><li>Testosterona biodisponible</li><li>SHBG</li><li>DHEA-S</li><li>TSH</li><li>Curva de cortisol</li>
+              </ul>
+              <div class="mback-foot">Cortisol medido a lo largo del día</div>
+            </div>
+          </div>
+        </div>
+        <div class="b m wide flip" tabindex="0" role="button" aria-label="Recuperación y estrés — ver todo lo que medimos">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="ph2" style="background-color:#E7DFD2;background-image:url('https://images.unsplash.com/photo-1518611012118-696072aa579a?w=900&q=80&auto=format&fit=crop')"></div>
+              <div class="mwrap">
+                <div class="mwidget">
+                  <div class="mw-row"><span class="mw-dot"></span><span>Sueño</span><span class="mw-chip">7 h 40 m</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>Recuperación</span><span class="mw-chip">82%</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>Estrés</span><span class="mw-chip">Bajo</span></div>
+                </div>
+                <h3 class="mcap">Recuperación y estrés</h3>
+              </div>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Qué medimos</span>
+            </div>
+            <div class="flip-back">
+              <div class="mback-eyebrow">Lo que medimos</div>
+              <div class="mback-title">Recuperación y estrés</div>
+              <ul class="mback-list">
+                <li>HRV (RMSSD)</li><li>FC en reposo</li><li>Duración de sueño</li><li>Sueño profundo</li><li>Sueño REM</li><li>Eficiencia de sueño</li><li>SpO&#8322;</li><li>Score de recuperación</li><li>PSS-10</li>
+              </ul>
+              <div class="mback-foot">Wearable + cuestionario validado (PSS-10)</div>
+            </div>
+          </div>
+        </div>
+        <div class="b m flip" tabindex="0" role="button" aria-label="Cognición — ver todo lo que medimos">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="ph2" style="background-color:#EAE3D6;background-image:url('https://images.unsplash.com/photo-1502472584811-0a2f2feb8968?w=900&q=80&auto=format&fit=crop')"></div>
+              <div class="mwrap">
+                <div class="mwidget">
+                  <div class="mw-row"><span class="mw-dot"></span><span>Memoria</span><span class="mw-chip">Óptimo</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>Atención</span><span class="mw-chip">En rango</span></div>
+                  <div class="mw-row"><span class="mw-dot"></span><span>Velocidad de procesamiento</span><span class="mw-chip">Óptimo</span></div>
+                </div>
+                <h3 class="mcap">Cognición</h3>
+              </div>
+              <span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Qué medimos</span>
+            </div>
+            <div class="flip-back">
+              <div class="mback-eyebrow">Lo que medimos</div>
+              <div class="mback-title">Cognición</div>
+              <ul class="mback-list">
+                <li>Velocidad de reacción</li><li>Control inhibitorio (Stroop)</li><li>Flexibilidad cognitiva (Trail Making)</li><li>Memoria de trabajo (Dígitos)</li><li>Score cognitivo global</li>
+              </ul>
+              <div class="mback-foot">Comparado con tu propia línea base</div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="foot__bottom">
-        <span>© 2026 Infinia Longevity · Todos los derechos reservados</span>
-        <span>Propuesta Horizonte Cálido · Posicionamiento 2026</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CÓMO FUNCIONA — 4 pasos (Brand Positioning 2026 longitudinal flow)
+       ============================================================ -->
+  <section class="section how" id="proceso">
+    <div class="section-inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" style="margin-bottom:14px">Cómo funciona</div>
+          <h2 class="serif">De la lectura 360° <em>a tu evolución real.</em></h2>
+        </div>
+        <p class="section-head-lede">No terminamos en un PDF. Un médico lee tu línea base completa, diseñamos tu plan clínico y volvemos a medir para ver qué cambió.</p>
       </div>
+      <div class="how-grid">
+        <div class="step rv"><div class="n">01</div><span class="dur">14 días reales</span><h3>Lectura 360°</h3><p>Analizamos más de 100 biomarcadores en sangre junto a 14 días de sensor continuo de glucosa, composición corporal InBody, VO&#8322; máx y cognición.</p></div>
+        <div class="step rv"><div class="n">02</div><span class="dur">45 min con especialista</span><h3>Devolución médica</h3><p>Un médico de Infinia interpreta todas tus variables cruzadas, te las explica en profundidad y arma un protocolo clínico personalizado y accionable.</p></div>
+        <div class="step feat rv"><div class="n">03</div><span class="dur">Club Infinia</span><h3>Acompañamiento continuo</h3><p>Sostenés tu plan con seguimiento en la app, health coaching, especialistas en entrenamiento y nutrición, y comunidad enfocada en longevidad.</p></div>
+        <div class="step rv"><div class="n">04</div><span class="dur">1 o 2 veces al año</span><h3>Re-testeo longitudinal</h3><p>Repetimos los estudios bajo el mismo protocolo para comparar tus biomarcadores y tu Índice Infinia contra tu propia línea base. Con datos, no con promesas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIOS
+       ============================================================ -->
+  <section class="section testimonios"><div class="testi-bg" aria-hidden="true"></div>
+    <div class="section-inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" style="margin-bottom:14px">Perspectivas</div>
+          <h2 class="serif">Precisión que se siente <em>en cada consulta.</em></h2>
+        </div>
+      </div>
+
+      <div class="testimonios-grid">
+
+        <article class="testimonio">
+          <div>
+            <div class="testimonio-mark">"</div>
+            <blockquote>Por primera vez entiendo qué significan mis análisis juntos y qué decisiones concretas tomar durante los próximos meses.</blockquote>
+          </div>
+          <div class="testimonio-author">
+            <div class="testimonio-name">Martín R.</div>
+            <div class="testimonio-role">CEO, 42 años · Buenos Aires</div>
+          </div>
+        </article>
+
+        <article class="testimonio">
+          <div>
+            <div class="testimonio-mark">"</div>
+            <blockquote>No es un estudio suelto que queda archivado: es un sistema clínico completo que sigue tu evolución real.</blockquote>
+          </div>
+          <div class="testimonio-author">
+            <div class="testimonio-name">Valentina S.</div>
+            <div class="testimonio-role">Directora de Operaciones, 38 años · Ciudad de México</div>
+          </div>
+        </article>
+
+        <article class="testimonio">
+          <div>
+            <div class="testimonio-mark">"</div>
+            <blockquote>Como médico, me sorprendió la profundidad de la lectura cruzada. Es el nivel de precisión longitudinal que la medicina preventiva debería ofrecer.</blockquote>
+          </div>
+          <div class="testimonio-author">
+            <div class="testimonio-name">Dr. Andrés M.</div>
+            <div class="testimonio-role">Cardiólogo, 51 años · Bogotá</div>
+          </div>
+        </article>
+
+      </div>
+      <p class="testi-disclaimer">* Citas ilustrativas del prototipo vigente; antes de publicar a producción se reemplazan por testimonios firmados y verificados del piloto AMBA.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PLANES — Test Infinia + membresías del Club (canonical planes.json)
+       ============================================================ -->
+  <section class="section plans" id="planes">
+    <div class="section-inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" style="margin-bottom:14px">Planes y membresías</div>
+          <h2 class="serif">Primero tu lectura 360°. <em>Después elegís cómo seguir.</em></h2>
+        </div>
+        <p class="section-head-lede">El Test Infinia establece tu línea base clínica. Las membresías del Club te acompañan a sostener mejoras medibles durante todo el año.</p>
+      </div>
+
+      <div class="plan pro plan-test">
+        <div class="plan-test-main">
+          <span class="tag">El punto de partida</span>
+          <div class="pname">El Test <em>Infinia</em></div>
+          <div class="plan-price-row">
+            <span class="plan-price-num">USD 590</span>
+            <span class="plan-price-cad">pago único</span>
+          </div>
+          <p class="pitch">Cómo estás por dentro, hoy. Es la línea base clínica obligatoria de todo el programa.</p>
+          <a href="#cta" class="plan-btn plan-btn-gold">Me interesa el Test</a>
+        </div>
+        <ul class="pfeats">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Panel de laboratorio de más de 100 biomarcadores</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Sensor continuo de glucosa (CGM) durante 14 días</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Composición corporal (InBody) y dinamometría</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>VO&#8322; máx digital y evaluación cognitiva</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Cálculo de tu Índice Infinia / Edad Biológica*</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Devolución 1:1 de 45 min con médico especialista</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Kit, extracción y logística en AMBA incluidos</span></li>
+        </ul>
+      </div>
+
+      <div class="plans-sub">
+        <div class="eyebrow">Las membresías del Club</div>
+        <h3 class="serif">Tres formas de seguir <em>después del Test</em></h3>
+      </div>
+
+      <div class="plans-grid plans-grid-club">
+        <div class="plan">
+          <span class="tag">Plan 1</span>
+          <div class="pname">Club</div>
+          <div class="plan-price-row">
+            <span class="plan-price-num">USD 50</span>
+            <span class="plan-price-cad">/ mes</span>
+          </div>
+          <p class="pitch">Para seguir midiéndote y sostener tu hoja de ruta.</p>
+          <ul class="pfeats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>1 re-testeo completo al año</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Bioimpedancia mensual</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Health coach grupal</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Charlas online y Academia</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>App con IA y seguimiento longitudinal</span></li>
+          </ul>
+          <a href="#cta" class="plan-btn plan-btn-ghost">Me interesa Club</a>
+        </div>
+        <div class="plan">
+          <span class="tag">Plan 2</span>
+          <div class="pname">Club Plus</div>
+          <div class="plan-price-row">
+            <span class="plan-price-num">USD 120</span>
+            <span class="plan-price-cad">/ mes</span>
+          </div>
+          <p class="pitch">Para transformar tus indicadores con acompañamiento 1:1.</p>
+          <ul class="pfeats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Todo lo del Club</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>2 re-testeos al año</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Encuentro con personal trainer</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Encuentro con nutricionista</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Concierge personal</span></li>
+          </ul>
+          <a href="#cta" class="plan-btn plan-btn-ghost">Me interesa Club Plus</a>
+        </div>
+        <div class="plan pro">
+          <span class="tag">Plan 3</span>
+          <div class="pname">Club Premium</div>
+          <div class="plan-price-row">
+            <span class="plan-price-num">USD 260</span>
+            <span class="plan-price-cad">/ mes</span>
+          </div>
+          <p class="pitch">La experiencia clínica y física completa.</p>
+          <ul class="pfeats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Todo lo del Club Plus</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Sensor de glucosa en test inicial y final</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>2 VO&#8322; máx en consultorio y 2 DEXA</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>Bioimpedancia ilimitada</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span>3 encuentros con trainer y 3 con nutricionista</span></li>
+          </ul>
+          <a href="#cta" class="plan-btn plan-btn-gold">Me interesa Club Premium</a>
+        </div>
+      </div>
+
+      <p class="plans-foot">Los re-testeos incluyen laboratorio, composición corporal y devolución médica, sin sensor de glucosa (excepto Club Premium).</p>
+      <div class="plans-clinical-note">
+        <strong>* Aviso clínico (Índice Infinia / Edad Biológica):</strong> Es un indicador descriptivo e interno construido sobre biomarcadores de laboratorio, composición corporal y sensores en cohorte piloto; no constituye un diagnóstico médico ni garantiza rejuvenecimiento o extensión de vida. La interpretación y toda decisión clínica corresponden exclusivamente al médico tratante.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA FINAL — Pre-lanzamiento B2C (sin fricción de dropdown B2B)
+       ============================================================ -->
+  <section class="section final" id="cta">
+    <div class="final-card">
+      <h2>Anotate al <em>pre-lanzamiento</em>.</h2>
+      <p>Lanzamiento oficial el 17 de diciembre en vivo. Dejanos tus datos y accedé primero a los cupos fundadores del Test Infinia en AMBA.</p>
+
+      <form class="prelaunch-form" id="prelaunchForm" novalidate>
+        <div class="prelaunch-row">
+          <label class="prelaunch-field">
+            <span>Nombre</span>
+            <input name="firstName" type="text" autocomplete="given-name" placeholder="Tu nombre" maxlength="80" required />
+          </label>
+          <label class="prelaunch-field">
+            <span>Apellido</span>
+            <input name="lastName" type="text" autocomplete="family-name" placeholder="Tu apellido" maxlength="80" required />
+          </label>
+        </div>
+
+        <div class="prelaunch-row">
+          <label class="prelaunch-field">
+            <span>Email</span>
+            <input name="email" type="email" autocomplete="email" placeholder="tu@email.com" maxlength="254" required />
+          </label>
+          <label class="prelaunch-field">
+            <span>WhatsApp <em>· opcional</em></span>
+            <input name="phone" type="tel" autocomplete="tel" placeholder="+54 9 11 5555 1234" maxlength="30" />
+          </label>
+        </div>
+
+        <label class="prelaunch-check">
+          <input name="consent" type="checkbox" required />
+          <span>Acepto recibir novedades del pre-lanzamiento y el acceso al vivo del 17/12.</span>
+        </label>
+
+        <div class="prelaunch-hp" aria-hidden="true">
+          <label>Empresa<input name="company" type="text" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <button class="plan-btn plan-btn-gold prelaunch-submit" type="submit">Anotarme al pre-lanzamiento <span class="cta-arrow">&rarr;</span></button>
+        <p class="prelaunch-status" id="prelaunchStatus" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="prelaunch-after" id="prelaunchAfter" hidden>
+        <div class="prelaunch-tick" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <h3>Listo, estás en la lista.</h3>
+        <p>Te mandamos confirmación por mail. Cuando abramos los primeros lugares fundadores el 17/12 te escribimos primero.</p>
+      </div>
+
+      <p class="prelaunch-note">Sin compromiso y sin pagar nada. Podés darte de baja cuando quieras.</p>
+      <div class="b2b-inline-strip">
+        ¿Sos médico, clínica, gimnasio o nutricionista?
+        <a href="partners.html">Ver propuesta para Profesionales y Clínicas &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <img class="footer-logo-img" src="../shared/logo/infinia-lockup-horizontal-horizonte-on-dark.svg" alt="Infinia Longevity" />
+        <p class="footer-tagline">Precisión para el resto de tu vida.<br/>Con datos, no con promesas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#real-time">Cómo funciona</a></li>
+          <li><a href="#medimos">Qué medimos</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="partners.html">Profesionales y Clínicas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="../legal/terminos.html">Términos y condiciones</a></li>
+          <li><a href="../legal/privacidad.html">Política de privacidad</a></li>
+          <li><a href="../legal/aviso-medico.html">Aviso médico</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:info@infinia-longevity.com">info@infinia-longevity.com</a></li>
+          <li><span class="legal">Buenos Aires, Argentina</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-meta">
+      © 2026 Infinia Longevity · Propuesta Horizonte Cálido para revisión COO · Todos los derechos reservados
     </div>
   </footer>
 
-  <script src="../shared/motion.js"></script>
-  <script src="../shared/ui.js"></script>
-  <script>
-    const ROT = ["tu metabolismo", "tu salud cardiovascular", "tu sueño y recuperación", "tu fuerza y composición", "tus hormonas y cognición"];
-    let ri = 0;
-    const rw = document.getElementById("rot-word");
-    setInterval(() => { ri = (ri + 1) % ROT.length; rw.textContent = ROT[ri]; }, 2800);
-
-    const CARDS = [{"name": "Cardiovascular", "badge": "+97 EN CONJUNTO", "top": [["ApoB", "Óptimo"], ["Lp(a)", "En rango"], ["hs-CRP", "Óptimo"], ["Presión arterial", "118/76"]], "all": "ApoB · Lp(a) · Homocisteína · Triglicéridos · HDL · Fibrinógeno · Ratio TG/HDL · hs-CRP · Presión arterial.", "foot": "Riesgo aterogénico real"}, {"name": "Metabólico · En vivo", "badge": "● CGM 24 HS", "top": [["Glucosa continua", "94 mg/dL"], ["Tiempo en rango", "96% del día"], ["HbA1c", "Mejorable"]], "all": "Glucosa continua (CGM 14 días) · Tiempo en rango · HbA1c · Insulina en ayunas · HOMA-IR · Índice Omega-3.", "foot": "14 días de vida real"}, {"name": "Composición y fuerza", "badge": "INBODY + VO₂", "top": [["VO₂ máx", "42,3 · ↗ Mejorando"], ["Masa muscular", "41%"], ["Grasa corporal", "22% · BIA"]], "all": "% Grasa corporal · Grasa visceral · Masa magra · VO₂ máx (dispositivo) · Fuerza de agarre (dinamometría).", "foot": "Autonomía funcional"}, {"name": "Hormonal", "badge": "CURVA DIURNA", "top": [["Cortisol", "Equilibrado"], ["Tiroides (TSH)", "En rango"], ["Testosterona", "A optimizar"]], "all": "Testosterona total · Testosterona libre y biodisponible · SHBG · DHEA-S · TSH · Curva de cortisol (8 h / 16 h).", "foot": "Eje hormonal y estrés"}, {"name": "Recuperación y sueño", "badge": "WEARABLE", "top": [["Sueño", "7 h 40 m"], ["Recuperación", "82%"], ["Estrés (PSS-10)", "Bajo"]], "all": "HRV (RMSSD) · FC en reposo · Duración de sueño · Sueño profundo y REM · Eficiencia · SpO₂ · PSS-10.", "foot": "Wearable + escala validada"}, {"name": "Cognición", "badge": "LÍNEA BASE", "top": [["Memoria", "Óptimo"], ["Atención", "En rango"], ["Procesamiento", "Óptimo"]], "all": "Velocidad de reacción · Control inhibitorio (Stroop) · Flexibilidad cognitiva (Trail Making) · Memoria de trabajo (Dígitos).", "foot": "Lucidez a largo plazo"}];
-    const mg = document.getElementById("measure-grid");
-    CARDS.forEach((c) => {
-      const el = document.createElement("article");
-      el.className = "m-card";
-      el.innerHTML = `
-        <div class="m-card__top">
-          <h3 class="m-card__name">${c.name}</h3>
-          ${c.badge ? `<span class="m-card__live">${c.badge}</span>` : ""}
-        </div>
-        <div class="m-metrics">
-          ${c.top.map(([k, v]) => `<div class="m-row"><strong>${k}</strong><span>${v}</span></div>`).join("")}
-        </div>
-        <div class="m-drawer">
-          <strong style="color:var(--gold-light);font-family:var(--font-mono);font-size:10px;display:block;margin-bottom:5px;">PANEL COMPLETO INCLUIDO</strong>
-          ${c.all}
-        </div>
-        <div class="m-card__foot">
-          <span>${c.foot}</span>
-          <span class="m-card__more">+ Ver panel</span>
-        </div>
-      `;
-      el.addEventListener("click", () => {
-        el.classList.toggle("open");
-        el.querySelector(".m-card__more").textContent = el.classList.contains("open") ? "− Ocultar" : "+ Ver panel";
-      });
-      mg.appendChild(el);
-    });
-
-    document.getElementById("main-b2c-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      e.target.hidden = true;
-      document.getElementById("main-b2c-ok").hidden = false;
-    });
-  </script>
+  <script src="main-site.js"></script>
 </body>
 </html>
