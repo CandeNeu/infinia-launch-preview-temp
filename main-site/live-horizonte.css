@@ -145,7 +145,10 @@ body {
 
 /* Push floating nav neatly below the 38px audience bar */
 .nav {
-  top: 48px !important;
+  top: 60px !important;
+}
+.nav:not(.nav--top) {
+  top: 46px !important;
 }
 
 /* Official Horizonte SVG lockup inside navbar (auto-switches on scroll) */
@@ -191,14 +194,29 @@ body {
 /* Hero Horizonte Warm Amanecer Atmosphere over the real hero video */
 .hero--cine-video {
   background: #130F0C !important;
-  padding-top: 110px;
+  margin: 50px 14px 14px !important;
+  min-height: calc(100svh - 64px) !important;
+  padding-top: 120px !important;
+}
+
+.hero--cine-video .hero-video {
+  opacity: 1 !important;
+  filter: sepia(0.22) saturate(1.06) contrast(1.06) brightness(1.06) !important;
+}
+
+.hero--cine-video .hero-vposter {
+  filter: sepia(0.22) saturate(1.04) contrast(1.04) brightness(0.96);
 }
 
 .hero-vscrim {
   background:
-    radial-gradient(90% 70% at 50% 88%, rgba(198, 151, 82, 0.24) 0%, rgba(28, 22, 18, 0) 62%),
-    radial-gradient(120% 108% at 50% 44%, rgba(19, 15, 12, 0.22) 20%, rgba(19, 15, 12, 0.82) 100%),
-    linear-gradient(rgba(19, 15, 12, 0.78) 0%, rgba(19, 15, 12, 0.44) 26%, rgba(19, 15, 12, 0.48) 58%, rgba(19, 15, 12, 0.88) 100%) !important;
+    radial-gradient(85% 65% at 50% 90%, rgba(198, 151, 82, 0.22) 0%, rgba(28, 22, 18, 0) 60%),
+    radial-gradient(115% 105% at 50% 44%, rgba(19, 15, 12, 0.12) 26%, rgba(19, 15, 12, 0.64) 100%),
+    linear-gradient(rgba(19, 15, 12, 0.56) 0%, rgba(19, 15, 12, 0.24) 28%, rgba(19, 15, 12, 0.28) 62%, rgba(19, 15, 12, 0.72) 100%) !important;
+}
+
+.hero--cine-video .hero-vglow {
+  background: radial-gradient(56% 50% at 50% 46%, rgba(19, 15, 12, 0.34) 0%, rgba(19, 15, 12, 0.10) 62%, rgba(19, 15, 12, 0) 100%) !important;
 }
 
 /* Signature subtle concentric Horizonte arcs over dark surfaces */
